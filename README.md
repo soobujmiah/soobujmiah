@@ -7,32 +7,34 @@
 **Independent Software & AI Systems Engineer**  
 On-Device AI · Android · ARM64 Linux · Native Tooling · Software Systems
 
-I am a self-taught software and technology builder based in Dhaka, Bangladesh. I build on-device AI, Android software, ARM64 Linux environments, native tooling and automation—primarily from an Android phone using Termux and PRoot Debian, with GitHub Actions for heavy builds. Alongside independent engineering, I also do practical web/software work, computer and Android support, and office and digital administration for real-world workflows. I separate device-verified results from experimental work.
+I am a self-taught software and technology builder based in Dhaka, Bangladesh. I design and build practical software systems across on-device AI, Android, ARM64 Linux, native development tools, and automation. My primary engineering environment is an Android phone running Termux and PRoot Debian, supported by GitHub Actions for repeatable remote builds. I also work on web and custom software, device support, and digital workflows for practical business needs.
+
+My work is evidence-led: I distinguish what is implemented, tested on real hardware, experimental, and still planned.
 
 <div align="center">
-  <img src="./assets/profile-capabilities.svg?v=3" alt="Capability map: engineering, web and digital services, device support, and office and digital operations" width="100%" />
+  <img src="./assets/profile-capabilities.svg?v=3" alt="Capabilities across software engineering, web and digital services, device support, and digital operations" width="100%" />
 </div>
 
-## Engineering & Services
+## Core Engineering
 
-I work across software engineering and practical technology services, from low-level Android/Linux systems to websites, device support, and office workflows.
+- **On-device AI** — local LLM inference, model/runtime evaluation, Bangla-first AI workflows, and consent-aware Android automation.
+- **Android & ARM64 Linux** — native Android toolchains, no-root Linux environments, device-level debugging, and graphics/GPU qualification.
+- **Software systems** — Android applications, document and creative tools, business software, and automation.
+- **Build & release engineering** — source-based builds, Git/GitHub workflows, CI, reproducible artifacts, checksums, testing, and technical documentation.
 
-- **Software & AI systems** — on-device LLM inference, Android applications, consent-aware automation, Bangla-first business tools, and document software.
-- **Android & ARM64 Linux** — no-root Linux environments, native Android tooling, GPU/graphics qualification, and device-level troubleshooting.
-- **Build, delivery & documentation** — Git and GitHub CLI, language-specific toolchains, CI/CD, ADB-based device workflows, release artifacts, testing, and technical documentation.
-- **Web & digital services** — website design and development, custom software and mobile apps, SEO, graphics, and business technology.
-- **Technical & office support** — computer and Android support, office administration, data entry and data work, and digital workflow improvement.
+## Practical Technology Services
 
-<div align="center">
+Alongside independent engineering, I provide practical technology and digital support:
 
-<a href="https://soobujmiah.github.io/services/web-development/"><img src="https://img.shields.io/badge/Website%20Development-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=googlechrome&logoColor=4ade80" alt="Website Development"></a>&nbsp;<a href="https://soobujmiah.github.io/services/software-development/"><img src="https://img.shields.io/badge/Custom%20Software%20Development-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=github&logoColor=4ade80" alt="Custom Software Development"></a>&nbsp;<a href="https://soobujmiah.github.io/services/computer-support/"><img src="https://img.shields.io/badge/Computer%20Support-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=linux&logoColor=4ade80" alt="Computer Support"></a>&nbsp;<a href="https://soobujmiah.github.io/services/android-support/"><img src="https://img.shields.io/badge/Android%20Support-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=android&logoColor=4ade80" alt="Android Support"></a><br>
-<a href="https://soobujmiah.github.io/services/business-technology/"><img src="https://img.shields.io/badge/Business%20Technology-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=googleworkspace&logoColor=4ade80" alt="Business Technology"></a>&nbsp;<a href="https://soobujmiah.github.io/services/graphics-design/"><img src="https://img.shields.io/badge/Graphics%20Design-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=inkscape&logoColor=4ade80" alt="Graphics Design"></a>&nbsp;<a href="https://soobujmiah.github.io/services/office-administration/"><img src="https://img.shields.io/badge/Office%20Administration-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=microsoftoffice&logoColor=4ade80" alt="Office Administration"></a>&nbsp;<a href="https://soobujmiah.github.io/services/data-entry/"><img src="https://img.shields.io/badge/Data%20Entry%20%2F%20Data%20Work-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=databricks&logoColor=4ade80" alt="Data Entry / Data Work"></a>
+- [Website development](https://soobujmiah.github.io/services/web-development/)
+- [Custom software development](https://soobujmiah.github.io/services/software-development/)
+- [Computer support](https://soobujmiah.github.io/services/computer-support/) · [Android support](https://soobujmiah.github.io/services/android-support/)
+- [Business technology](https://soobujmiah.github.io/services/business-technology/) · [Graphics design](https://soobujmiah.github.io/services/graphics-design/)
+- [Office administration](https://soobujmiah.github.io/services/office-administration/) · [Data entry and data work](https://soobujmiah.github.io/services/data-entry/)
 
-</div>
+See the complete [Services catalogue](https://soobujmiah.github.io/services/).
 
-Explore the full [Services catalogue](https://soobujmiah.github.io/services/).
- 
-## Featured Work
+## Featured Projects
 
 <!-- PROFILE_PROJECTS:BEGIN -->
 | Project | What it is | Engineering evidence |
@@ -44,30 +46,30 @@ Explore the full [Services catalogue](https://soobujmiah.github.io/services/).
 | [Songjog](https://github.com/soobujmiah/songjog) <br> ![Songjog CI](https://github.com/soobujmiah/songjog/actions/workflows/flutter-ci.yml/badge.svg) | Bangla-first business & institution operations app | Owner Edition: fast daily entry, local SQLite records, auditable corrections instead of destructive deletes; 94 tests green on CI; export/diagnostics validated on the physical reference device |
 <!-- PROFILE_PROJECTS:END -->
 
-## Research & Engineering
+## Research & Verification
 
-Each repository documents what is **implemented and device-verified** separately from what is **experimental** or **planned**. The current boundary:
+I keep capability claims tied to evidence and clearly label their maturity:
 
-- **Validated on hardware** — arm64 llama.cpp CPU inference with measured throughput/TTFT; AOSP toolchain builds for ARM64 glibc with verified artifacts; Vulkan desktop rendering on Android via Zink/Turnip with a measured glmark2 score; Bangla text shaping and layout invariants under test
-- **Diagnosed, deliberately not shipped** — the Adreno Vulkan crash in LAI's GPU inference path: root-caused with symbols, then gated fail-closed to CPU rather than shipped half-working
-- **Experimental / in qualification** — GPU LLM acceleration (Vulkan on Adreno) and Qualcomm Hexagon/QNN NPU paths: treated as qualification gates, not shipped capabilities, until device evidence exists
+- **Hardware-validated** — ARM64 `llama.cpp` CPU inference with measured throughput/TTFT; AOSP toolchain builds for ARM64 glibc with verified artifacts; Android Vulkan desktop rendering through Zink/Turnip with a measured glmark2 result; Bangla text shaping and layout invariants under test.
+- **Diagnosed and gated** — an Adreno Vulkan crash in LAI's GPU inference path was root-caused with symbols. The unstable path remains fail-closed rather than being presented as production-ready.
+- **Experimental / under qualification** — GPU LLM inference on Adreno Vulkan and Qualcomm Hexagon/QNN NPU paths. These remain qualification work, not shipped capabilities.
 
 ## Engineering Principles
 
-- **Evidence before claims** — separate implemented, measured, experimental, and planned work.
-- **Fail closed** — unsupported or unstable hardware paths stay gated instead of being presented as working.
-- **Phone-first is a constraint, not a slogan** — the development loop is designed around one Android device and remote heavy builds.
-- **Reproducibility matters** — source, build inputs, checksums, tests, and release artifacts should be traceable.
-- **Consent and auditability** — privileged Android automation is explicit, bounded, and logged.
-- **Offline resilience** — important workflows and artifacts should remain useful without a permanent network dependency.
+- **Evidence before claims** — distinguish implemented, measured, experimental, and planned work.
+- **Fail closed** — keep unsupported or unstable hardware paths gated.
+- **Phone-first engineering** — design the development loop around an Android device, with remote infrastructure for heavier builds.
+- **Reproducibility** — keep source, build inputs, checksums, tests, and release artifacts traceable.
+- **Consent and auditability** — make privileged Android automation explicit, bounded, and logged.
+- **Offline resilience** — keep important workflows and artifacts useful without a permanent network dependency.
 
 ## Project Ecosystem
 
 <div align="center">
-  <img src="./assets/project-ecosystem.svg?v=7" alt="Development environment map: Ternux workspace, multi-tool workbench, and LAI, GGEN and Songjog project workflows" width="100%" />
+  <img src="./assets/project-ecosystem.svg?v=7" alt="Engineering ecosystem showing the Ternux workspace, development workbench, and distinct project workflows" width="100%" />
 </div>
 
-**Ternux** is the primary Termux/PRoot workspace. The workbench brings together **ADT + ADB**, **Git and GitHub CLI**, language-specific build tools, **GitHub Actions**, diagnostics, and AI agents for implementation, review, and research. **LAI**, **GGEN**, and **Songjog** are distinct applications developed with the tools suited to each project.
+**Ternux** is my primary Termux/PRoot development workspace. The workbench combines **ADT and ADB**, **Git and GitHub CLI**, language-specific toolchains, **GitHub Actions**, diagnostics, and AI-assisted implementation, review, and research. **LAI**, **GGEN**, and **Songjog** remain distinct projects, each using tools and workflows suited to its purpose.
 
 ## Tools & Technologies
 
@@ -86,25 +88,28 @@ Each repository documents what is **implemented and device-verified** separately
 
 ## How I Work
 
-My primary workspace is Termux + PRoot Debian on Android. The workflow brings together Git and GitHub CLI, project-specific language and build tools, AI-assisted implementation and research, and GitHub Actions for repeatable builds. For device-focused work, I install and exercise builds on the reference device, investigate results, and iterate through fixes, rebuilds, and retesting.
+My main development environment is **Termux + PRoot Debian on Android**. I use Git and GitHub CLI for source control, project-specific toolchains for implementation, AI-assisted workflows for research and review, and GitHub Actions for repeatable builds. Device-focused changes are installed and exercised on physical hardware, then investigated, corrected, rebuilt, and retested.
 
-## Currently
+## Current Focus
 
-Qualifying GPU/NPU acceleration paths (Vulkan on Adreno, Hexagon/QNN) against real hardware; improving reproducible build, release, and verification workflows; and continuing development of [Songjog](https://github.com/soobujmiah/songjog).
+Qualifying GPU and NPU acceleration paths (Adreno Vulkan and Hexagon/QNN) against real hardware, improving reproducible build and release workflows, and continuing development of [Songjog](https://github.com/soobujmiah/songjog).
 
 ## Find Me Online
 
 <div align="center">
 
-<a href="https://github.com/soobujmiah"><img src="https://img.shields.io/badge/GitHub-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=github&logoColor=4ade80" alt="GitHub"></a>&nbsp;<a href="https://soobujmiah.github.io"><img src="https://img.shields.io/badge/Portfolio-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=googlechrome&logoColor=4ade80" alt="Portfolio"></a>&nbsp;<a href="https://linkedin.com/in/soobujmiah"><img src="https://img.shields.io/badge/LinkedIn-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=linkedin&logoColor=4ade80" alt="LinkedIn"></a><br>
-<a href="https://peerlist.io/soobujmiah"><img src="https://img.shields.io/badge/Peerlist-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=peerlist&logoColor=4ade80" alt="Peerlist"></a>&nbsp;<a href="https://producthunt.com/@soobujmiah"><img src="https://img.shields.io/badge/Product%20Hunt-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=producthunt&logoColor=4ade80" alt="Product Hunt"></a>&nbsp;<a href="https://huggingface.co/soobujmiah"><img src="https://img.shields.io/badge/Hugging%20Face-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=huggingface&logoColor=4ade80" alt="Hugging Face"></a><br>
-<a href="https://dev.to/soobujmiah"><img src="https://img.shields.io/badge/DEV.to-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=devdotto&logoColor=4ade80" alt="DEV.to"></a>&nbsp;<a href="https://hashnode.com/@soobujmiah"><img src="https://img.shields.io/badge/Hashnode-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=hashnode&logoColor=4ade80" alt="Hashnode"></a>&nbsp;<a href="https://medium.com/@soobujmiah"><img src="https://img.shields.io/badge/Medium-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=medium&logoColor=4ade80" alt="Medium"></a><br>
-<a href="https://x.com/soobujmiah"><img src="https://img.shields.io/badge/X-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=x&logoColor=4ade80" alt="X"></a>&nbsp;<a href="https://instagram.com/soobujmiah"><img src="https://img.shields.io/badge/Instagram-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=instagram&logoColor=4ade80" alt="Instagram"></a>&nbsp;<a href="https://threads.net/@soobujmiah"><img src="https://img.shields.io/badge/Threads-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=threads&logoColor=4ade80" alt="Threads"></a><br>
-<a href="https://facebook.com/soobujmiah"><img src="https://img.shields.io/badge/Facebook-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=facebook&logoColor=4ade80" alt="Facebook"></a>&nbsp;<a href="https://youtube.com/@soobujmiah"><img src="https://img.shields.io/badge/YouTube-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=youtube&logoColor=4ade80" alt="YouTube"></a>&nbsp;<a href="https://t.me/soobujmiah"><img src="https://img.shields.io/badge/Telegram-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=telegram&logoColor=4ade80" alt="Telegram"></a><br>
-<a href="https://wa.me/soobujmiah"><img src="https://img.shields.io/badge/WhatsApp-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=whatsapp&logoColor=4ade80" alt="WhatsApp"></a>&nbsp;<a href="https://about.me/soobujmiah"><img src="https://img.shields.io/badge/About.me-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=aboutdotme&logoColor=4ade80" alt="About.me"></a>
+**Engineering & professional profiles**  
+<a href="https://github.com/soobujmiah"><img src="https://img.shields.io/badge/GitHub-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=github&logoColor=4ade80" alt="GitHub"></a>&nbsp;<a href="https://soobujmiah.github.io"><img src="https://img.shields.io/badge/Portfolio-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=googlechrome&logoColor=4ade80" alt="Portfolio"></a>&nbsp;<a href="https://linkedin.com/in/soobujmiah"><img src="https://img.shields.io/badge/LinkedIn-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=linkedin&logoColor=4ade80" alt="LinkedIn"></a>&nbsp;<a href="https://peerlist.io/soobujmiah"><img src="https://img.shields.io/badge/Peerlist-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=peerlist&logoColor=4ade80" alt="Peerlist"></a>
+
+**Developer communities & publishing**  
+<a href="https://dev.to/soobujmiah"><img src="https://img.shields.io/badge/DEV.to-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=devdotto&logoColor=4ade80" alt="DEV.to"></a>&nbsp;<a href="https://hashnode.com/@soobujmiah"><img src="https://img.shields.io/badge/Hashnode-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=hashnode&logoColor=4ade80" alt="Hashnode"></a>&nbsp;<a href="https://medium.com/@soobujmiah"><img src="https://img.shields.io/badge/Medium-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=medium&logoColor=4ade80" alt="Medium"></a>&nbsp;<a href="https://huggingface.co/soobujmiah"><img src="https://img.shields.io/badge/Hugging%20Face-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=huggingface&logoColor=4ade80" alt="Hugging Face"></a>&nbsp;<a href="https://producthunt.com/@soobujmiah"><img src="https://img.shields.io/badge/Product%20Hunt-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=producthunt&logoColor=4ade80" alt="Product Hunt"></a>
+
+**Social & contact channels**  
+<a href="https://facebook.com/soobujmiah"><img src="https://img.shields.io/badge/Facebook-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=facebook&logoColor=4ade80" alt="Facebook"></a>&nbsp;<a href="https://youtube.com/@soobujmiah"><img src="https://img.shields.io/badge/YouTube-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=youtube&logoColor=4ade80" alt="YouTube"></a>&nbsp;<a href="https://t.me/soobujmiah"><img src="https://img.shields.io/badge/Telegram-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=telegram&logoColor=4ade80" alt="Telegram"></a>&nbsp;<a href="https://wa.me/soobujmiah"><img src="https://img.shields.io/badge/WhatsApp-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=whatsapp&logoColor=4ade80" alt="WhatsApp"></a><br>
+<a href="https://x.com/soobujmiah"><img src="https://img.shields.io/badge/X-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=x&logoColor=4ade80" alt="X"></a>&nbsp;<a href="https://instagram.com/soobujmiah"><img src="https://img.shields.io/badge/Instagram-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=instagram&logoColor=4ade80" alt="Instagram"></a>&nbsp;<a href="https://threads.net/@soobujmiah"><img src="https://img.shields.io/badge/Threads-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=threads&logoColor=4ade80" alt="Threads"></a>&nbsp;<a href="https://about.me/soobujmiah"><img src="https://img.shields.io/badge/About.me-07150D?style=for-the-badge&labelColor=07150D&color=07150D&logo=aboutdotme&logoColor=4ade80" alt="About.me"></a>
 
 </div>
 
 ---
 
-More detail — bilingual (বাংলা/English), with an evidence-graded claims model and a per-claim verification log: **[soobujmiah.github.io](https://soobujmiah.github.io)**
+For a deeper bilingual overview (বাংলা / English), including evidence-graded project claims and verification notes, visit **[soobujmiah.github.io](https://soobujmiah.github.io)**.
