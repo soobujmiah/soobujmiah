@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg?v=7" alt="Sobuj Miah — Independent Software & AI Systems Engineer" width="100%" />
+  <img src="./assets/profile-banner.svg?v=8" alt="Sobuj Miah — Independent Software & AI Systems Engineer" width="100%" />
 </div>
 
 # Sobuj Miah
@@ -12,7 +12,7 @@ I am a self-taught software and technology builder based in Dhaka, Bangladesh. I
 My work is evidence-led: I distinguish what is implemented, tested on real hardware, experimental, and still planned.
 
 <div align="center">
-  <img src="./assets/profile-capabilities.svg?v=3" alt="Capabilities across software engineering, web and digital services, device support, and digital operations" width="100%" />
+  <img src="./assets/profile-capabilities.svg?v=4" alt="Capabilities across software engineering, web and digital services, device support, and digital operations" width="100%" />
 </div>
 
 ## Core Engineering
@@ -66,7 +66,7 @@ I keep capability claims tied to evidence and clearly label their maturity:
 ## Project Ecosystem
 
 <div align="center">
-  <img src="./assets/project-ecosystem.svg?v=7" alt="Engineering ecosystem showing the Ternux workspace, development workbench, and distinct project workflows" width="100%" />
+  <img src="./assets/project-ecosystem.svg?v=8" alt="Engineering ecosystem showing the Ternux workspace, development workbench, and distinct project workflows" width="100%" />
 </div>
 
 **Ternux** is my primary Termux/PRoot development workspace. The workbench combines **ADT and ADB**, **Git and GitHub CLI**, language-specific toolchains, **GitHub Actions**, diagnostics, and AI-assisted implementation, review, and research. **LAI**, **GGEN**, and **Songjog** remain distinct projects, each using tools and workflows suited to its purpose.
