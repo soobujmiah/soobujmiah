@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" focusable="false" shape-rendering="geometricPrecision" text-rendering="optimizeLegibility">
   <title id="title">Sobuj Miah — Engineering and services capability map</title>
   <desc id="desc">A glossy emerald glass interface presenting four professional capability areas. Animated signal paths connect the problem-solving core to engineering, digital services, device support and office operations.</desc>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Instrument+Serif&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
-    .ui{font-family:Inter,Arial,sans-serif}.display{font-family:'Instrument Serif',Georgia,serif}.mono{font-family:'JetBrains Mono',monospace}
+500;600;700&amp;family=Instrument+Serif&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
+    .ui{font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}.display{font-family:"Instrument Serif",Georgia,"Times New Roman",serif}.mono{font-family:"JetBrains Mono",Consolas,"Liberation Mono",monospace}
     .route{fill:none;stroke:url(#signal);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:4 16;animation:route 14s linear infinite}
     .r2{animation-duration:18s;animation-direction:reverse}.r3{animation-duration:22s;animation-delay:-4s}
     .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.8s ease-in-out infinite}.p2{animation-delay:-1.2s}.p3{animation-delay:-2.4s}.p4{animation-delay:-.6s}
@@ -13,7 +13,7 @@
     @keyframes pulse{0%,100%{opacity:.4;transform:scale(.8)}45%,60%{opacity:1;transform:scale(1.22)}}
     
     @keyframes orbit{to{transform:rotate(360deg)}}
-    @media(prefers-reduced-motion:reduce){.route,.pulse,.orbit{animation:none}}
+    @media (prefers-reduced-motion: reduce){.route,.pulse,.orbit{animation:none}}
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050507"/><stop offset=".45" stop-color="#07150D"/><stop offset="1" stop-color="#050507"/></linearGradient>
