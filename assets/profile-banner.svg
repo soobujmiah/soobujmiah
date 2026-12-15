@@ -1,105 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title desc" focusable="false" shape-rendering="geometricPrecision" text-rendering="optimizeLegibility">
-  <title id="title">Sobuj Miah — Independent Software &amp; AI Systems Engineer</title>
-  <desc id="desc">A glossy, dark emerald technical identity banner with layered glass panels, animated circuit traces, a moving scanline and pulsing signal nodes. It includes engineering, digital services, and office technology work.</desc>
-  <style>
-.ui{font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}.display{font-family:"Instrument Serif",Georgia,"Times New Roman",serif}.mono{font-family:"JetBrains Mono",Consolas,"Liberation Mono",monospace}
-.trace{fill:none;stroke:url(#trace);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:5 13;animation:trace-flow 12s linear infinite}
-.trace.t2{animation-duration:17s;animation-direction:reverse}.trace.t3{animation-duration:21s;animation-delay:-4s}
-.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.2s ease-in-out infinite}.p2{animation-delay:-1.2s}.p3{animation-delay:-2.4s}.p4{animation-delay:-.7s}
-.breathe{animation:breathe 9s ease-in-out infinite}
-@keyframes trace-flow{to{stroke-dashoffset:-216}}
-@keyframes pulse{0%,100%{opacity:.35;transform:scale(.75)}45%,60%{opacity:1;transform:scale(1.35)}}
-@keyframes breathe{0%,100%{opacity:.42}50%{opacity:.95}}
-.mobile-only{display:none}
-@media(max-width:640px){.mobile-only{display:inline}.desktop-only{display:none}}
-@media(prefers-reduced-motion:reduce){.trace,.pulse,.breathe,.mobile-sweep{animation:none!important}}
-</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Sobuj Miah — Independent Software and AI Systems Engineer</title>
+  <desc id="desc">A refined dark emerald engineering identity banner with a precise technical grid, abstract circuit paths, a geometric monogram and a clear typographic introduction.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050507"/><stop offset=".42" stop-color="#07150D"/><stop offset=".75" stop-color="#06100B"/><stop offset="1" stop-color="#050507"/></linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2=".15" y2="1"><stop stop-color="#143522" stop-opacity=".72"/><stop offset=".42" stop-color="#07150D" stop-opacity=".92"/><stop offset="1" stop-color="#050507" stop-opacity=".97"/></linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#b7ffd2" stop-opacity=".45"/><stop offset=".56" stop-color="#4ade80" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#10b981" stop-opacity=".12"/><stop offset=".48" stop-color="#4ade80"/><stop offset="1" stop-color="#22c55e" stop-opacity=".12"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4ade80" stop-opacity=".75"/><stop offset=".45" stop-color="#22c55e" stop-opacity=".12"/><stop offset="1" stop-color="#e4e2df" stop-opacity=".14"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="#22c55e" stop-opacity=".24"/><stop offset=".55" stop-color="#10b981" stop-opacity=".07"/><stop offset="1" stop-color="#050507" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#e4e2df" stroke-opacity=".045"/></pattern>
-    <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#4ade80" fill-opacity=".28"/></pattern>
-    <clipPath id="clip"><rect width="1600" height="650" rx="26"/></clipPath>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b08"/><stop offset=".52" stop-color="#0a1d13"/><stop offset="1" stop-color="#07110c"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123522" stop-opacity=".82"/><stop offset="1" stop-color="#08130d" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bbf7d0"/><stop offset=".45" stop-color="#4ade80"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4ade80" stop-opacity="0"/><stop offset=".5" stop-color="#4ade80" stop-opacity=".65"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#16a34a" stop-opacity=".24"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d1fae5" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#86efac" fill-opacity=".22"/></pattern>
+    <clipPath id="frame"><rect width="1600" height="560" rx="28"/></clipPath>
   </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1600" height="650" fill="url(#bg)"/><rect width="1600" height="650" fill="url(#grid)"/>
-    <ellipse class="breathe" cx="1180" cy="190" rx="500" ry="310" fill="url(#halo)"/><ellipse cx="290" cy="570" rx="410" ry="230" fill="url(#halo)" opacity=".6"/>
-    <path d="M0 112H430L466 148H650M1600 84H1360L1316 128H1190M0 520H110L154 476H270M1600 540H1460L1410 490H1320" fill="none" stroke="#22c55e" stroke-opacity=".18" stroke-width="1.2"/>
-    <path class="trace" d="M0 112H430L466 148H650M1600 84H1360L1316 128H1190M0 520H110L154 476H270M1600 540H1460L1410 490H1320"/>
-    <g class="pulse"><circle cx="466" cy="148" r="5" fill="#07150D" stroke="#4ade80" stroke-width="1.5"/><circle cx="466" cy="148" r="1.8" fill="#4ade80"/></g>
-    <g class="pulse p2"><circle cx="1316" cy="128" r="5" fill="#07150D" stroke="#4ade80" stroke-width="1.5"/><circle cx="1316" cy="128" r="1.8" fill="#4ade80"/></g>
-    <g class="pulse p3"><circle cx="154" cy="476" r="5" fill="#07150D" stroke="#4ade80" stroke-width="1.5"/><circle cx="154" cy="476" r="1.8" fill="#4ade80"/></g>
-    <g class="pulse p4"><circle cx="1410" cy="490" r="5" fill="#07150D" stroke="#4ade80" stroke-width="1.5"/><circle cx="1410" cy="490" r="1.8" fill="#4ade80"/></g>
+  <g clip-path="url(#frame)">
+    <rect width="1600" height="560" fill="url(#background)"/>
+    <rect width="1600" height="560" fill="url(#grid)"/>
+    <ellipse cx="1260" cy="270" rx="540" ry="390" fill="url(#glow)"/>
+    <path d="M0 110H330L390 170H610M1600 82H1390L1320 152H1190M0 475H220L278 417H410M1600 450H1450L1385 385H1280" fill="none" stroke="#4ade80" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M0 110H330L390 170H610M1600 82H1390L1320 152H1190M0 475H220L278 417H410M1600 450H1450L1385 385H1280" fill="none" stroke="url(#line)" stroke-width="2.5"/>
+    <g fill="#4ade80"><circle cx="390" cy="170" r="5"/><circle cx="1320" cy="152" r="5"/><circle cx="278" cy="417" r="5"/><circle cx="1385" cy="385" r="5"/></g>
+    <g opacity=".8"><circle cx="390" cy="170" r="13" fill="none" stroke="#4ade80" stroke-opacity=".32"/><circle cx="1320" cy="152" r="13" fill="none" stroke="#4ade80" stroke-opacity=".32"/></g>
 
-    <rect x="48" y="36" width="1504" height="578" rx="22" fill="#050507" fill-opacity=".22" stroke="url(#edge)"/>
-    <path d="M70 92H1530" stroke="#e4e2df" stroke-opacity=".12"/>
-    <path d="M70 93H390" stroke="#4ade80" stroke-width="2" stroke-opacity=".8"/>
-    <g class="mono" font-size="13" font-weight="600" letter-spacing="2.4" fill="#4ade80">
-      <text x="76" y="72">SOOBUJMIAH</text><text x="1524" y="72" text-anchor="end" fill="#e4e2df" fill-opacity=".78">ENGINEERING / SYSTEMS / PRACTICAL TECHNOLOGY</text>
-    </g>
-    <g class="ui">
-      <text x="74" y="177" class="display" font-size="70" fill="#e4e2df">Sobuj Miah</text>
-      <text x="78" y="218" font-size="20" font-weight="600" fill="#e4e2df">Independent Software &amp; AI Systems Engineer</text>
-      <text x="78" y="249" font-size="14" fill="#e4e2df" fill-opacity=".78">On-device AI · Android · ARM64 Linux · Native tooling · Automation</text>
-      <text x="78" y="274" font-size="13" fill="#e4e2df" fill-opacity=".78">Web and software services · Device support · Office and digital operations</text>
-    </g>
+    <rect x="70" y="70" width="1000" height="420" rx="24" fill="url(#panel)" stroke="#86efac" stroke-opacity=".18"/>
+    <path d="M96 71H450" stroke="#86efac" stroke-opacity=".65" stroke-width="2"/>
+    <text x="112" y="128" fill="#86efac" font-family="ui-monospace,monospace" font-size="16" font-weight="700" letter-spacing="4">INDEPENDENT ENGINEERING / BANGLADESH</text>
+    <text x="108" y="245" fill="#f0fdf4" font-family="Georgia,'Times New Roman',serif" font-size="100" letter-spacing="-3">Sobuj Miah</text>
+    <rect x="112" y="276" width="76" height="4" rx="2" fill="url(#accent)"/>
+    <text x="112" y="329" fill="#d1fae5" font-family="Arial,'Segoe UI',sans-serif" font-size="28" font-weight="700">Software &amp; AI Systems Engineer</text>
+    <text x="112" y="378" fill="#a7f3d0" font-family="Arial,'Segoe UI',sans-serif" font-size="20">On-device AI  /  Android  /  ARM64 Linux  /  Native Tooling</text>
+    <text x="112" y="438" fill="#d1d5db" fill-opacity=".78" font-family="ui-monospace,monospace" font-size="15" letter-spacing="1.4">BUILD WITH EVIDENCE. TEST ON REAL HARDWARE.</text>
 
-    <g>
-      <rect x="74" y="318" width="458" height="116" rx="13" fill="url(#glass)" stroke="url(#edge)"/>
-      <rect x="74" y="318" width="458" height="116" rx="13" fill="url(#micro)" opacity=".28"/>
-      <path d="M88 319H360" stroke="#b7ffd2" stroke-opacity=".34"/>
-      <text x="96" y="347" class="mono" font-size="14" font-weight="600" letter-spacing="1.8" fill="#4ade80">01 / ENGINEERING</text>
-      <text x="96" y="379" class="ui" font-size="18" font-weight="600" fill="#e4e2df">AI · Android · Linux · Tooling</text>
-      <text x="96" y="405" class="ui" font-size="14" fill="#e4e2df" fill-opacity=".84">Build, inspect, test and document real systems</text>
-      
-    </g>
-    <g>
-      <rect x="552" y="318" width="458" height="116" rx="13" fill="url(#glass)" stroke="url(#edge)"/>
-      <path d="M566 319H842" stroke="#b7ffd2" stroke-opacity=".3"/>
-      <text x="574" y="347" class="mono" font-size="14" font-weight="600" letter-spacing="1.8" fill="#4ade80">02 / DIGITAL SERVICES</text>
-      <text x="574" y="379" class="ui" font-size="18" font-weight="600" fill="#e4e2df">Web · Software · Device support</text>
-      <text x="574" y="405" class="ui" font-size="14" fill="#e4e2df" fill-opacity=".84">Practical solutions for people and teams</text>
-      
-    </g>
-    <g>
-      <rect x="1030" y="318" width="458" height="116" rx="13" fill="url(#glass)" stroke="url(#edge)"/>
-      <path d="M1044 319H1320" stroke="#b7ffd2" stroke-opacity=".3"/>
-      <text x="1052" y="347" class="mono" font-size="14" font-weight="600" letter-spacing="1.8" fill="#4ade80">03 / PROFESSIONAL SUPPORT</text>
-      <text x="1052" y="379" class="ui" font-size="18" font-weight="600" fill="#e4e2df">Office · Data · Business workflows</text>
-      <text x="1052" y="405" class="ui" font-size="14" fill="#e4e2df" fill-opacity=".84">Administration and technology-assisted work</text>
+    <g transform="translate(1190 108)">
+      <circle cx="190" cy="170" r="164" fill="none" stroke="#4ade80" stroke-opacity=".16" stroke-width="1.5"/>
+      <circle cx="190" cy="170" r="138" fill="none" stroke="#4ade80" stroke-opacity=".32" stroke-dasharray="3 11" stroke-width="2"/>
+      <circle cx="190" cy="170" r="108" fill="#07150d" stroke="#4ade80" stroke-opacity=".38" stroke-width="2"/>
+      <path d="M110 88H270L190 170Z" fill="#4ade80" fill-opacity=".07"/>
+      <path d="M110 252H270L190 170Z" fill="#4ade80" fill-opacity=".05"/>
+      <path d="M116 112V228L190 170Z" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M264 112V228L190 170Z" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M116 112H264M116 228H264" stroke="#86efac" stroke-opacity=".6" stroke-width="2"/>
+      <circle cx="190" cy="170" r="9" fill="#bbf7d0"/>
+      <circle cx="190" cy="170" r="20" fill="none" stroke="#4ade80" stroke-opacity=".5"/>
+      <g fill="#86efac"><circle cx="190" cy="6" r="4"/><circle cx="354" cy="170" r="4"/><circle cx="190" cy="334" r="4"/><circle cx="26" cy="170" r="4"/></g>
     </g>
 
-    <g class="mono">
-      <text x="78" y="486" font-size="14" font-weight="600" letter-spacing="2.2" fill="#4ade80">DELIVERY CYCLE</text>
-      <path d="M78 518H1522" stroke="#4ade80" stroke-opacity=".18" stroke-width="2"/>
-      <path class="trace t2" d="M78 518H1522"/>
-      <g fill="#07150D" stroke="#4ade80" stroke-width="1.5">
-        <circle cx="112" cy="518" r="6"/><circle cx="478" cy="518" r="6"/><circle cx="844" cy="518" r="6"/><circle cx="1210" cy="518" r="6"/>
-      </g>
-      <g class="pulse"><circle cx="112" cy="518" r="2.2" fill="#4ade80"/></g><g class="pulse p2"><circle cx="478" cy="518" r="2.2" fill="#4ade80"/></g><g class="pulse p3"><circle cx="844" cy="518" r="2.2" fill="#4ade80"/></g><g class="pulse p4"><circle cx="1210" cy="518" r="2.2" fill="#4ade80"/></g>
-      <g font-size="14" fill="#e4e2df" fill-opacity=".78"><text x="112" y="542">UNDERSTAND</text><text x="478" y="542">BUILD / SUPPORT</text><text x="844" y="542">TEST / CHECK</text><text x="1210" y="542">DELIVER / DOCUMENT</text></g>
+    <g transform="translate(1190 470)" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2" fill="#86efac">
+      <text x="0" y="0">SYSTEMS</text><text x="140" y="0">RESEARCH</text><text x="300" y="0">DELIVERY</text>
     </g>
-    <text x="78" y="582" class="ui" font-size="14" fill="#e4e2df" fill-opacity=".76">Phone-first engineering · evidence-led claims · practical technology for real-world needs</text>
-    
-    <path d="M70 598H1530" stroke="#e4e2df" stroke-opacity=".1"/>
-    <rect x="1" y="1" width="1598" height="648" rx="26" fill="none" stroke="#e4e2df" stroke-opacity=".16"/>
+    <path d="M70 520H1530" stroke="#4ade80" stroke-opacity=".22"/>
+    <rect x="1" y="1" width="1598" height="558" rx="27" fill="none" stroke="#d1fae5" stroke-opacity=".14"/>
   </g>
-<g class="mobile-only">
-<rect x="0" y="0" width="1600" height="650" fill="#050a07"/>
-<path d="M0 0H1600V650H0Z" fill="url(#bg)"/>
-<path d="M70 110H1530M70 560H1530" stroke="#4ade80" stroke-opacity=".34" stroke-width="2"/>
-<path d="M70 110H1530" stroke="#4ade80" stroke-width="3" stroke-dasharray="70 1460" class="mobile-sweep"/>
-<text x="84" y="78" class="mono" font-size="30" font-weight="700" letter-spacing="5" fill="#86efac">SOOBUJMIAH / ENGINEERING</text>
-<text x="80" y="235" class="display" font-size="112" fill="#f0fdf4">Sobuj Miah</text>
-<text x="84" y="310" class="ui" font-size="46" font-weight="700" fill="#f0fdf4">Independent Software &amp; AI Systems Engineer</text>
-<text x="84" y="380" class="ui" font-size="38" fill="#d1fae5">On-device AI  ·  Android  ·  ARM64 Linux</text>
-<text x="84" y="435" class="ui" font-size="36" fill="#d1fae5">Native tooling  ·  Automation  ·  Web services</text>
-<g fill="none" stroke="#4ade80" stroke-width="3"><rect x="84" y="478" width="420" height="58" rx="29"/><rect x="530" y="478" width="420" height="58" rx="29"/><rect x="976" y="478" width="420" height="58" rx="29"/></g>
-<g class="mono" font-size="25" font-weight="600" fill="#86efac" text-anchor="middle"><text x="294" y="515">BUILD SYSTEMS</text><text x="740" y="515">VERIFY RESULTS</text><text x="1186" y="515">SHIP PRACTICALLY</text></g>
-<circle cx="1460" cy="78" r="17" fill="none" stroke="#4ade80" stroke-width="3" class="mobile-sweep"/>
-</g>
 </svg>
