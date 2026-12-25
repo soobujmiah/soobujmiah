@@ -1,55 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
-  <title id="title">Sobuj Miah — Engineering project ecosystem</title>
-  <desc id="desc">A structured architecture diagram showing an Android-centered development environment, shared engineering tools, and the independent Ternux, ADT, LAI, GGEN and Songjog projects.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Sobuj Miah — Core engineering projects</title>
+  <desc id="desc">Four independent projects: Ternux, Droidnux, Lai and Songjog, supported by a shared Android-centered engineering workflow.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b08"/><stop offset=".55" stop-color="#0a1b12"/><stop offset="1" stop-color="#050b08"/></linearGradient>
-    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123522" stop-opacity=".88"/><stop offset="1" stop-color="#09140e" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123522" stop-opacity=".9"/><stop offset="1" stop-color="#09140e" stop-opacity=".98"/></linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#10b981"/><stop offset=".5" stop-color="#86efac"/><stop offset="1" stop-color="#10b981"/></linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d1fae5" stroke-opacity=".045"/></pattern>
-    <radialGradient id="halo"><stop stop-color="#16a34a" stop-opacity=".18"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></radialGradient>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#86efac"/></marker>
   </defs>
-  <rect width="1600" height="920" rx="28" fill="url(#bg)"/>
-  <rect width="1600" height="920" rx="28" fill="url(#grid)"/>
-  <ellipse cx="800" cy="490" rx="760" ry="500" fill="url(#halo)"/>
-  <text x="76" y="70" fill="#86efac" font-family="ui-monospace,monospace" font-size="16" font-weight="700" letter-spacing="4">ENGINEERING ECOSYSTEM / SYSTEM MAP</text>
-  <text x="76" y="126" fill="#f0fdf4" font-family="Georgia,'Times New Roman',serif" font-size="48">One environment. Independent project systems.</text>
-  <text x="76" y="162" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="19">Shared tools and repeatable workflows support distinct products and engineering workstreams.</text>
+  <rect width="1600" height="900" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="900" rx="28" fill="url(#grid)"/>
+  <text x="76" y="72" fill="#86efac" font-family="ui-monospace,monospace" font-size="16" font-weight="700" letter-spacing="4">CORE PROJECTS / ENGINEERING SYSTEMS</text>
+  <text x="76" y="132" fill="#f0fdf4" font-family="Georgia,'Times New Roman',serif" font-size="48">Four products. Four distinct engineering goals.</text>
+  <text x="76" y="170" fill="#a7f3d0" font-family="Arial,sans-serif" font-size="19">Independent repositories, connected by a disciplined build, test and verification workflow.</text>
 
-  <rect x="76" y="205" width="1448" height="142" rx="20" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/>
-  <rect x="76" y="205" width="9" height="142" rx="4" fill="url(#accent)"/>
-  <text x="116" y="250" fill="#86efac" font-family="ui-monospace,monospace" font-size="15" font-weight="700" letter-spacing="2">01 / DEVELOPMENT ENVIRONMENT</text>
-  <text x="116" y="300" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="34" font-weight="700">Android + Termux</text>
-  <text x="116" y="328" fill="#d1d5db" font-family="Arial,sans-serif" font-size="18">Native development tools · optional Linux environments · physical-device validation</text>
-  <g transform="translate(1290 230)">
-    <rect width="184" height="88" rx="12" fill="#07150d" stroke="#86efac" stroke-opacity=".35"/>
-    <text x="92" y="35" text-anchor="middle" fill="#86efac" font-family="ui-monospace,monospace" font-size="14">PRIMARY HOST</text>
-    <text x="92" y="63" text-anchor="middle" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="19" font-weight="700">ARM64</text>
-  </g>
+  <rect x="76" y="215" width="1448" height="132" rx="20" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="76" y="215" width="9" height="132" rx="4" fill="url(#accent)"/>
+  <text x="116" y="260" fill="#86efac" font-family="ui-monospace,monospace" font-size="15" font-weight="700" letter-spacing="2">SHARED ENGINEERING WORKFLOW</text>
+  <text x="116" y="307" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="31" font-weight="700">Android · Termux · GitHub · CI · Device diagnostics</text>
+  <path d="M800 347V405" stroke="#86efac" stroke-opacity=".75" stroke-width="2.5" marker-end="url(#arrow)"/>
 
-  <path d="M800 347V390" stroke="#86efac" stroke-opacity=".7" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <text x="824" y="378" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">SHARED TOOLCHAIN</text>
-
-  <rect x="76" y="402" width="1448" height="190" rx="20" fill="#07110b" stroke="#4ade80" stroke-opacity=".4" stroke-width="2"/>
-  <text x="112" y="444" fill="#86efac" font-family="ui-monospace,monospace" font-size="15" font-weight="700" letter-spacing="2">02 / ENGINEERING WORKBENCH</text>
+  <text x="800" y="390" text-anchor="middle" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2">INDEPENDENT PRODUCTS</text>
   <g font-family="Arial,sans-serif">
-    <g transform="translate(112 468)"><rect width="320" height="88" rx="12" fill="url(#card)" stroke="#4ade80" stroke-opacity=".32"/><text x="20" y="34" fill="#f0fdf4" font-size="20" font-weight="700">Android toolchain</text><text x="20" y="62" fill="#a7f3d0" font-size="15">ADT · ADB · SDK · device debug</text></g>
-    <g transform="translate(454 468)"><rect width="320" height="88" rx="12" fill="url(#card)" stroke="#4ade80" stroke-opacity=".32"/><text x="20" y="34" fill="#f0fdf4" font-size="20" font-weight="700">Source workflows</text><text x="20" y="62" fill="#a7f3d0" font-size="15">Git · GitHub CLI · PRs · releases</text></g>
-    <g transform="translate(796 468)"><rect width="320" height="88" rx="12" fill="url(#card)" stroke="#4ade80" stroke-opacity=".32"/><text x="20" y="34" fill="#f0fdf4" font-size="20" font-weight="700">Build systems</text><text x="20" y="62" fill="#a7f3d0" font-size="15">Clang · CMake · Ninja · Flutter</text></g>
-    <g transform="translate(1138 468)"><rect width="350" height="88" rx="12" fill="url(#card)" stroke="#4ade80" stroke-opacity=".32"/><text x="20" y="34" fill="#f0fdf4" font-size="20" font-weight="700">Automation &amp; verification</text><text x="20" y="62" fill="#a7f3d0" font-size="15">GitHub Actions · diagnostics · AI review</text></g>
+    <g transform="translate(76 430)">
+      <rect width="342" height="300" rx="18" fill="url(#card)" stroke="#4ade80" stroke-opacity=".58" stroke-width="2"/>
+      <rect width="342" height="7" rx="3" fill="url(#accent)"/>
+      <text x="26" y="62" fill="#86efac" font-size="31" font-weight="700">Ternux</text>
+      <text x="26" y="108" fill="#f0fdf4" font-size="20" font-weight="700">Linux desktop on Android</text>
+      <text x="26" y="153" fill="#d1d5db" font-size="16">No-root Termux + PRoot</text>
+      <text x="26" y="181" fill="#d1d5db" font-size="16">Linux guests · Xfce · Termux:X11</text>
+      <text x="26" y="209" fill="#d1d5db" font-size="16">Graphics routes · management tools</text>
+      <path d="M26 246H316" stroke="#4ade80" stroke-opacity=".35"/>
+      <text x="26" y="277" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">MOBILE LINUX WORKSPACE</text>
+    </g>
+    <g transform="translate(454 430)">
+      <rect width="342" height="300" rx="18" fill="url(#card)" stroke="#4ade80" stroke-opacity=".58" stroke-width="2"/>
+      <rect width="342" height="7" rx="3" fill="url(#accent)"/>
+      <text x="26" y="62" fill="#86efac" font-size="31" font-weight="700">Droidnux</text>
+      <text x="26" y="108" fill="#f0fdf4" font-size="20" font-weight="700">Native Android platform</text>
+      <text x="26" y="153" fill="#d1d5db" font-size="16">App-sandboxed workstation</text>
+      <text x="26" y="181" fill="#d1d5db" font-size="16">Terminal · local AI · embeddings</text>
+      <text x="26" y="209" fill="#d1d5db" font-size="16">Hardware diagnostics · policy broker</text>
+      <path d="M26 246H316" stroke="#4ade80" stroke-opacity=".35"/>
+      <text x="26" y="277" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">NATIVE ANDROID COMPUTING</text>
+    </g>
+    <g transform="translate(832 430)">
+      <rect width="342" height="300" rx="18" fill="url(#card)" stroke="#4ade80" stroke-opacity=".58" stroke-width="2"/>
+      <rect width="342" height="7" rx="3" fill="url(#accent)"/>
+      <text x="26" y="62" fill="#86efac" font-size="31" font-weight="700">Lai</text>
+      <text x="26" y="108" fill="#f0fdf4" font-size="20" font-weight="700">Private local AI runtime</text>
+      <text x="26" y="153" fill="#d1d5db" font-size="16">Bangla-first · GGUF · llama.cpp</text>
+      <text x="26" y="181" fill="#d1d5db" font-size="16">Consent-driven Android automation</text>
+      <text x="26" y="209" fill="#d1d5db" font-size="16">Shizuku · Accessibility · audit trail</text>
+      <path d="M26 246H316" stroke="#4ade80" stroke-opacity=".35"/>
+      <text x="26" y="277" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">ON-DEVICE INTELLIGENCE</text>
+    </g>
+    <g transform="translate(1210 430)">
+      <rect width="314" height="300" rx="18" fill="url(#card)" stroke="#4ade80" stroke-opacity=".58" stroke-width="2"/>
+      <rect width="314" height="7" rx="3" fill="url(#accent)"/>
+      <text x="26" y="62" fill="#86efac" font-size="31" font-weight="700">Songjog</text>
+      <text x="26" y="108" fill="#f0fdf4" font-size="20" font-weight="700">Business operations</text>
+      <text x="26" y="153" fill="#d1d5db" font-size="16">Bangla-first Owner Edition</text>
+      <text x="26" y="181" fill="#d1d5db" font-size="16">Daily records · financial workflows</text>
+      <text x="26" y="209" fill="#d1d5db" font-size="16">Auditable corrections · documents</text>
+      <path d="M26 246H288" stroke="#4ade80" stroke-opacity=".35"/>
+      <text x="26" y="277" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">PRACTICAL BUSINESS SOFTWARE</text>
+    </g>
   </g>
 
-  <path d="M800 592V626H220V665M800 626V665M800 626H1380V665" fill="none" stroke="#86efac" stroke-opacity=".62" stroke-width="2.5"/>
-  <path d="M220 650V665M510 650V665M800 650V665M1090 650V665M1380 650V665" stroke="#86efac" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <text x="800" y="615" text-anchor="middle" fill="#86efac" font-family="ui-monospace,monospace" font-size="13" letter-spacing="1.5">PROJECTS / DISTINCT REPOSITORIES</text>
-
-  <g font-family="Arial,sans-serif">
-    <g transform="translate(76 676)"><rect width="278" height="170" rx="16" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/><text x="22" y="48" fill="#86efac" font-size="27" font-weight="700">Ternux</text><text x="22" y="82" fill="#f0fdf4" font-size="17">Termux workspace</text><text x="22" y="110" fill="#d1d5db" font-size="15">Native tooling and</text><text x="22" y="132" fill="#d1d5db" font-size="15">Linux workflows</text><text x="22" y="155" fill="#86efac" font-size="12" letter-spacing="1">WORKSPACE</text></g>
-    <g transform="translate(366 676)"><rect width="278" height="170" rx="16" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/><text x="22" y="48" fill="#86efac" font-size="27" font-weight="700">ADT</text><text x="22" y="82" fill="#f0fdf4" font-size="17">Android toolchain</text><text x="22" y="110" fill="#d1d5db" font-size="15">Native ARM64 build</text><text x="22" y="132" fill="#d1d5db" font-size="15">and release tooling</text><text x="22" y="155" fill="#86efac" font-size="12" letter-spacing="1">DEVELOPER TOOLS</text></g>
-    <g transform="translate(656 676)"><rect width="278" height="170" rx="16" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/><text x="22" y="48" fill="#86efac" font-size="27" font-weight="700">LAI</text><text x="22" y="82" fill="#f0fdf4" font-size="17">Local AI runtime</text><text x="22" y="110" fill="#d1d5db" font-size="15">Inference and consent-</text><text x="22" y="132" fill="#d1d5db" font-size="15">driven automation</text><text x="22" y="155" fill="#86efac" font-size="12" letter-spacing="1">AI SYSTEMS</text></g>
-    <g transform="translate(946 676)"><rect width="278" height="170" rx="16" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/><text x="22" y="48" fill="#86efac" font-size="27" font-weight="700">GGEN</text><text x="22" y="82" fill="#f0fdf4" font-size="17">Creative + document</text><text x="22" y="110" fill="#d1d5db" font-size="15">Flutter / Dart studio</text><text x="22" y="132" fill="#d1d5db" font-size="15">and deterministic core</text><text x="22" y="155" fill="#86efac" font-size="12" letter-spacing="1">CREATIVE SOFTWARE</text></g>
-    <g transform="translate(1236 676)"><rect width="288" height="170" rx="16" fill="url(#card)" stroke="#4ade80" stroke-opacity=".55" stroke-width="2"/><text x="22" y="48" fill="#86efac" font-size="27" font-weight="700">Songjog</text><text x="22" y="82" fill="#f0fdf4" font-size="17">Business operations</text><text x="22" y="110" fill="#d1d5db" font-size="15">Bangla-first records,</text><text x="22" y="132" fill="#d1d5db" font-size="15">corrections and export</text><text x="22" y="155" fill="#86efac" font-size="12" letter-spacing="1">BUSINESS SOFTWARE</text></g>
-  </g>
-  <text x="800" y="885" text-anchor="middle" fill="#9ca3af" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2">SPECIFY  →  BUILD  →  VERIFY  →  MEASURE  →  IMPROVE</text>
-  <rect x="1" y="1" width="1598" height="918" rx="27" fill="none" stroke="#d1fae5" stroke-opacity=".16"/>
+  <text x="800" y="805" text-anchor="middle" fill="#d1fae5" font-family="Arial,sans-serif" font-size="20">Specify → Implement → Build → Test → Measure → Improve</text>
+  <text x="800" y="850" text-anchor="middle" fill="#9ca3af" font-family="ui-monospace,monospace" font-size="13" letter-spacing="2">EVIDENCE-LED ENGINEERING / PRIVACY / REPRODUCIBILITY</text>
+  <rect x="1" y="1" width="1598" height="898" rx="27" fill="none" stroke="#d1fae5" stroke-opacity=".16"/>
 </svg>
