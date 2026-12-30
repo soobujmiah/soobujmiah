@@ -2,10 +2,7 @@
 
 <img src="./assets/profile-banner.svg?v=15" alt="Sobuj Miah — Independent Software and AI Systems Engineer" width="100%"/>
 
-<a href="#project-lab"><img src="https://img.shields.io/badge/Explore-Project_Lab-6d28d9?style=for-the-badge&logo=github&logoColor=ffffff" alt="Explore projects"/></a>
-<a href="#engineering-focus"><img src="https://img.shields.io/badge/Explore-Capabilities-0e7490?style=for-the-badge&logo=probot&logoColor=ffffff" alt="Explore capabilities"/></a>
-<a href="#engineering-method"><img src="https://img.shields.io/badge/Inspect-Workflow-b45309?style=for-the-badge&logo=gitbook&logoColor=ffffff" alt="Inspect workflow"/></a>
-<a href="https://soobujmiah.github.io"><img src="https://img.shields.io/badge/Visit-Portfolio-047857?style=for-the-badge&logo=githubpages&logoColor=ffffff" alt="Portfolio"/></a>
+<p><a href="#project-lab">Projects</a> &nbsp;·&nbsp; <a href="#engineering-focus">What I build</a> &nbsp;·&nbsp; <a href="#technology-stack">Tech stack</a> &nbsp;·&nbsp; <a href="#services--contact">Connect</a></p>
 
 **Independent Software & AI Systems Engineer**
 
@@ -17,7 +14,7 @@ On-device AI · Android · ARM64 Linux · Native Tooling · Applied Software
 
 ---
 
-## Quick navigation
+## Explore the profile
 
 | [01 · Capabilities](#engineering-focus) | [02 · Project Lab](#project-lab) | [03 · Systems Map](#systems-map) |
 |:---:|:---:|:---:|
@@ -25,7 +22,7 @@ On-device AI · Android · ARM64 Linux · Native Tooling · Applied Software
 
 I design and build practical software systems across native Android, ARM64 Linux, local AI and business operations. My work spans application architecture, device-level experimentation, native toolchains and evidence-led delivery.
 
-> **Engineering standard:** implementation, automated tests, CI results, physical-device validation and experiments are separate evidence states. A feature is not considered verified merely because its source exists or its build succeeds.
+> I enjoy turning practical problems into useful software—from early experiments and architecture to implementation, testing and real-device feedback.
 
 <img src="./assets/section-01-focus.svg" alt="01 Engineering Focus — Capabilities and disciplines" width="100%"/>
 
@@ -83,13 +80,13 @@ I design and build practical software systems across native Android, ARM64 Linux
 
 ## Project lab
 
-Projects are ordered by current engineering and product priority. Each system has its own repository, technical boundary and delivery status.
+A look at the systems I’m actively building. Open each project to see its purpose, current scope and technical details.
 
 ### <img src="https://img.shields.io/badge/01-DROIDNUX-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="DroidNux"/> Native Android Computing
 
 <sub>PRIMARY ENGINEERING FOCUS</sub>
 
-[![DroidNux CI](https://github.com/soobujmiah/droidnux/actions/workflows/android-ci.yml/badge.svg)](https://github.com/soobujmiah/droidnux/actions/workflows/android-ci.yml) [Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md)
+[Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md)
 
 An offline-first Android personal-computing and local-AI platform inside the standard app sandbox—not a replacement operating system.
 
@@ -130,7 +127,7 @@ An offline-first Android personal-computing and local-AI platform inside the sta
 
 <sub>SECOND PRODUCT PRIORITY</sub>
 
-[![Songjog CI](https://github.com/soobujmiah/songjog/actions/workflows/flutter-ci.yml/badge.svg)](https://github.com/soobujmiah/songjog/actions/workflows/flutter-ci.yml) [Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md)
+[Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md)
 
 A Bengali-first Android business and institution operations product, beginning with the Owner Edition for shops and service businesses.
 
@@ -157,7 +154,7 @@ A Bengali-first Android business and institution operations product, beginning w
 
 <sub>THIRD ENGINEERING PRIORITY</sub>
 
-[![Ternux CI](https://github.com/soobujmiah/ternux/actions/workflows/ci.yml/badge.svg)](https://github.com/soobujmiah/ternux/actions/workflows/ci.yml) [Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
+[Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
 
 A no-root Linux desktop and development workspace for ARM64 Android, using native Termux with managed PRoot guests.
 
@@ -183,7 +180,7 @@ A no-root Linux desktop and development workspace for ARM64 Android, using nativ
 
 <sub>FOURTH ENGINEERING PRIORITY</sub>
 
-[![LAI CI](https://github.com/soobujmiah/lai/actions/workflows/android_build.yml/badge.svg)](https://github.com/soobujmiah/lai/actions/workflows/android_build.yml) [Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md)
+[Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md)
 
 A privacy-focused, Bangla-first Android local-AI runtime with consent-driven automation.
 
@@ -207,7 +204,7 @@ A privacy-focused, Bangla-first Android local-AI runtime with consent-driven aut
 
 ### <img src="https://img.shields.io/badge/INFRA-ADT-f59e0b?style=for-the-badge&logo=android&logoColor=white" alt="ADT"/> Supporting Infrastructure
 
-[![ADT release](https://img.shields.io/badge/Release-v37.0.0-f59e0b?style=flat-square)](https://github.com/soobujmiah/adt/releases) [Repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
+[Repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
 
 Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux + PRoot Debian.
 
@@ -234,7 +231,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-04-method.svg" alt="04 Engineering Method — Delivery and verification gates" width="100%"/>
 
-## Engineering method
+## How I build
 
 <div align="center">
 
@@ -264,7 +261,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 | Release | Versioned artifacts, release notes and rollback considerations |
 | Documentation | Updated technical records, limitations and remaining work |
 
-**Rule:** CI success alone does not prove physical-device behavior. Unsupported or unqualified paths remain clearly labelled.
+I keep build results, automated tests and real-device behavior distinct, so project status stays useful and honest.
 
 </details>
 
@@ -281,7 +278,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-05-stack.svg" alt="05 Technology Stack — Languages, platforms and tooling" width="100%"/>
 
-## Technology stack
+## Tools I work with
 
 <details>
 <summary><img src="https://img.shields.io/badge/LANGUAGES-0891b2?style=flat-square" alt="Languages"/> &nbsp; <strong>Languages & application development</strong></summary>
@@ -325,7 +322,17 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-06-connect.svg" alt="06 Services and Contact — Professional links and collaboration" width="100%"/>
 
-## Services & contact
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=07150d&color=86efac&line=34d399&point=f0fdf4&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+
+</div>
+
+<sub>Activity visualization is provided by a third-party service and may occasionally be unavailable or delayed.</sub>
+
+## Work with me
 
 | Service | Details |
 |---|---|
@@ -347,6 +354,6 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 <a href="https://t.me/soobujmiah"><img src="https://img.shields.io/badge/TELEGRAM-0284c7?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 <a href="https://x.com/soobujmiah"><img src="https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
-<sub>INDEPENDENT ENGINEERING / PRIVACY-FIRST SYSTEMS / EVIDENCE-LED DELIVERY</sub>
+<sub>BUILDING USEFUL SOFTWARE · EXPLORING SYSTEMS · LEARNING BY MAKING</sub>
 
 </div>
