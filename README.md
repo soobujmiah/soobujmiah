@@ -166,14 +166,14 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 
-**CONTRIBUTION CALENDAR**
+**CONTRIBUTION SNAKE**
 
-<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar"/>
+<img src="https://raw.githubusercontent.com/soobujmiah/soobujmiah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 
 </div>
 
-<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. Their rendered cells are controlled by the external providers; a README cannot add animation to those remote images. No decorative duplicate graph or calendar is shown here.</sub>
+
 
 ---
 
