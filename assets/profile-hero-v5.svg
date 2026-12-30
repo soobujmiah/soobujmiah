@@ -1,33 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="t d">
-<title id="t">Sobuj Miah — Software and AI Systems Engineer</title>
-<desc id="d">A modern editorial technology banner with a midnight blue canvas, luminous cyan, violet and coral orbital forms, and a clear engineering identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Sobuj Miah — Independent Software and AI Systems Engineer</title>
+<desc id="desc">Emerald green futuristic engineering identity banner with animated orbital rings, data streams, a luminous core and technical grid.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset=".55" stop-color="#10172b"/><stop offset="1" stop-color="#17112b"/></linearGradient>
- <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55e6d2"/><stop offset=".48" stop-color="#8b8cff"/><stop offset="1" stop-color="#ff8e78"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#536dfe" stop-opacity=".35"/><stop offset="1" stop-color="#536dfe" stop-opacity="0"/></radialGradient>
- <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b8c5ed" opacity=".18"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03130d"/><stop offset=".52" stop-color="#082719"/><stop offset="1" stop-color="#031b13"/></linearGradient>
+ <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5ffda"/><stop offset=".38" stop-color="#48e58d"/><stop offset="1" stop-color="#078b59"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#36e68b" stop-opacity="0"/><stop offset=".5" stop-color="#a7ffd0"/><stop offset="1" stop-color="#36e68b" stop-opacity="0"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#b6ffd0" stop-opacity=".38"/><stop offset=".55" stop-color="#16a765" stop-opacity=".16"/><stop offset="1" stop-color="#16a765" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7af5ad" stroke-opacity=".08" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="30"/></filter>
 </defs>
-<rect width="1600" height="560" rx="28" fill="url(#bg)"/><rect width="1600" height="560" rx="28" fill="url(#dots)"/>
-<ellipse cx="1270" cy="260" rx="420" ry="330" fill="url(#glow)" filter="url(#blur)"/>
-<path d="M0 470 C340 390 520 580 850 450 S1290 350 1600 430" fill="none" stroke="#7c8cff" stroke-opacity=".13" stroke-width="2"/>
-<g transform="translate(1200 260)" fill="none">
- <ellipse rx="270" ry="105" stroke="#55e6d2" stroke-opacity=".5" stroke-width="2" transform="rotate(-28)"/>
- <ellipse rx="270" ry="105" stroke="#a69bff" stroke-opacity=".45" stroke-width="2" transform="rotate(38)"/>
- <ellipse rx="185" ry="185" stroke="#ff8e78" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="4 13"/>
- <circle r="82" fill="#18213c" stroke="url(#spectrum)" stroke-width="2"/>
- <path d="M-35 -24H35M-35 0H20M-35 24H35" stroke="#dce8ff" stroke-width="7" stroke-linecap="round" opacity=".9"/>
- <circle cx="0" cy="0" r="9" fill="#55e6d2"><animate attributeName="r" values="7;11;7" dur="3s" repeatCount="indefinite"/></circle>
- <circle cx="238" cy="-112" r="8" fill="#55e6d2"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
- <circle cx="-195" cy="142" r="7" fill="#ff8e78"><animate attributeName="opacity" values=".3;1;.3" dur="3.3s" repeatCount="indefinite"/></circle>
+<rect width="1600" height="560" rx="28" fill="url(#bg)"/><rect width="1600" height="560" rx="28" fill="url(#grid)"/>
+<ellipse cx="1250" cy="270" rx="420" ry="280" fill="url(#core)" filter="url(#soft)"/>
+<g opacity=".45" fill="none" stroke="#35d982">
+ <path d="M0 440C300 370 540 520 820 430S1320 350 1600 420" stroke-opacity=".18"/>
+ <path d="M0 458C310 388 540 538 820 448S1320 368 1600 438" stroke-opacity=".12"/>
+ <path d="M0 475C310 405 540 555 820 465S1320 385 1600 455" stroke-opacity=".08"/>
+</g>
+<g transform="translate(1250 268)" fill="none">
+ <circle r="205" stroke="#31dc83" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 12"/>
+ <ellipse rx="280" ry="105" stroke="#42e995" stroke-opacity=".62" stroke-width="2" transform="rotate(-28)"/>
+ <ellipse rx="280" ry="105" stroke="#b1ffd0" stroke-opacity=".42" stroke-width="2" transform="rotate(35)"/>
+ <ellipse rx="230" ry="155" stroke="#159d65" stroke-opacity=".7" stroke-width="1.5" transform="rotate(72)"/>
+ <ellipse rx="280" ry="105" stroke="#42e995" stroke-opacity=".7" stroke-width="2" transform="rotate(-28)"><animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="36s" repeatCount="indefinite"/></ellipse>
+ <circle r="100" fill="#06291a" stroke="url(#emerald)" stroke-width="2.5" filter="url(#glow)"/>
+ <circle r="84" stroke="#5af0a0" stroke-opacity=".5" stroke-dasharray="5 8"/>
+ <path d="M-48 -35H48M-48 0H28M-48 35H48" stroke="#caffdc" stroke-width="8" stroke-linecap="round" opacity=".95"/>
+ <circle r="12" fill="#9dffc2" filter="url(#glow)"><animate attributeName="r" values="8;14;8" dur="2.8s" repeatCount="indefinite"/></circle>
+ <circle cx="260" cy="-96" r="8" fill="#aaffc9"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="-205" cy="125" r="6" fill="#38df8c"><animate attributeName="r" values="4;9;4" dur="3.2s" repeatCount="indefinite"/></circle>
+ <path d="M-320 0H-245M245 0H320M0 -260V-205M0 205V260" stroke="url(#line)" stroke-width="2"/>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="105" y="105" font-size="18" letter-spacing="5" fill="#8fa2ca">INDEPENDENT ENGINEER  /  BANGLADESH</text>
- <text x="100" y="250" font-size="100" font-weight="700" letter-spacing="-4" fill="#f4f6ff">Sobuj Miah</text>
- <rect x="106" y="282" width="118" height="5" rx="3" fill="url(#spectrum)"/>
- <text x="105" y="350" font-size="30" font-weight="600" fill="#dfe7ff">Software &amp; AI Systems Engineer</text>
- <text x="105" y="402" font-size="20" fill="#aebbdc">Android · On-device AI · ARM64 Linux · Developer Tools</text>
- <text x="105" y="485" font-size="15" letter-spacing="3" fill="#6de4d4">DESIGNING SYSTEMS  /  BUILDING SOFTWARE  /  TESTING IN REALITY</text>
+ <text x="105" y="94" font-size="17" letter-spacing="5" fill="#76bd94">INDEPENDENT ENGINEER  /  BANGLADESH</text>
+ <text x="96" y="245" font-size="106" font-weight="700" letter-spacing="-5" fill="#eafff1">Sobuj Miah</text>
+ <text x="103" y="296" font-size="27" font-weight="700" letter-spacing="3" fill="url(#emerald)">SOFTWARE &amp; AI SYSTEMS ENGINEER</text>
+ <path d="M105 325H760" stroke="url(#line)" stroke-width="2"/>
+ <text x="105" y="375" font-size="21" fill="#b5d9c2">Android  ·  On-device AI  ·  ARM64 Linux  ·  Developer Tools</text>
+ <text x="105" y="485" font-size="14" letter-spacing="4" fill="#48d98a">DESIGN  /  BUILD  /  TEST  /  MEASURE  /  EVOLVE</text>
 </g>
-<rect x="1" y="1" width="1598" height="558" rx="27" fill="none" stroke="#c4d0f0" stroke-opacity=".18"/>
+<g fill="#5bf09d" opacity=".8"><circle cx="850" cy="120" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="2s" repeatCount="indefinite"/></circle><circle cx="920" cy="430" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="760" cy="160" r="2"><animate attributeName="opacity" values=".1;.9;.1" dur="2.6s" repeatCount="indefinite"/></circle></g>
+<rect x="1" y="1" width="1598" height="558" rx="27" fill="none" stroke="#8affb4" stroke-opacity=".22"/>
 </svg>
