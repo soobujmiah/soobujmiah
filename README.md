@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — glitch and aurora animated engineering identity"/>
+<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — glitch identity and Android, local AI, ARM64 systems pipeline"/>
 
 <a href="#engineering-identity">◈ ENGINEERING IDENTITY</a> &nbsp; · &nbsp;
 <a href="#projects-in-development">⌘ PROJECTS</a> &nbsp; · &nbsp;
@@ -185,17 +185,15 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-<img src="./assets/activity-live-signal.svg" width="100%" alt="Animated illustrative engineering activity signal, not commit counts"/>
 
 **CONTRIBUTION CALENDAR**
 
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar"/>
 
-<img src="./assets/activity-live-calendar.svg" width="100%" alt="Animated illustrative contribution pulse matrix, not actual GitHub contribution data"/>
 
 </div>
 
-<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. GitHub README cannot inject animation into third-party remote images. The animated signal and pulse matrix below are illustrative visual layers, not live contribution counts; the actual graph and calendar remain the source for public activity data.</sub>
+<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. Their rendered cells are controlled by the external providers; a README cannot add animation to those remote images. No decorative duplicate graph or calendar is shown here.</sub>
 
 ---
 
