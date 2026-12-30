@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero-glitch-aurora.svg" width="100%" alt="Sobuj Miah — glitch and aurora animated engineering identity"/>
+<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — glitch and aurora animated engineering identity"/>
 
 <a href="#engineering-identity">◈ ENGINEERING IDENTITY</a> &nbsp; · &nbsp;
 <a href="#projects-in-development">⌘ PROJECTS</a> &nbsp; · &nbsp;
@@ -13,7 +13,7 @@
 
 <a id="engineering-identity"></a>
 <div align="center">
-<img src="./assets/section-identity-v3.svg" width="100%" alt="Engineering identity — Android systems, local AI and ARM64 computing"/>
+<img src="./assets/section-identity-neon.svg" width="100%" alt="Engineering identity — Android systems, local AI and ARM64 computing"/>
 </div>
 
 I’m an **Independent Software & AI Systems Engineer** building practical systems across **Android, local AI and ARM64 computing**.
@@ -22,9 +22,9 @@ My engineering focus is to make software useful under real constraints: **privac
 
 <div align="center">
 
-<a href="https://developer.android.com/"><img src="./icon-android.svg" width="88" height="88" alt="Android systems"/></a>
-<a href="https://github.com/ggml-org/llama.cpp"><img src="./icon-llama.svg" width="88" height="88" alt="Local AI"/></a>
-<a href="https://www.arm.com/architecture"><img src="./icon-linux.svg" width="88" height="88" alt="ARM64 and Linux computing"/></a>
+<img src="./assets/icon-android-live.svg" width="112" alt="Animated Android activity"/>
+<img src="./assets/icon-ai-live.svg" width="112" alt="Animated local AI activity"/>
+<img src="./assets/icon-linux-live.svg" width="112" alt="Animated Linux activity"/>
 
 </div>
 
@@ -48,11 +48,11 @@ I work on a small set of connected engineering initiatives. Each has a distinct 
 
 <a id="projects-in-development"></a>
 <div align="center">
-<img src="./assets/section-projects-v3.svg" width="100%" alt="Projects in development — focused products and clear engineering scope"/>
+<img src="./assets/section-projects-neon.svg" width="100%" alt="Projects in development — focused products and clear engineering scope"/>
 </div>
 
 <details>
-<summary><strong>🟢 TERNUX</strong> — ARM64 Linux workspace on Android</summary>
+<summary>⟿ <strong>TERNUX</strong> — ARM64 Linux workspace on Android</summary>
 
 A no-root Linux desktop and development workspace combining native Termux with managed PRoot environments.
 
@@ -67,7 +67,7 @@ A no-root Linux desktop and development workspace combining native Termux with m
 </details>
 
 <details>
-<summary><strong>🔷 DROIDNUX</strong> — Native Android computing and local AI</summary>
+<summary>⟿ <strong>DROIDNUX</strong> — Native Android computing and local AI</summary>
 
 An offline-first Android environment for personal computing and local inference, within the standard Android app sandbox.
 
@@ -84,7 +84,7 @@ Xeno design-system source has merged with CI passing. Emulator/physical-device v
 </details>
 
 <details>
-<summary><strong>🟠 SONGJOG</strong> — Bengali-first business operations</summary>
+<summary>⟿ <strong>SONGJOG</strong> — Bengali-first business operations</summary>
 
 An Android product for shops, services and institutions, beginning with an Owner Edition.
 
@@ -99,7 +99,7 @@ An Android product for shops, services and institutions, beginning with an Owner
 </details>
 
 <details>
-<summary><strong>🟣 LAI</strong> — Local AI and automation runtime</summary>
+<summary>⟿ <strong>LAI</strong> — Local AI and automation runtime</summary>
 
 A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
@@ -114,7 +114,7 @@ A privacy-focused, Bangla-first Android runtime for offline models and user-cont
 </details>
 
 <details>
-<summary><strong>⚙ ADT</strong> — Android Developer Toolchain</summary>
+<summary>⟿ <strong>ADT</strong> — Android Developer Toolchain</summary>
 
 Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
@@ -128,32 +128,32 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 <a id="toolchain-compute"></a>
 <div align="center">
-<img src="./assets/section-toolchain-v3.svg" width="100%" alt="Toolchain and compute — languages, platforms and runtime technologies"/>
+<img src="./assets/section-toolchain-neon.svg" width="100%" alt="Toolchain and compute — languages, platforms and runtime technologies"/>
 </div>
 
 <div align="center">
 
 **LANGUAGES & FRAMEWORKS**
 
-<a href="https://kotlinlang.org/"><img src="./icon-kotlin.svg" width="76" alt="Kotlin"/></a>
-<a href="https://dart.dev/"><img src="./icon-dart.svg" width="76" alt="Dart"/></a>
-<a href="https://flutter.dev/"><img src="./icon-flutter.svg" width="76" alt="Flutter"/></a>
-<a href="https://isocpp.org/"><img src="./icon-cpp.svg" width="76" alt="C++"/></a>
-<a href="https://www.python.org/"><img src="./icon-python.svg" width="76" alt="Python"/></a>
+<img src="./assets/icon-kotlin-live.svg" width="96" alt="Animated kotlin activity"/>
+<img src="./assets/icon-dart-live.svg" width="96" alt="Animated dart activity"/>
+<img src="./assets/icon-flutter-live.svg" width="96" alt="Animated flutter activity"/>
+<img src="./assets/icon-cpp-live.svg" width="96" alt="Animated cpp activity"/>
+<img src="./assets/icon-python-live.svg" width="96" alt="Animated python activity"/>
 
 **PLATFORMS & SYSTEMS**
 
-<a href="https://developer.android.com/"><img src="./icon-android.svg" width="76" alt="Android"/></a>
-<a href="https://www.linux.org/"><img src="./icon-linux.svg" width="76" alt="Linux"/></a>
-<a href="https://www.arm.com/"><img src="./assets/icon-arm64.svg" width="76" alt="ARM64 computing"/></a>
-<a href="https://github.com/termux/termux-app"><img src="./icon-termux.svg" width="76" alt="Termux"/></a>
+<img src="./assets/icon-android-live.svg" width="96" alt="Animated android activity"/>
+<img src="./assets/icon-linux-live.svg" width="96" alt="Animated linux activity"/>
+<img src="./assets/icon-arm64-live.svg" width="96" alt="Animated ARM64 activity"/>
+<img src="./assets/icon-termux-live.svg" width="96" alt="Animated termux activity"/>
 
 **COMPUTE & AI TOOLING**
 
-<a href="https://www.vulkan.org/"><img src="./icon-vulkan.svg" width="76" alt="Vulkan"/></a>
-<a href="https://github.com/ggml-org/llama.cpp"><img src="./icon-llama.svg" width="76" alt="llama.cpp"/></a>
-<a href="https://github.com/ggml-org/ggml"><img src="./icon-gguf.svg" width="76" alt="GGUF and GGML"/></a>
-<a href="https://github.com/features/actions"><img src="./icon-actions.svg" width="76" alt="GitHub Actions"/></a>
+<img src="./assets/icon-vulkan-live.svg" width="96" alt="Animated vulkan activity"/>
+<img src="./assets/icon-llama-live.svg" width="96" alt="Animated llama activity"/>
+<img src="./assets/icon-gguf-live.svg" width="96" alt="Animated gguf activity"/>
+<img src="./assets/icon-actions-live.svg" width="96" alt="Animated actions activity"/>
 
 </div>
 
@@ -161,28 +161,12 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 <a id="engineering-method"></a>
 <div align="center">
-<img src="./assets/section-method-v3.svg" width="100%" alt="Engineering method — discover, design, build and verify"/>
+<img src="./assets/section-method-neon.svg" width="100%" alt="Engineering method — discover, design, build and verify"/>
 </div>
 
 <div align="center">
 
-**01 — DISCOVER**  
-Understand requirements, constraints and failure modes.
-
-↓  
-
-**02 — DESIGN**  
-Define architecture, interfaces, security boundaries and acceptance criteria.
-
-↓  
-
-**03 — BUILD**  
-Implement focused, reviewable changes.
-
-↓  
-
-**04 — VERIFY**  
-Run tests, inspect CI evidence and validate on target devices where required.
+<img src="./assets/engineering-method-horizontal.svg" width="100%" alt="Horizontal four-stage engineering method"/>
 
 </div>
 
@@ -192,7 +176,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 <a id="activity-contributions"></a>
 <div align="center">
-<img src="./assets/section-activity-v3.svg" width="100%" alt="Activity and contributions — public development history"/>
+<img src="./assets/section-activity-neon.svg" width="100%" alt="Activity and contributions — public development history"/>
 </div>
 
 <div align="center">
@@ -201,19 +185,23 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
+<img src="./assets/activity-live-signal.svg" width="100%" alt="Animated illustrative engineering activity signal, not commit counts"/>
+
 **CONTRIBUTION CALENDAR**
 
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar"/>
 
+<img src="./assets/activity-live-calendar.svg" width="100%" alt="Animated illustrative contribution pulse matrix, not actual GitHub contribution data"/>
+
 </div>
 
-<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. GitHub README cannot run JavaScript over these remote images; their data stays live, but cell-level animation is not controllable here.</sub>
+<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. GitHub README cannot inject animation into third-party remote images. The animated signal and pulse matrix below are illustrative visual layers, not live contribution counts; the actual graph and calendar remain the source for public activity data.</sub>
 
 ---
 
 <a id="contact-collaboration"></a>
 <div align="center">
-<img src="./assets/section-contact-v3.svg" width="100%" alt="Contact and collaboration — professional network and direct channels"/>
+<img src="./assets/section-contact-neon.svg" width="100%" alt="Contact and collaboration — professional network and direct channels"/>
 
 For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
 
