@@ -1,359 +1,200 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg?v=15" alt="Sobuj Miah — Independent Software and AI Systems Engineer" width="100%"/>
+<img src="./assets/profile-hero-v5.svg" width="100%" alt="Sobuj Miah — Software and AI Systems Engineer"/>
 
-<p><a href="#project-lab">Projects</a> &nbsp;·&nbsp; <a href="#engineering-focus">What I build</a> &nbsp;·&nbsp; <a href="#technology-stack">Tech stack</a> &nbsp;·&nbsp; <a href="#services--contact">Connect</a></p>
+<p>
+<a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
+<a href="#what-i-do">What I do</a> &nbsp; / &nbsp;
+<a href="#toolbox">Toolbox</a> &nbsp; / &nbsp;
+<a href="#lets-connect">Connect</a>
+</p>
 
-**Independent Software & AI Systems Engineer**
+### I build software that brings useful ideas to life.
 
-On-device AI · Android · ARM64 Linux · Native Tooling · Applied Software
-
-<sub>RESEARCH / ARCHITECTURE / IMPLEMENTATION / QUALIFICATION / EVIDENCE</sub>
+Native Android, local AI, ARM64 Linux and practical tools for everyday work.
 
 </div>
 
 ---
 
-## Explore the profile
+## A little about my work
 
-| [01 · Capabilities](#engineering-focus) | [02 · Project Lab](#project-lab) | [03 · Systems Map](#systems-map) |
-|:---:|:---:|:---:|
-| [04 · Method](#engineering-method) | [05 · Technology](#technology-stack) | [06 · Connect](#services--contact) |
+I’m an independent software and AI systems engineer focused on building useful, dependable technology. I work across product design, application architecture, native development, local inference and the tooling that connects them.
 
-I design and build practical software systems across native Android, ARM64 Linux, local AI and business operations. My work spans application architecture, device-level experimentation, native toolchains and evidence-led delivery.
-
-> I enjoy turning practical problems into useful software—from early experiments and architecture to implementation, testing and real-device feedback.
-
-<img src="./assets/section-01-focus.svg" alt="01 Engineering Focus — Capabilities and disciplines" width="100%"/>
-
-## Engineering focus
-
-<details>
-<summary><img src="https://img.shields.io/badge/01-ON--DEVICE_INTELLIGENCE-0891b2?style=for-the-badge&logo=ollama&logoColor=white" alt="On-device intelligence"/> &nbsp; <strong>Local AI and controlled automation</strong></summary>
-
-| Area | Engineering scope |
-|---|---|
-| Inference | Local LLM execution, offline model workflows and runtime integration |
-| Optimization | Quantization, token throughput and resource/performance evaluation |
-| Agent systems | Typed tools, explicit action policies and user-confirmed operations |
-| Language | Bangla-first AI workflows and practical local interfaces |
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/02-ANDROID_&_ARM64-16a34a?style=for-the-badge&logo=android&logoColor=white" alt="Android and ARM64"/> &nbsp; <strong>Native applications and systems engineering</strong></summary>
-
-| Area | Engineering scope |
-|---|---|
-| Android | Kotlin, Jetpack Compose, platform APIs and native integration |
-| Linux | ARM64 Linux, Termux, PRoot and native toolchains |
-| Device | Runtime diagnostics, graphics paths and hardware qualification |
-| Security | Scoped storage, least privilege and explicit permission boundaries |
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/03-SOFTWARE_DELIVERY-7c3aed?style=for-the-badge&logo=githubactions&logoColor=white" alt="Software delivery"/> &nbsp; <strong>Architecture, quality and reproducible delivery</strong></summary>
-
-| Area | Engineering scope |
-|---|---|
-| Architecture | Requirements, system design, repository audits and implementation plans |
-| Quality | Automated tests, regression checks, debugging and security review |
-| Delivery | CI pipelines, build systems, release workflows and artifacts |
-| Evidence | Performance measurement, device validation and technical documentation |
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/04-PRACTICAL_SERVICES-d97706?style=for-the-badge&logo=webcomponentsdotorg&logoColor=white" alt="Practical services"/> &nbsp; <strong>Software for businesses and real operations</strong></summary>
-
-| Area | Engineering scope |
-|---|---|
-| Applications | Android and web application development |
-| Operations | Business workflows and digital process improvement |
-| Web | Website engineering, deployment and maintenance |
-| Support | Device/computer support and practical technology services |
-
-</details>
-
-<img src="./assets/section-02-projects.svg" alt="02 Project Lab — Independent systems and active priorities" width="100%"/>
-
-## Project lab
-
-A look at the systems I’m actively building. Open each project to see its purpose, current scope and technical details.
-
-### <img src="https://img.shields.io/badge/01-DROIDNUX-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="DroidNux"/> Native Android Computing
-
-<sub>PRIMARY ENGINEERING FOCUS</sub>
-
-[Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md)
-
-An offline-first Android personal-computing and local-AI platform inside the standard app sandbox—not a replacement operating system.
-
-<details>
-<summary><strong>⌄ Architecture & capability details</strong></summary>
-
-| Layer | Current scope |
-|---|---|
-| Application | Kotlin / Jetpack Compose |
-| Terminal | Native terminal/PTY and app-private workspace |
-| Storage | Scoped file access and explicit permission boundaries |
-| AI | CPU local-LLM inference, embeddings and policy-controlled agent foundations |
-| Acceleration | Vulkan compute experiments; no blanket GPU/NPU support claim |
-
-**Feature evidence snapshot**
-
-| State | Count |
-|---|---:|
-| <img src="https://img.shields.io/badge/Verified-16a34a?style=flat-square" alt="Verified"/> | **39** |
-| <img src="https://img.shields.io/badge/In_Progress-d97706?style=flat-square" alt="In progress"/> | **4** |
-| <img src="https://img.shields.io/badge/Implemented_Unverified-7c3aed?style=flat-square" alt="Implemented unverified"/> | **18** |
-| <img src="https://img.shields.io/badge/Not_Started-64748b?style=flat-square" alt="Not started"/> | **150** |
-| **Catalog total** | **211 IDs** |
-
-<sub>Counts represent scoped evidence, not qualification of the latest patch.</sub>
-
-**Open qualification items**
-- Xeno design-system source merged with CI passing; emulator/physical-device visual acceptance and X7 owner acceptance remain open.
-- M1 security and reliability validation is not complete.
-
-**Explore:** [Source](https://github.com/soobujmiah/droidnux) · [Issues](https://github.com/soobujmiah/droidnux/issues) · [Actions](https://github.com/soobujmiah/droidnux/actions) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md)
-
-</details>
-
----
-
-### <img src="https://img.shields.io/badge/02-SONGJOG-0d9488?style=for-the-badge&logo=flutter&logoColor=white" alt="Songjog"/> Business Operations
-
-<sub>SECOND PRODUCT PRIORITY</sub>
-
-[Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md)
-
-A Bengali-first Android business and institution operations product, beginning with the Owner Edition for shops and service businesses.
-
-<details>
-<summary><strong>⌄ Product scope & delivery state</strong></summary>
-
-| Product area | Scope |
-|---|---|
-| Daily operations | Fast daily entry and practical business workflows |
-| Records | Local financial records and customer documents |
-| Trust | Auditable corrections and private cost/margin handling |
-| Adaptation | Workflows by business type |
-
-- **In progress:** Foundation and Phase 1.
-- **Planned, not shipped:** connected multi-role, education, commerce and backend capabilities.
-
-**Explore:** [Source](https://github.com/soobujmiah/songjog) · [Issues](https://github.com/soobujmiah/songjog/issues) · [Actions](https://github.com/soobujmiah/songjog/actions) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md)
-
-</details>
-
----
-
-### <img src="https://img.shields.io/badge/03-TERNUX-2563eb?style=for-the-badge&logo=linux&logoColor=white" alt="Ternux"/> ARM64 Linux Workstation
-
-<sub>THIRD ENGINEERING PRIORITY</sub>
-
-[Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
-
-A no-root Linux desktop and development workspace for ARM64 Android, using native Termux with managed PRoot guests.
-
-<details>
-<summary><strong>⌄ Environments & technical boundaries</strong></summary>
-
-| Component | Scope |
-|---|---|
-| Distributions | Debian, Ubuntu, Kali Linux and Alpine |
-| Desktop | Xfce through Termux:X11 |
-| Interfaces | CLI, GTK manager, TUI and loopback browser control center |
-| Graphics | Zink/Turnip, VirGL and software-rendering routes (device-dependent) |
-
-<blockquote>PRoot is a user-space environment, not a security boundary. Not every feature is qualified on every device.</blockquote>
-
-**Explore:** [Source](https://github.com/soobujmiah/ternux) · [Issues](https://github.com/soobujmiah/ternux/issues) · [Actions](https://github.com/soobujmiah/ternux/actions) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md)
-
-</details>
-
----
-
-### <img src="https://img.shields.io/badge/04-LAI-dc2626?style=for-the-badge&logo=ollama&logoColor=white" alt="LAI"/> Local AI & Automation Runtime
-
-<sub>FOURTH ENGINEERING PRIORITY</sub>
-
-[Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md)
-
-A privacy-focused, Bangla-first Android local-AI runtime with consent-driven automation.
-
-<details>
-<summary><strong>⌄ Runtime & supported inference scope</strong></summary>
-
-| Component | Scope |
-|---|---|
-| Models | Offline GGUF workflows |
-| Runtime | ARM64 llama.cpp CPU inference |
-| Automation | Typed tool policies and explicit confirmation |
-| Android integration | Accessibility and Shizuku-backed operations |
-
-<blockquote>CPU is the supported inference backend. GPU/NPU acceleration is not claimed. Current reply correctness and newer device behavior require owner validation.</blockquote>
-
-**Explore:** [Source](https://github.com/soobujmiah/lai) · [Issues](https://github.com/soobujmiah/lai/issues) · [Actions](https://github.com/soobujmiah/lai/actions) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md)
-
-</details>
-
----
-
-### <img src="https://img.shields.io/badge/INFRA-ADT-f59e0b?style=for-the-badge&logo=android&logoColor=white" alt="ADT"/> Supporting Infrastructure
-
-[Repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
-
-Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux + PRoot Debian.
-
-| Validated path | Evidence boundary |
-|---|---|
-| APK build, signing, ADB installation and runtime | Redmi Turbo 4 Pro · Android 16 / API 36 |
-| Compatibility | Environment-specific validation; not a universal device claim |
-
-<img src="./assets/section-03-ecosystem.svg" alt="03 Systems Map — Boundaries and relationships" width="100%"/>
-
-## Systems map
-
-<img src="./assets/project-ecosystem.svg?v=14" alt="DroidNux, Songjog, Ternux and LAI are independent products; ADT is supporting ARM64 Android development infrastructure." width="100%"/>
-
-| System | Role | Boundary |
-|---|---|---|
-| **DroidNux** | Native Android computing | Independent Android application |
-| **Songjog** | Business operations | Separate product and business workflows |
-| **Ternux** | ARM64 Linux workstation | Termux + managed PRoot environments |
-| **LAI** | Local AI runtime | Local inference and consent-driven automation |
-| **ADT** | Supporting toolchain | ARM64 Android build infrastructure |
-
-<sub>Shared engineering discipline does not mean shared runtime dependencies or one combined application.</sub>
-
-<img src="./assets/section-04-method.svg" alt="04 Engineering Method — Delivery and verification gates" width="100%"/>
-
-## How I build
+I’m especially interested in **on-device intelligence**, **privacy-first computing**, and making capable software work well on real devices—not just in a demo.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-SPECIFY-0e7490?style=for-the-badge" alt="Specify"/>
-<img src="https://img.shields.io/badge/02-AUDIT-2563eb?style=for-the-badge" alt="Audit"/>
-<img src="https://img.shields.io/badge/03-DESIGN-7c3aed?style=for-the-badge" alt="Design"/>
-<img src="https://img.shields.io/badge/04-IMPLEMENT-0d9488?style=for-the-badge" alt="Implement"/>
-<img src="https://img.shields.io/badge/05-BUILD-d97706?style=for-the-badge" alt="Build"/>
-<img src="https://img.shields.io/badge/06-TEST-dc2626?style=for-the-badge" alt="Test"/>
-<img src="https://img.shields.io/badge/07-MEASURE-0891b2?style=for-the-badge" alt="Measure"/>
-<img src="https://img.shields.io/badge/08-DIAGNOSE-475569?style=for-the-badge" alt="Diagnose"/>
-<img src="https://img.shields.io/badge/09-DOCUMENT-047857?style=for-the-badge" alt="Document"/>
+| Product engineering | Systems exploration | Practical delivery |
+|:---:|:---:|:---:|
+| From idea to usable app | Runtime, hardware and Linux | Test, measure and improve |
 
 </div>
 
-<details>
-<summary><strong>⌄ Open delivery gates and acceptance evidence</strong></summary>
+## Selected work
 
-| Gate | Required evidence |
+The projects below are separate systems with different goals. This is the current focus order.
+
+### <span style="color:#9b8cff">01</span> DroidNux
+**Native Android computing · Primary project**
+
+An offline-first Android environment for personal computing and local AI, built within the standard Android app sandbox.
+
+- Kotlin and Jetpack Compose application
+- Native terminal/PTY and app-private workspace
+- Scoped storage and permission-aware file access
+- CPU local-LLM inference, embeddings and controlled agent foundations
+- Vulkan compute experiments; GPU/NPU acceleration is not presented as generally supported
+
+<details>
+<summary><strong>Project notes and evidence</strong></summary>
+
+| Feature catalog state | Items |
+|---|---:|
+| Verified | 39 |
+| In progress | 4 |
+| Implemented, not yet verified | 18 |
+| Not started | 150 |
+| **Total** | **211** |
+
+These counts describe the scoped feature catalog; they do not qualify every recent change. Xeno design-system source has merged with CI passing, while emulator/physical-device visual acceptance and X7 owner acceptance remain open. M1 security and reliability validation is not complete.
+
+**Project links:** [Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md) · [Issues](https://github.com/soobujmiah/droidnux/issues)
+
+</details>
+
+### <span style="color:#55d6c2">02</span> Songjog
+**Business operations · Product project**
+
+A Bengali-first Android product for shops, services and institutions, starting with an Owner Edition designed around everyday business operations.
+
+- Daily business workflows and record keeping
+- Customer and transaction information
+- Auditable corrections and practical owner controls
+- Workflows adaptable to different business types
+
+<details>
+<summary><strong>Product scope</strong></summary>
+
+Foundation and Phase 1 are in progress. Connected multi-role, education, commerce and backend capabilities are planned—not represented as shipped.
+
+**Project links:** [Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md) · [Issues](https://github.com/soobujmiah/songjog/issues)
+
+</details>
+
+### <span style="color:#69a9ff">03</span> Ternux
+**ARM64 Linux workstation · Systems project**
+
+A no-root Linux desktop and development workspace for ARM64 Android, combining native Termux with managed PRoot environments.
+
+- Debian, Ubuntu, Kali Linux and Alpine environments
+- Xfce desktop through Termux:X11
+- CLI, GTK manager, TUI and loopback browser control center
+- Zink/Turnip, VirGL and software-rendering paths, depending on device support
+
+<details>
+<summary><strong>Technical boundary</strong></summary>
+
+PRoot provides a user-space environment; it is not a security boundary. Graphics and desktop capabilities vary by device and configuration.
+
+**Project links:** [Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
+
+</details>
+
+### <span style="color:#ff9c85">04</span> LAI
+**Local AI and automation runtime**
+
+A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
+
+- Offline GGUF model workflows
+- ARM64 llama.cpp CPU inference
+- Typed tool policies and explicit confirmation
+- Accessibility and Shizuku-backed Android operations
+
+<details>
+<summary><strong>Runtime notes</strong></summary>
+
+CPU is the supported inference backend. GPU/NPU acceleration is not claimed. Reply correctness and behavior on newer devices require owner validation.
+
+**Project links:** [Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md) · [Issues](https://github.com/soobujmiah/lai/issues)
+
+</details>
+
+### <span style="color:#f5c66f">Supporting toolchain</span> ADT
+
+Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian. The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro with Android 16 / API 36.
+
+[Repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
+
+---
+
+## What I do
+
+| Focus | Work |
 |---|---|
-| Scope | Requirements, constraints, acceptance criteria and non-goals |
-| Audit | Architecture, dependencies, policies, code paths and risks |
-| Implementation | Reviewable source changes and minimal necessary refactoring |
-| Build | Reproducible inputs and successful build output |
-| Test | Automated tests, regression checks and recorded failures |
-| Device qualification | Hardware/OS-specific behavior on the target environment |
-| Release | Versioned artifacts, release notes and rollback considerations |
-| Documentation | Updated technical records, limitations and remaining work |
+| Android engineering | Native Android apps, Kotlin, Jetpack Compose and platform integration |
+| Local AI | On-device inference, GGUF, llama.cpp, quantization and runtime evaluation |
+| Linux & tooling | ARM64 Linux, Termux, PRoot, build tools and developer environments |
+| Product engineering | Requirements, architecture, implementation and iteration |
+| Quality & reliability | Repository audits, automated tests, diagnostics and device qualification |
+| Web & digital services | Websites, deployment, maintenance and business workflows |
 
-I keep build results, automated tests and real-device behavior distinct, so project status stays useful and honest.
+## Toolbox
 
-</details>
+<div align="center">
 
-### Engineering principles
+**Languages & frameworks**
 
-| Principle | Practical meaning |
-|---|---|
-| <img src="https://img.shields.io/badge/EVIDENCE-16a34a?style=flat-square" alt="Evidence"/> | Distinguish implementation, CI, device validation and experiments |
-| <img src="https://img.shields.io/badge/PRIVACY-0e7490?style=flat-square" alt="Privacy"/> | Offline-first workflows, scoped access and explicit data boundaries |
-| <img src="https://img.shields.io/badge/LEAST_PRIVILEGE-2563eb?style=flat-square" alt="Least privilege"/> | No unnecessary root, broad storage access or unrestricted execution |
-| <img src="https://img.shields.io/badge/FAIL_CLOSED-d97706?style=flat-square" alt="Fail closed"/> | Unsupported paths remain unavailable, not misrepresented |
-| <img src="https://img.shields.io/badge/REPRODUCIBLE-7c3aed?style=flat-square" alt="Reproducible"/> | Traceable source, build inputs, tests and diagnostics |
-| <img src="https://img.shields.io/badge/CONSENT-dc2626?style=flat-square" alt="Consent"/> | Consequential automation requires explicit authorization |
+<img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,cpp,python,bash" alt="Kotlin, Dart, Flutter, C++, Python and Bash"/>
 
-<img src="./assets/section-05-stack.svg" alt="05 Technology Stack — Languages, platforms and tooling" width="100%"/>
+**Platforms & engineering tools**
 
-## Tools I work with
+<img src="https://skillicons.dev/icons?i=android,linux,debian,git,github,cmake,sqlite" alt="Android, Linux, Debian, Git, GitHub, CMake and SQLite"/>
 
-<details>
-<summary><img src="https://img.shields.io/badge/LANGUAGES-0891b2?style=flat-square" alt="Languages"/> &nbsp; <strong>Languages & application development</strong></summary>
+</div>
 
-<p>
-<img src="https://img.shields.io/badge/Kotlin-7c3aed?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-<img src="https://img.shields.io/badge/Dart-0284c7?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/Flutter-0e7490?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/C%2B%2B-2563eb?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-d97706?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Bash-475569?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-</p>
+Additional areas: Vulkan, Termux, llama.cpp, GitHub Actions, native Android tooling and ARM64 runtime diagnostics.
 
-</details>
+## How I approach engineering
 
-<details>
-<summary><img src="https://img.shields.io/badge/PLATFORMS-16a34a?style=flat-square" alt="Platforms"/> &nbsp; <strong>Platforms, systems & runtimes</strong></summary>
+<div align="center">
 
-<p>
-<img src="https://img.shields.io/badge/Android-16a34a?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-<img src="https://img.shields.io/badge/Linux-334155?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
-<img src="https://img.shields.io/badge/Termux-0e7490?style=for-the-badge&logo=gnubash&logoColor=white" alt="Termux"/>
-<img src="https://img.shields.io/badge/Debian-dc2626?style=for-the-badge&logo=debian&logoColor=white" alt="Debian"/>
-<img src="https://img.shields.io/badge/Vulkan-7c3aed?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan"/>
-<img src="https://img.shields.io/badge/llama.cpp-475569?style=for-the-badge&logo=cplusplus&logoColor=white" alt="llama.cpp"/>
-</p>
+**Understand → Design → Build → Test → Measure → Improve**
 
-</details>
+</div>
 
-<details>
-<summary><img src="https://img.shields.io/badge/TOOLING-d97706?style=flat-square" alt="Tooling"/> &nbsp; <strong>Build, data & delivery tooling</strong></summary>
+I prefer small, reviewable changes and clear technical boundaries. I distinguish source implementation from automated test results, CI evidence and real-device validation. If something is experimental or unverified, I label it that way.
 
-<p>
-<img src="https://img.shields.io/badge/Git-f97316?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2563eb?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/CMake-334155?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
-<img src="https://img.shields.io/badge/SQLite-0284c7?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-</p>
-
-</details>
-
-<img src="./assets/section-06-connect.svg" alt="06 Services and Contact — Professional links and collaboration" width="100%"/>
+My default priorities are privacy, offline capability, least privilege, maintainability and practical usefulness.
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=07150d&color=86efac&line=34d399&point=f0fdf4&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=0d1424&color=9eadd0&line=55d6c2&point=ff9c85&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
 
-<sub>Activity visualization is provided by a third-party service and may occasionally be unavailable or delayed.</sub>
+<sub>Activity graph is generated by a third-party service and may occasionally be unavailable or delayed.</sub>
 
-## Work with me
+## Let’s connect
 
-| Service | Details |
-|---|---|
-| <img src="https://img.shields.io/badge/SOFTWARE-7c3aed?style=flat-square" alt="Software"/> | [Software development](https://soobujmiah.github.io/services/software-development/) |
-| <img src="https://img.shields.io/badge/WEB-0e7490?style=flat-square" alt="Web"/> | [Web development](https://soobujmiah.github.io/services/web-development/) |
-| <img src="https://img.shields.io/badge/ANDROID-16a34a?style=flat-square" alt="Android"/> | [Android support](https://soobujmiah.github.io/services/android-support/) |
-| <img src="https://img.shields.io/badge/COMPUTER-475569?style=flat-square" alt="Computer"/> | [Computer support](https://soobujmiah.github.io/services/computer-support/) |
-| <img src="https://img.shields.io/badge/BUSINESS-d97706?style=flat-square" alt="Business"/> | [Business technology](https://soobujmiah.github.io/services/business-technology/) |
+If you’re building something practical around Android, local AI, Linux tooling or business software, I’m open to meaningful collaboration.
 
 <div align="center">
 
-<a href="https://soobujmiah.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-047857?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/soobujmiah"><img src="https://img.shields.io/badge/LINKEDIN-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://huggingface.co/soobujmiah"><img src="https://img.shields.io/badge/HUGGING_FACE-f59e0b?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/></a>
-<a href="https://peerlist.io/soobujmiah"><img src="https://img.shields.io/badge/PEERLIST-0f172a?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist"/></a>
-<a href="https://dev.to/soobujmiah"><img src="https://img.shields.io/badge/DEV-0f172a?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV"/></a>
-<a href="https://medium.com/@soobujmiah"><img src="https://img.shields.io/badge/MEDIUM-0f172a?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://youtube.com/@soobujmiah"><img src="https://img.shields.io/badge/YOUTUBE-dc2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://t.me/soobujmiah"><img src="https://img.shields.io/badge/TELEGRAM-0284c7?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="https://x.com/soobujmiah"><img src="https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://soobujmiah.github.io">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/soobujmiah">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://huggingface.co/soobujmiah">Hugging Face</a> &nbsp;·&nbsp;
+<a href="https://peerlist.io/soobujmiah">Peerlist</a> &nbsp;·&nbsp;
+<a href="https://dev.to/soobujmiah">DEV</a> &nbsp;·&nbsp;
+<a href="https://medium.com/@soobujmiah">Medium</a> &nbsp;·&nbsp;
+<a href="https://youtube.com/@soobujmiah">YouTube</a> &nbsp;·&nbsp;
+<a href="https://t.me/soobujmiah">Telegram</a> &nbsp;·&nbsp;
+<a href="https://x.com/soobujmiah">X</a>
 
-<sub>BUILDING USEFUL SOFTWARE · EXPLORING SYSTEMS · LEARNING BY MAKING</sub>
+<br/><br/>
+
+<sub>CURIOUS BY NATURE. PRACTICAL BY DESIGN.</sub>
 
 </div>
