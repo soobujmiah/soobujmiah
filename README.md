@@ -12,7 +12,7 @@
 
 <div align="center">
 
-**NEURAL LINK ESTABLISHED** &nbsp; ◉ &nbsp; DEVICE SYSTEMS · LOCAL INTELLIGENCE · PRACTICAL SOFTWARE
+**ANDROID SYSTEMS** &nbsp; ◈ &nbsp; **LOCAL AI** &nbsp; ◈ &nbsp; **ARM64 COMPUTING**
 
 </div>
 
@@ -41,7 +41,7 @@ My focus is not technology for a polished demo. I care about systems that remain
 
 ## Project Nodes
 
-Four independent projects connected by shared foundations: architecture, tooling, security boundaries and validation.
+Four independent products and engineering systems, each solving a distinct problem.
 
 <img src="./assets/neural-link-network.svg" width="100%" alt="Animated neural network connecting Ternux, DroidNux, Songjog and LAI"/>
 
@@ -132,13 +132,11 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 <div align="center">
 
-**LANGUAGES & FRAMEWORKS**
+**LANGUAGES, FRAMEWORKS, PLATFORMS & COMPUTE**
 
-<img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,cpp,python,bash" alt="Kotlin, Dart, Flutter, C++, Python and Bash" height="52"/>
+<img src="./assets/engineering-toolchain.svg" width="100%" alt="Unified visual map of languages, platforms and runtime technologies"/>
 
-**PLATFORMS & SYSTEMS**
 
-<img src="https://skillicons.dev/icons?i=android,linux,debian,git,github,sqlite" alt="Android, Linux, Debian, Git, GitHub and SQLite" height="52"/>
 
 **ADDITIONAL COMPUTE & ENGINEERING**
 
@@ -166,9 +164,21 @@ I distinguish source implementation from automated test results, CI evidence and
 
 <div align="center">
 
+**Contribution history**
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
+**Animated neural signal**
+
+<img src="./assets/activity-signal.svg" width="100%" alt="Continuously animated neural waveform; decorative visualization, not contribution data"/>
+
+**Contribution calendar**
+
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar"/>
+
+**Neural activity grid**
+
+<img src="./assets/synaptic-calendar.svg" width="100%" alt="Animated decorative neural grid, not contribution counts"/>
 
 </div>
 
@@ -183,7 +193,7 @@ For practical collaboration around Android, local AI, Linux tooling or business 
 <div align="center">
 
 <a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="28" height="28" alt="GitHub"/></a> &nbsp;
-<a href="https://linkedin.com/in/soobujmiah"><img src="https://cdn.simpleicons.org/linkedin/d5fff4" width="28" height="28" alt="LinkedIn"/></a> &nbsp;
+<a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn"/></a> &nbsp;
 <a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="28" height="28" alt="X"/></a> &nbsp;
 <a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="28" height="28" alt="Instagram"/></a> &nbsp;
 <a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="28" height="28" alt="Threads"/></a> &nbsp;
@@ -212,6 +222,6 @@ For practical collaboration around Android, local AI, Linux tooling or business 
 
 <div align="center">
 
-<sub>NEURAL LINK / SYSTEMS CONNECTED / BUILT WITH CURIOSITY. GROUNDED IN EVIDENCE.</sub>
+<sub>SOFTWARE SYSTEMS · DEVICE ENGINEERING · LOCAL INTELLIGENCE</sub>
 
 </div>
