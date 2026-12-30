@@ -47,7 +47,7 @@ I’m especially interested in **on-device intelligence**, **privacy-first compu
 
 **ARM64 Linux workstation · First project**
 
-A no-root Linux desktop and development workspace for ARM64 Android, combining native Termux with managed PRoot environments.
+<p align="justify">A no-root Linux desktop and development workspace for ARM64 Android, combining native Termux with managed PRoot environments.</p>
 
 - Debian, Ubuntu, Kali Linux and Alpine environments
 - Xfce desktop through Termux:X11
@@ -69,7 +69,7 @@ PRoot provides a user-space environment; it is not a security boundary. Graphics
 
 **Native Android computing · Second project**
 
-An offline-first Android environment for personal computing and local AI, built within the standard Android app sandbox.
+<p align="justify">An offline-first Android environment for personal computing and local AI, built within the standard Android app sandbox.</p>
 
 - Kotlin and Jetpack Compose application
 - Native terminal/PTY and app-private workspace
@@ -100,7 +100,7 @@ These counts describe the scoped feature catalog; they do not qualify every rece
 
 **Business operations · Third project**
 
-A Bengali-first Android product for shops, services and institutions, starting with an Owner Edition designed around everyday business operations.
+<p align="justify">A Bengali-first Android product for shops, services and institutions, starting with an Owner Edition designed around everyday business operations.</p>
 
 - Daily business workflows and record keeping
 - Customer and transaction information
@@ -122,7 +122,7 @@ Foundation and Phase 1 are in progress. Connected multi-role, education, commerc
 
 **Local AI and automation runtime · Fourth project**
 
-A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
+<p align="justify">A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.</p>
 
 - Offline GGUF model workflows
 - ARM64 llama.cpp CPU inference
@@ -138,11 +138,23 @@ CPU is the supported inference backend. GPU/NPU acceleration is not claimed. Rep
 
 </details>
 
-### Supporting toolchain · ADT
+<div align="center">
 
-Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian. The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro with Android 16 / API 36.
+### 🧰 Supporting toolchain
 
-[Repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
+<img src="./assets/supporting-adt.svg" width="100%" alt="ADT — ARM64 Android Developer Toolchain"/>
+
+**ADT · Android Developer Toolchain**
+
+</div>
+
+<p align="justify">Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian. The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro with Android 16 / API 36.</p>
+
+<div align="center">
+
+[Explore ADT repository](https://github.com/soobujmiah/adt) · [Real-device validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
+
+</div>
 
 ---
 
@@ -173,19 +185,15 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=kotlin,dart,flutter" alt="Kotlin, Dart and Flutter" height="48"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=cpp,python,bash" alt="C++, Python and Bash" height="48"/>
+<img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,cpp,python,bash" alt="Kotlin, Dart, Flutter, C++, Python and Bash" height="48"/>
 
 **Platforms & systems**
 
-<img src="https://skillicons.dev/icons?i=android,linux,debian" alt="Android, Linux and Debian" height="48"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,cmake,sqlite" alt="Git, GitHub, CMake and SQLite" height="48"/>
+<img src="https://skillicons.dev/icons?i=android,linux,debian,git,github,cmake" alt="Android, Linux, Debian, Git, GitHub and CMake" height="48"/>
 
 </div>
 
-Additional areas: Vulkan, Termux, llama.cpp, GitHub Actions, native Android tooling and ARM64 runtime diagnostics. Vulkan, Termux, llama.cpp, GitHub Actions, native Android tooling and ARM64 runtime diagnostics.
+Additional areas: Vulkan, Termux, llama.cpp, SQLite, GitHub Actions, native Android tooling and ARM64 runtime diagnostics.
 
 <div align="center">
 
@@ -215,6 +223,12 @@ My default priorities are privacy, offline capability, least privilege, maintain
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=071b13&color=9de7b5&line=35d07f&point=eafff0&area=true&area_color=14532d&hide_border=true" width="100%" alt="GitHub contribution activity graph in green"/>
 
+<p><strong>Live contribution calendar</strong></p>
+
+<img src="https://ghchart.rshah.org/35d07f/soobujmiah" width="100%" alt="Live GitHub contribution calendar in emerald green"/>
+
+<p><img src="https://cdn.simpleicons.org/github/9de7b5" width="22" height="22" alt="GitHub"/> &nbsp; <strong>GitHub profile statistics</strong></p>
+
 <img src="https://github-readme-stats.vercel.app/api?username=soobujmiah&show_icons=true&hide_border=true&bg_color=071b13&title_color=9de7b5&text_color=c7e8d1&icon_color=35d07f&ring_color=35d07f" height="165" alt="GitHub profile statistics"/>
 
 </div>
@@ -230,22 +244,17 @@ If you’re building something practical around Android, local AI, Linux tooling
 
 <div align="center">
 
-| | | |
-|:---:|:---:|:---:|
-| [<img src="https://cdn.simpleicons.org/github/9de7b5" width="28" alt="GitHub"/>](https://github.com/soobujmiah) | [<img src="https://cdn.simpleicons.org/linkedin/9de7b5" width="28" alt="LinkedIn"/>](https://linkedin.com/in/soobujmiah) | [<img src="https://cdn.simpleicons.org/x/9de7b5" width="28" alt="X"/>](https://x.com/soobujmiah) |
-| GitHub | LinkedIn | X |
-| [<img src="https://cdn.simpleicons.org/instagram/9de7b5" width="28" alt="Instagram"/>](https://instagram.com/soobujmiah) | [<img src="https://cdn.simpleicons.org/threads/9de7b5" width="28" alt="Threads"/>](https://threads.net/@soobujmiah) | [<img src="https://cdn.simpleicons.org/facebook/9de7b5" width="28" alt="Facebook"/>](https://facebook.com/soobujmiah) |
-| Instagram | Threads | Facebook |
-| [<img src="https://cdn.simpleicons.org/youtube/9de7b5" width="28" alt="YouTube"/>](https://youtube.com/@soobujmiah) | [<img src="https://cdn.simpleicons.org/telegram/9de7b5" width="28" alt="Telegram"/>](https://t.me/soobujmiah) | [<img src="https://cdn.simpleicons.org/whatsapp/9de7b5" width="28" alt="WhatsApp"/>](https://wa.me/8801617040846) |
-| YouTube | Telegram | WhatsApp |
-| [<img src="https://cdn.simpleicons.org/devdotto/9de7b5" width="28" alt="DEV"/>](https://dev.to/soobujmiah) | [<img src="https://cdn.simpleicons.org/medium/9de7b5" width="28" alt="Medium"/>](https://medium.com/@soobujmiah) | [<img src="https://cdn.simpleicons.org/hashnode/9de7b5" width="28" alt="Hashnode"/>](https://hashnode.com/@soobujmiah) |
-| DEV | Medium | Hashnode |
-| [<img src="https://cdn.simpleicons.org/stackoverflow/9de7b5" width="28" alt="Stack Overflow"/>](https://stackoverflow.com/users/33137111/soobujmiah) | [<img src="https://cdn.simpleicons.org/huggingface/9de7b5" width="28" alt="Hugging Face"/>](https://huggingface.co/soobujmiah) | [<img src="https://cdn.simpleicons.org/aboutdotme/9de7b5" width="28" alt="About.me"/>](https://about.me/soobujmiah) |
-| Stack Overflow | Hugging Face | About.me |
-| [<img src="https://cdn.simpleicons.org/peerlist/9de7b5" width="28" alt="Peerlist"/>](https://peerlist.io/soobujmiah) | [<img src="https://cdn.simpleicons.org/wordpress/9de7b5" width="28" alt="WordPress"/>](https://soobujmiah.wordpress.com/) | [<img src="https://cdn.simpleicons.org/producthunt/9de7b5" width="28" alt="Product Hunt"/>](https://www.producthunt.com/@soobujmiah) |
-| Peerlist | WordPress | Product Hunt |
-| [<img src="https://cdn.simpleicons.org/buymeacoffee/9de7b5" width="28" alt="Buy Me a Coffee"/>](https://buymeacoffee.com/soobujmiah) | [<img src="https://cdn.simpleicons.org/patreon/9de7b5" width="28" alt="Patreon"/>](https://www.patreon.com/soobujmiah) | [<img src="https://cdn.simpleicons.org/gravatar/9de7b5" width="28" alt="Gravatar"/>](https://gravatar.com/soobujmiah) |
-| Buy Me a Coffee | Patreon | Gravatar |
+[<img src="https://cdn.simpleicons.org/github/9de7b5" width="20" height="20" alt="GitHub"/> GitHub](https://github.com/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/linkedin/9de7b5" width="20" height="20" alt="LinkedIn"/> LinkedIn](https://linkedin.com/in/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/x/9de7b5" width="20" height="20" alt="X"/> X](https://x.com/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/instagram/9de7b5" width="20" height="20" alt="Instagram"/> Instagram](https://instagram.com/soobujmiah)
+
+[<img src="https://cdn.simpleicons.org/threads/9de7b5" width="20" height="20" alt="Threads"/> Threads](https://threads.net/@soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/facebook/9de7b5" width="20" height="20" alt="Facebook"/> Facebook](https://facebook.com/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/youtube/9de7b5" width="20" height="20" alt="YouTube"/> YouTube](https://youtube.com/@soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/telegram/9de7b5" width="20" height="20" alt="Telegram"/> Telegram](https://t.me/soobujmiah)
+
+[<img src="https://cdn.simpleicons.org/whatsapp/9de7b5" width="20" height="20" alt="WhatsApp"/> WhatsApp](https://wa.me/8801617040846) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/devdotto/9de7b5" width="20" height="20" alt="DEV"/> DEV](https://dev.to/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/medium/9de7b5" width="20" height="20" alt="Medium"/> Medium](https://medium.com/@soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/hashnode/9de7b5" width="20" height="20" alt="Hashnode"/> Hashnode](https://hashnode.com/@soobujmiah)
+
+[<img src="https://cdn.simpleicons.org/stackoverflow/9de7b5" width="20" height="20" alt="Stack Overflow"/> Stack Overflow](https://stackoverflow.com/users/33137111/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/huggingface/9de7b5" width="20" height="20" alt="Hugging Face"/> Hugging Face](https://huggingface.co/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/aboutdotme/9de7b5" width="20" height="20" alt="About.me"/> About.me](https://about.me/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/peerlist/9de7b5" width="20" height="20" alt="Peerlist"/> Peerlist](https://peerlist.io/soobujmiah)
+
+[<img src="https://cdn.simpleicons.org/wordpress/9de7b5" width="20" height="20" alt="WordPress"/> WordPress](https://soobujmiah.wordpress.com/) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/producthunt/9de7b5" width="20" height="20" alt="Product Hunt"/> Product Hunt](https://www.producthunt.com/@soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/buymeacoffee/9de7b5" width="20" height="20" alt="Buy Me a Coffee"/> Buy Me a Coffee](https://buymeacoffee.com/soobujmiah) &nbsp; · &nbsp; [<img src="https://cdn.simpleicons.org/patreon/9de7b5" width="20" height="20" alt="Patreon"/> Patreon](https://www.patreon.com/soobujmiah)
+
+[<img src="https://cdn.simpleicons.org/gravatar/9de7b5" width="20" height="20" alt="Gravatar"/> Gravatar](https://gravatar.com/soobujmiah)
 
 </div>
 
