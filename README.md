@@ -2,13 +2,6 @@
 
 <img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — glitch identity and Android, local AI, ARM64 systems pipeline"/>
 
-<a href="#engineering-identity">◈ ENGINEERING IDENTITY</a> &nbsp; · &nbsp;
-<a href="#projects-in-development">⌘ PROJECTS</a> &nbsp; · &nbsp;
-<a href="#toolchain-compute">⚙ TOOLCHAIN</a> &nbsp; · &nbsp;
-<a href="#engineering-method">⌁ METHOD</a> &nbsp; · &nbsp;
-<a href="#activity-contributions">▦ ACTIVITY</a> &nbsp; · &nbsp;
-<a href="#contact-collaboration">✉ CONTACT</a>
-
 </div>
 
 <a id="engineering-identity"></a>
@@ -28,27 +21,14 @@ My engineering focus is to make software useful under real constraints: **privac
 
 </div>
 
-**Engineering principles**
-
-- **Privacy-first:** user data and capabilities stay within explicit boundaries.
-- **Offline-capable:** core workflows should remain useful without constant connectivity.
-- **Least privilege:** permissions are scoped, visible and user-controlled.
-- **Evidence-led:** implementation, automated tests, CI and device validation are reported separately.
 
 ---
-
-<a id="project-notes"></a>
-<div align="center">
-
-**PROJECT NOTES**
-
-</div>
-
-I work on a small set of connected engineering initiatives. Each has a distinct purpose, defined scope and explicit boundary between implemented, in-progress and planned capabilities.
 
 <a id="projects-in-development"></a>
 <div align="center">
 <img src="./assets/section-projects-neon.svg" width="100%" alt="Projects in development — focused products and clear engineering scope"/>
+
+<sub>A SMALL SET OF CONNECTED ENGINEERING INITIATIVES</sub>
 </div>
 
 <details>
