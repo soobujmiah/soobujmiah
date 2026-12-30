@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">ADT — Android Developer Toolchain</title>
+<desc id="d">Supporting ARM64 Android SDK build and platform tools for Linux environments.</desc>
+<defs>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c56a"/><stop offset=".55" stop-color="#9de7b5"/><stop offset="1" stop-color="#35d07f"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="4" y="8" width="1192" height="174" rx="22" fill="#0b2118" stroke="#c69b4b" stroke-width="2"/>
+<path d="M30 145H1170" stroke="#35513c" stroke-width="1"/>
+<rect x="42" y="42" width="94" height="94" rx="18" fill="#182f21" stroke="url(#a)" stroke-width="2"/>
+<text x="89" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="url(#a)" filter="url(#glow)">ADT</text>
+<text x="170" y="86" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="2" fill="#c8f4d5">ANDROID DEVELOPER TOOLCHAIN</text>
+<text x="172" y="121" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="3" fill="#b9cdbf">ARM64 SDK · BUILD-TOOLS · PLATFORM-TOOLS</text>
+<rect x="1000" y="52" width="145" height="34" rx="17" fill="#263b25" stroke="#c69b4b"/>
+<text x="1072" y="75" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#f4d18a">SUPPORTING</text>
+<circle cx="1120" cy="119" r="5" fill="#35d07f"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
