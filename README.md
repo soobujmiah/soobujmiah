@@ -145,7 +145,7 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 <a href="https://developer.android.com/"><img src="./icon-android.svg" width="76" alt="Android"/></a>
 <a href="https://www.linux.org/"><img src="./icon-linux.svg" width="76" alt="Linux"/></a>
-<a href="https://www.arm.com/"><img src="./icon-linux.svg" width="76" alt="ARM64 Linux"/></a>
+<a href="https://www.arm.com/"><img src="./assets/icon-arm64.svg" width="76" alt="ARM64 computing"/></a>
 <a href="https://github.com/termux/termux-app"><img src="./icon-termux.svg" width="76" alt="Termux"/></a>
 
 **COMPUTE & AI TOOLING**
