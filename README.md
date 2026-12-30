@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg?v=12" alt="Sobuj Miah — Independent Software and AI Systems Engineer" width="100%" />
+<img src="./assets/profile-banner.svg?v=13" alt="Sobuj Miah — Independent Software and AI Systems Engineer" width="100%" />
 
 <p>
 <a href="https://github.com/soobujmiah"><img src="https://img.shields.io/badge/GitHub-soobujmiah-10251a?style=flat-square&logo=github&logoColor=86efac" alt="GitHub"/></a>
