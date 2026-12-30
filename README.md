@@ -2,10 +2,7 @@
 
 <img src="./assets/profile-banner.svg?v=15" alt="Sobuj Miah — Independent Software and AI Systems Engineer" width="100%"/>
 
-<a href="#project-lab"><img src="https://img.shields.io/badge/Explore-Project_Lab-6d28d9?style=for-the-badge&logo=github&logoColor=ffffff" alt="Explore projects"/></a>
-<a href="#engineering-focus"><img src="https://img.shields.io/badge/Explore-Capabilities-0e7490?style=for-the-badge&logo=probot&logoColor=ffffff" alt="Explore capabilities"/></a>
-<a href="#engineering-method"><img src="https://img.shields.io/badge/Inspect-Workflow-b45309?style=for-the-badge&logo=gitbook&logoColor=ffffff" alt="Inspect workflow"/></a>
-<a href="https://soobujmiah.github.io"><img src="https://img.shields.io/badge/Visit-Portfolio-047857?style=for-the-badge&logo=githubpages&logoColor=ffffff" alt="Portfolio"/></a>
+<p><a href="#project-lab">Projects</a> &nbsp;·&nbsp; <a href="#engineering-focus">What I build</a> &nbsp;·&nbsp; <a href="#technology-stack">Tech stack</a> &nbsp;·&nbsp; <a href="#services--contact">Connect</a></p>
 
 **Independent Software & AI Systems Engineer**
 
@@ -17,7 +14,7 @@ On-device AI · Android · ARM64 Linux · Native Tooling · Applied Software
 
 ---
 
-## Quick navigation
+## Explore the profile
 
 | [01 · Capabilities](#engineering-focus) | [02 · Project Lab](#project-lab) | [03 · Systems Map](#systems-map) |
 |:---:|:---:|:---:|
@@ -25,7 +22,7 @@ On-device AI · Android · ARM64 Linux · Native Tooling · Applied Software
 
 I design and build practical software systems across native Android, ARM64 Linux, local AI and business operations. My work spans application architecture, device-level experimentation, native toolchains and evidence-led delivery.
 
-> **Engineering standard:** implementation, automated tests, CI results, physical-device validation and experiments are separate evidence states. A feature is not considered verified merely because its source exists or its build succeeds.
+> I enjoy turning practical problems into useful software—from early experiments and architecture to implementation, testing and real-device feedback.
 
 <img src="./assets/section-01-focus.svg" alt="01 Engineering Focus — Capabilities and disciplines" width="100%"/>
 
@@ -83,7 +80,7 @@ I design and build practical software systems across native Android, ARM64 Linux
 
 ## Project lab
 
-Projects are ordered by current engineering and product priority. Each system has its own repository, technical boundary and delivery status.
+A look at the systems I’m actively building. Open each project to see its purpose, current scope and technical details.
 
 ### <img src="https://img.shields.io/badge/01-DROIDNUX-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="DroidNux"/> Native Android Computing
 
@@ -234,7 +231,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-04-method.svg" alt="04 Engineering Method — Delivery and verification gates" width="100%"/>
 
-## Engineering method
+## How I build
 
 <div align="center">
 
@@ -264,7 +261,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 | Release | Versioned artifacts, release notes and rollback considerations |
 | Documentation | Updated technical records, limitations and remaining work |
 
-**Rule:** CI success alone does not prove physical-device behavior. Unsupported or unqualified paths remain clearly labelled.
+I keep build results, automated tests and real-device behavior distinct, so project status stays useful and honest.
 
 </details>
 
@@ -281,7 +278,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-05-stack.svg" alt="05 Technology Stack — Languages, platforms and tooling" width="100%"/>
 
-## Technology stack
+## Tools I work with
 
 <details>
 <summary><img src="https://img.shields.io/badge/LANGUAGES-0891b2?style=flat-square" alt="Languages"/> &nbsp; <strong>Languages & application development</strong></summary>
@@ -325,7 +322,7 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 
 <img src="./assets/section-06-connect.svg" alt="06 Services and Contact — Professional links and collaboration" width="100%"/>
 
-## Services & contact
+## Work with me
 
 | Service | Details |
 |---|---|
@@ -347,6 +344,6 @@ Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, includi
 <a href="https://t.me/soobujmiah"><img src="https://img.shields.io/badge/TELEGRAM-0284c7?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 <a href="https://x.com/soobujmiah"><img src="https://img.shields.io/badge/X-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
-<sub>INDEPENDENT ENGINEERING / PRIVACY-FIRST SYSTEMS / EVIDENCE-LED DELIVERY</sub>
+<sub>BUILDING USEFUL SOFTWARE · EXPLORING SYSTEMS · LEARNING BY MAKING</sub>
 
 </div>
