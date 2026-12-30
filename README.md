@@ -144,7 +144,6 @@ A Bengali-first Android business and institution operations product, beginning w
 | Trust | Auditable corrections and private cost/margin handling |
 | Adaptation | Workflows by business type |
 
-<badge></badge>
 - **In progress:** Foundation and Phase 1.
 - **Planned, not shipped:** connected multi-role, education, commerce and backend capabilities.
 
