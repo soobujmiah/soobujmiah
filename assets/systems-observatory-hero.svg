@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
+<title id="t">Sobuj Miah — Systems Observatory</title><desc id="d">A technical observatory interface for software and AI systems engineering.</desc>
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#34413d" stroke-width=".8"/></pattern><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1211"/><stop offset="1" stop-color="#17231e"/></linearGradient></defs>
+<rect width="1200" height="390" rx="16" fill="url(#bg)"/><rect width="1200" height="390" rx="16" fill="url(#g)"/>
+<path d="M0 74H1200M0 320H1200" stroke="#53655b" opacity=".5"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="52" y="45" fill="#a5b6aa" font-size="12" letter-spacing="3">SYSTEMS OBSERVATORY / ENGINEERING PROFILE</text>
+<text x="52" y="145" fill="#f1f4ee" font-size="62" font-weight="700" letter-spacing="-3">SOBUJ MIAH</text>
+<text x="56" y="188" fill="#e3a36e" font-size="19">INDEPENDENT SOFTWARE &amp; AI SYSTEMS ENGINEER</text>
+<text x="56" y="231" fill="#b4c2b8" font-size="16">I build practical systems across device software, local intelligence</text>
+<text x="56" y="256" fill="#b4c2b8" font-size="16">and ARM64 computing—then measure what actually works.</text>
+<text x="56" y="355" fill="#819187" font-size="11" letter-spacing="2">OBSERVE  /  ARCHITECT  /  BUILD  /  VERIFY</text>
+<text x="825" y="111" fill="#819187" font-size="11" letter-spacing="2">LIVE SYSTEM MAP</text>
+</g>
+<g fill="none" stroke="#e3a36e" stroke-width="1.5"><circle cx="970" cy="210" r="105" opacity=".6"/><circle cx="970" cy="210" r="70" opacity=".45"/><path d="M850 210H1090M970 90V330M895 135L1045 285M1045 135L895 285" opacity=".55"/><path d="M970 105L1018 180L970 210L920 180Z" fill="#e3a36e" fill-opacity=".13"/></g>
+<g fill="#e3a36e"><circle cx="970" cy="105" r="5"/><circle cx="1075" cy="210" r="5"/><circle cx="970" cy="315" r="5"/><circle cx="865" cy="210" r="5"/></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#d8e1da"><text x="1000" y="102">ANDROID</text><text x="1082" y="214">LOCAL AI</text><text x="1000" y="331">ARM64</text><text x="790" y="214">PRODUCTS</text></g>
+<rect x="52" y="282" width="485" height="1" fill="#53655b"/><text x="56" y="305" fill="#e3a36e" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="1">PRIVACY-FIRST · OFFLINE-CAPABLE · EVIDENCE-LED</text>
+</svg>
