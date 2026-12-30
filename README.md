@@ -1,224 +1,247 @@
 <div align="center">
 
-<img src="./assets/neural-link-hero.svg" width="100%" alt="Neural Link — Sobuj Miah, independent software and AI systems engineer"/>
+<img src="./assets/profile-hero-glitch-aurora.svg" width="100%" alt="Sobuj Miah — glitch and aurora animated engineering identity"/>
 
-<a href="#identity-core">IDENTITY</a> &nbsp; ◈ &nbsp;
-<a href="#project-nodes">PROJECT NODES</a> &nbsp; ◈ &nbsp;
-<a href="#toolchain-signals">TOOLCHAIN</a> &nbsp; ◈ &nbsp;
-<a href="#build-protocol">METHOD</a> &nbsp; ◈ &nbsp;
-<a href="#open-channel">CONTACT</a>
+<a href="#engineering-identity">◈ ENGINEERING IDENTITY</a> &nbsp; · &nbsp;
+<a href="#projects-in-development">⌘ PROJECTS</a> &nbsp; · &nbsp;
+<a href="#toolchain-compute">⚙ TOOLCHAIN</a> &nbsp; · &nbsp;
+<a href="#engineering-method">⌁ METHOD</a> &nbsp; · &nbsp;
+<a href="#activity-contributions">▦ ACTIVITY</a> &nbsp; · &nbsp;
+<a href="#contact-collaboration">✉ CONTACT</a>
 
 </div>
+
+<a id="engineering-identity"></a>
+<div align="center">
+<img src="./assets/section-identity-v3.svg" width="100%" alt="Engineering identity — Android systems, local AI and ARM64 computing"/>
+</div>
+
+I’m an **Independent Software & AI Systems Engineer** building practical systems across **Android, local AI and ARM64 computing**.
+
+My engineering focus is to make software useful under real constraints: **privacy-first design, offline capability, least-privilege access and evidence-backed reliability**.
 
 <div align="center">
 
-**ANDROID SYSTEMS** &nbsp; ◈ &nbsp; **LOCAL AI** &nbsp; ◈ &nbsp; **ARM64 COMPUTING**
+<a href="https://developer.android.com/"><img src="./icon-android.svg" width="88" height="88" alt="Android systems"/></a>
+<a href="https://github.com/ggml-org/llama.cpp"><img src="./icon-llama.svg" width="88" height="88" alt="Local AI"/></a>
+<a href="https://www.arm.com/architecture"><img src="./icon-linux.svg" width="88" height="88" alt="ARM64 and Linux computing"/></a>
 
 </div>
 
-<img src="./assets/neural-section-focus.svg" width="100%" alt="Identity and engineering focus"/>
+**Engineering principles**
 
-## Identity / Core
+- **Privacy-first:** user data and capabilities stay within explicit boundaries.
+- **Offline-capable:** core workflows should remain useful without constant connectivity.
+- **Least privilege:** permissions are scoped, visible and user-controlled.
+- **Evidence-led:** implementation, automated tests, CI and device validation are reported separately.
 
-I’m an independent software and AI systems engineer working across **Android software, local AI, ARM64 computing and practical product systems**. I move between architecture, implementation, device-level experiments and real workflows.
+---
 
-My focus is not technology for a polished demo. I care about systems that remain useful under real constraints: explicit permissions, inspectable behavior, reproducible checks and honest capability boundaries.
-
+<a id="project-notes"></a>
 <div align="center">
 
-| CORE PRINCIPLE | ENGINEERING SIGNAL |
-|:---:|:---|
-| Privacy-first | Data and capabilities stay within clear boundaries |
-| Offline-capable | Useful workflows should not depend on constant connectivity |
-| Least privilege | Access is explicit, scoped and user-controlled |
-| Evidence-led | Implementation, tests and device validation are distinct |
+**PROJECT NOTES**
 
 </div>
 
-**Current engineering surfaces:** Android application architecture · local inference · Linux userlands · ARM64 toolchains · system diagnostics · Bengali-first product workflows.
+I work on a small set of connected engineering initiatives. Each has a distinct purpose, defined scope and explicit boundary between implemented, in-progress and planned capabilities.
 
-<img src="./assets/neural-section-projects.svg" width="100%" alt="Project nodes"/>
+<a id="projects-in-development"></a>
+<div align="center">
+<img src="./assets/section-projects-v3.svg" width="100%" alt="Projects in development — focused products and clear engineering scope"/>
+</div>
 
-## Project Nodes
+<details>
+<summary><strong>🟢 TERNUX</strong> — ARM64 Linux workspace on Android</summary>
 
-Four independent products and engineering systems, each solving a distinct problem.
+A no-root Linux desktop and development workspace combining native Termux with managed PRoot environments.
 
-<img src="./assets/neural-link-network.svg" width="100%" alt="Animated neural network connecting Ternux, DroidNux, Songjog and LAI"/>
+- Debian and other Linux userlands; Xfce via Termux:X11.
+- CLI, GTK/TUI utilities and local browser control.
+- Turnip/Zink, VirGL and software-rendering paths vary by device.
 
-### 01 / TERNUX
-**ARM64 Linux workstation for Android**
-
-A no-root Linux desktop and development workspace for ARM64 Android, combining native Termux with managed PRoot environments.
-
-- **Userlands:** Debian, Ubuntu, Kali Linux and Alpine
-- **Desktop:** Xfce through Termux:X11
-- **Interfaces:** CLI, GTK manager, TUI and loopback browser control center
-- **Graphics:** Zink/Turnip, VirGL and software-rendering paths, depending on device support
-
-*Boundary:* PRoot provides a user-space environment; it is not a security boundary. Graphics and desktop capabilities vary by device and configuration.
+**Boundary:** PRoot is a user-space environment, not a security boundary. Graphics support is device/configuration dependent.
 
 [Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
 
----
+</details>
 
-### 02 / DROIDNUX
-**Native Android computing and local AI**
+<details>
+<summary><strong>🔷 DROIDNUX</strong> — Native Android computing and local AI</summary>
 
-An offline-first Android environment for personal computing and local AI, built within the standard Android app sandbox.
+An offline-first Android environment for personal computing and local inference, within the standard Android app sandbox.
 
-- **Application:** Kotlin and Jetpack Compose
-- **Runtime:** Native terminal/PTY and app-private workspace
-- **Security:** Scoped storage and permission-aware file access
-- **AI:** CPU local-LLM inference, embeddings and controlled agent foundations
-- **Acceleration:** Vulkan compute experiments; GPU/NPU acceleration is not presented as generally supported
+- Kotlin / Jetpack Compose, native terminal and app-private workspace.
+- Scoped storage and permission-aware file access.
+- CPU local-LLM inference; Vulkan compute is experimental.
 
-**Feature catalog snapshot**
+**Feature catalog:** 39 verified · 4 in progress · 18 implemented but unverified · 150 not started (211 total).
 
-| State | Count |
-|:--|--:|
-| Verified | 39 |
-| In progress | 4 |
-| Implemented, not yet verified | 18 |
-| Not started | 150 |
-| **Total** | **211** |
-
-These counts describe the scoped feature catalog, not qualification of every recent change. Xeno design-system source has merged with CI passing; emulator/physical-device visual acceptance and X7 owner acceptance remain open. M1 security and reliability validation is not complete.
+Xeno design-system source has merged with CI passing. Emulator/physical-device visual acceptance, X7 owner acceptance and M1 security/reliability validation remain open.
 
 [Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md) · [Issues](https://github.com/soobujmiah/droidnux/issues)
 
----
+</details>
 
-### 03 / SONGJOG
-**Bengali-first business operations**
+<details>
+<summary><strong>🟠 SONGJOG</strong> — Bengali-first business operations</summary>
 
-A Bengali-first Android product for shops, services and institutions, starting with an Owner Edition designed around everyday business operations.
+An Android product for shops, services and institutions, beginning with an Owner Edition.
 
-- Daily business workflows and record keeping
-- Customer and transaction information
-- Auditable corrections and practical owner controls
-- Workflows adaptable to different business types
+- Everyday business records and customer/transaction information.
+- Practical owner controls and auditable corrections.
+- Workflows designed for local business operations.
 
-*Scope boundary:* Foundation and Phase 1 are in progress. Connected multi-role, education, commerce and backend capabilities are planned—not represented as shipped.
+**Status boundary:** Foundation and Phase 1 are in progress. Multi-role, education, commerce and connected backend capabilities are planned.
 
 [Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md) · [Issues](https://github.com/soobujmiah/songjog/issues)
 
----
+</details>
 
-### 04 / LAI
-**Local AI and automation runtime**
+<details>
+<summary><strong>🟣 LAI</strong> — Local AI and automation runtime</summary>
 
 A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
-- Offline GGUF model workflows
-- ARM64 llama.cpp CPU inference
-- Typed tool policies and explicit confirmation
-- Accessibility and Shizuku-backed Android operations
+- GGUF model workflows and ARM64 llama.cpp CPU inference.
+- Typed tool policies and explicit action confirmation.
+- Accessibility and Shizuku-backed Android operations.
 
-*Runtime boundary:* CPU is the supported inference backend. GPU/NPU acceleration is not claimed. Reply correctness and behavior on newer devices require owner validation.
+**Runtime boundary:** CPU is the supported inference backend. GPU/NPU acceleration is not claimed; newer-device behavior requires owner validation.
 
 [Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md) · [Issues](https://github.com/soobujmiah/lai/issues)
 
-### Supporting node / ADT
+</details>
 
-**Android Developer Toolchain** — Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
+<details>
+<summary><strong>⚙ ADT</strong> — Android Developer Toolchain</summary>
 
-The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro with Android 16 / API 36.
+Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
-[ADT repository](https://github.com/soobujmiah/adt) · [Real-device build validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
+The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro / Android 16 / API 36.
 
-<img src="./assets/neural-section-stack.svg" width="100%" alt="Toolchain and engineering signals"/>
+[Repository](https://github.com/soobujmiah/adt) · [Real-device build validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
 
-## Toolchain / Signals
+</details>
+
+---
+
+<a id="toolchain-compute"></a>
+<div align="center">
+<img src="./assets/section-toolchain-v3.svg" width="100%" alt="Toolchain and compute — languages, platforms and runtime technologies"/>
+</div>
 
 <div align="center">
 
-**LANGUAGES, FRAMEWORKS, PLATFORMS & COMPUTE**
+**LANGUAGES & FRAMEWORKS**
 
-<img src="./assets/engineering-toolchain.svg" width="100%" alt="Unified visual map of languages, platforms and runtime technologies"/>
+<a href="https://kotlinlang.org/"><img src="./icon-kotlin.svg" width="76" alt="Kotlin"/></a>
+<a href="https://dart.dev/"><img src="./icon-dart.svg" width="76" alt="Dart"/></a>
+<a href="https://flutter.dev/"><img src="./icon-flutter.svg" width="76" alt="Flutter"/></a>
+<a href="https://isocpp.org/"><img src="./icon-cpp.svg" width="76" alt="C++"/></a>
+<a href="https://www.python.org/"><img src="./icon-python.svg" width="76" alt="Python"/></a>
 
+**PLATFORMS & SYSTEMS**
 
+<a href="https://developer.android.com/"><img src="./icon-android.svg" width="76" alt="Android"/></a>
+<a href="https://www.linux.org/"><img src="./icon-linux.svg" width="76" alt="Linux"/></a>
+<a href="https://www.arm.com/"><img src="./icon-linux.svg" width="76" alt="ARM64 Linux"/></a>
+<a href="https://github.com/termux/termux-app"><img src="./icon-termux.svg" width="76" alt="Termux"/></a>
 
-**ADDITIONAL COMPUTE & ENGINEERING**
+**COMPUTE & AI TOOLING**
 
-Vulkan · Termux · llama.cpp · GGUF · GitHub Actions · ARM64 · Jetpack Compose
+<a href="https://www.vulkan.org/"><img src="./icon-vulkan.svg" width="76" alt="Vulkan"/></a>
+<a href="https://github.com/ggml-org/llama.cpp"><img src="./icon-llama.svg" width="76" alt="llama.cpp"/></a>
+<a href="https://github.com/ggml-org/ggml"><img src="./icon-gguf.svg" width="76" alt="GGUF and GGML"/></a>
+<a href="https://github.com/features/actions"><img src="./icon-actions.svg" width="76" alt="GitHub Actions"/></a>
 
 </div>
 
-<img src="./assets/neural-section-method.svg" width="100%" alt="Engineering method"/>
+---
 
-## Build Protocol
+<a id="engineering-method"></a>
+<div align="center">
+<img src="./assets/section-method-v3.svg" width="100%" alt="Engineering method — discover, design, build and verify"/>
+</div>
 
 <div align="center">
 
-| 01 / DISCOVER | 02 / MODEL | 03 / IMPLEMENT |
-|:---:|:---:|:---:|
-| Understand constraints | Define architecture | Make focused changes |
-| **04 / TEST** | **05 / MEASURE** | **06 / REFINE** |
-| Verify behavior | Collect evidence | Improve safely |
+**01 — DISCOVER**  
+Understand requirements, constraints and failure modes.
+
+↓  
+
+**02 — DESIGN**  
+Define architecture, interfaces, security boundaries and acceptance criteria.
+
+↓  
+
+**03 — BUILD**  
+Implement focused, reviewable changes.
+
+↓  
+
+**04 — VERIFY**  
+Run tests, inspect CI evidence and validate on target devices where required.
 
 </div>
 
-I distinguish source implementation from automated test results, CI evidence and real-device validation. Experimental or unverified capabilities are labelled as such. I prefer small, reviewable changes, explicit permissions and maintainable foundations over claims that cannot be demonstrated.
+I distinguish **implemented**, **tested**, **CI-passed** and **device-verified** states. Experimental capabilities are labelled honestly; security-sensitive actions remain explicit and permission-scoped.
 
-## Activity / Live Signals
+---
+
+<a id="activity-contributions"></a>
+<div align="center">
+<img src="./assets/section-activity-v3.svg" width="100%" alt="Activity and contributions — public development history"/>
+</div>
 
 <div align="center">
 
-**Contribution history**
+**CONTRIBUTION HISTORY**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-**Animated neural signal**
-
-<img src="./assets/activity-signal.svg" width="100%" alt="Continuously animated neural waveform; decorative visualization, not contribution data"/>
-
-**Contribution calendar**
+**CONTRIBUTION CALENDAR**
 
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar"/>
 
-**Neural activity grid**
-
-<img src="./assets/synaptic-calendar.svg" width="100%" alt="Animated decorative neural grid, not contribution counts"/>
-
 </div>
 
-<sub>Activity graphics are generated by third-party services and may be delayed or unavailable. They are public activity signals, not a measure of engineering quality.</sub>
+<sub>These are live third-party activity visualizations, subject to provider refresh and availability. They reflect public contribution history, not engineering quality. GitHub README cannot run JavaScript over these remote images; their data stays live, but cell-level animation is not controllable here.</sub>
 
-<img src="./assets/neural-section-contact.svg" width="100%" alt="Contact and collaboration channel"/>
+---
 
-## Open Channel
-
-For practical collaboration around Android, local AI, Linux tooling or business software:
-
+<a id="contact-collaboration"></a>
 <div align="center">
+<img src="./assets/section-contact-v3.svg" width="100%" alt="Contact and collaboration — professional network and direct channels"/>
 
-<a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="28" height="28" alt="GitHub"/></a> &nbsp;
+For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
+
+<a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="30" height="30" alt="GitHub"/></a> &nbsp;
 <a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn"/></a> &nbsp;
-<a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="28" height="28" alt="X"/></a> &nbsp;
-<a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="28" height="28" alt="Instagram"/></a> &nbsp;
-<a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="28" height="28" alt="Threads"/></a> &nbsp;
-<a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="28" height="28" alt="Facebook"/></a> &nbsp;
-<a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="28" height="28" alt="YouTube"/></a> &nbsp;
-<a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="28" height="28" alt="Telegram"/></a> &nbsp;
-<a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="28" height="28" alt="WhatsApp"/></a> &nbsp;
-<a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="28" height="28" alt="DEV"/></a> &nbsp;
-<a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="28" height="28" alt="Medium"/></a> &nbsp;
-<a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="28" height="28" alt="Hashnode"/></a> &nbsp;
-<a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="28" height="28" alt="Stack Overflow"/></a> &nbsp;
-<a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="28" height="28" alt="Hugging Face"/></a> &nbsp;
-<a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="28" height="28" alt="About.me"/></a> &nbsp;
-<a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="28" height="28" alt="Peerlist"/></a> &nbsp;
-<a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="28" height="28" alt="WordPress"/></a> &nbsp;
-<a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="28" height="28" alt="Product Hunt"/></a> &nbsp;
-<a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="28" height="28" alt="Buy Me a Coffee"/></a> &nbsp;
-<a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="28" height="28" alt="Patreon"/></a> &nbsp;
-<a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="28" height="28" alt="Gravatar"/></a>
+<a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="30" height="30" alt="X"/></a> &nbsp;
+<a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="30" height="30" alt="Instagram"/></a> &nbsp;
+<a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="30" height="30" alt="Threads"/></a> &nbsp;
+<a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="30" height="30" alt="Facebook"/></a> &nbsp;
+<a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="30" height="30" alt="YouTube"/></a> &nbsp;
+<a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="30" height="30" alt="Telegram"/></a> &nbsp;
+<a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="30" height="30" alt="WhatsApp"/></a> &nbsp;
+<a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="30" height="30" alt="DEV"/></a> &nbsp;
+<a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="30" height="30" alt="Medium"/></a> &nbsp;
+<a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="30" height="30" alt="Hashnode"/></a> &nbsp;
+<a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="30" height="30" alt="Stack Overflow"/></a> &nbsp;
+<a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="30" height="30" alt="Hugging Face"/></a> &nbsp;
+<a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="30" height="30" alt="About.me"/></a> &nbsp;
+<a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="30" height="30" alt="Peerlist"/></a> &nbsp;
+<a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="30" height="30" alt="WordPress"/></a> &nbsp;
+<a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="30" height="30" alt="Product Hunt"/></a> &nbsp;
+<a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="30" height="30" alt="Buy Me a Coffee"/></a> &nbsp;
+<a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="30" height="30" alt="Patreon"/></a> &nbsp;
+<a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="30" height="30" alt="Gravatar"/></a>
 
 **[Portfolio](https://soobujmiah.github.io)** · [Email](mailto:soobujmiah@gmail.com) · [WhatsApp](https://wa.me/8801617040846)
 
 </div>
-
----
 
 <div align="center">
 
