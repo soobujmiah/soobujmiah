@@ -7,7 +7,7 @@ from html import escape
 from pathlib import Path
 
 USERNAME = "soobujmiah"
-WIDTH, HEIGHT, CELL, GAP, TOP = 1100, 176, 12, 5, 48
+WIDTH, HEIGHT, CELL, GAP, TOP = 1100, 195, 12, 5, 48
 LEVELS = ("#101d2b", "#174c45", "#16866f", "#31c99e", "#8dffe0")
 
 def graphql_calendar(token: str) -> dict:
@@ -80,7 +80,7 @@ def render_svg(calendar: dict) -> str:
       '<desc id="desc">Real daily GitHub contribution counts. Cell fills preserve contribution levels; active cells receive a subtle animated outline pulse.</desc>',
       '<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#43f5c5"/><stop offset="1" stop-color="#9d7cff"/></linearGradient>',
       '<filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>',
-      '<rect width="1100" height="176" rx="14" fill="#07131e" stroke="#1b3c4a"/>',
+      '<rect width="1100" height="195" rx="14" fill="#07131e" stroke="#1b3c4a"/>',
       '<text x="26" y="27" class="heading">CONTRIBUTION MATRIX</text>',
       f'<text x="1074" y="27" text-anchor="end" class="total">{total:,} contributions · {escape(start)} — {escape(end)}</text>',
       '<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">'
@@ -99,7 +99,7 @@ def render_svg(calendar: dict) -> str:
                 duration = 2.2 + ((wi+row) % 5) * .32
                 out.append(f'<rect x="{x-1}" y="{y-1}" width="{CELL+2}" height="{CELL+2}" rx="3" fill="none" stroke="#baffef" stroke-width="1.1" filter="url(#soft-glow)" stroke-opacity=".12"><animate attributeName="stroke-opacity" values=".08;.88;.08" dur="{duration:.2f}s" begin="{delay:.2f}s" repeatCount="indefinite"/><animate attributeName="stroke-width" values=".8;1.8;.8" dur="{duration:.2f}s" begin="{delay:.2f}s" repeatCount="indefinite"/></rect>')
             out.append("</g>")
-    lx, ly = left + grid_width - 140, 157
+    lx, ly = left + grid_width - 140, 177
     out.append(f'<text x="{lx-44}" y="{ly+9}" class="weekday">LESS</text>')
     for i, color in enumerate(LEVELS):
         out.append(f'<rect x="{lx+i*18}" y="{ly}" width="12" height="12" rx="2.5" fill="{color}" stroke="#294153" stroke-width=".5"/>')
