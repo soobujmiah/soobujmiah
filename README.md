@@ -14,13 +14,11 @@ I focus on software that works under real-world constraints: **privacy-first arc
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="33.33%" align="center"><img src="./assets/identity-android-wide.svg" width="100%" alt="Android systems"/></td>
-<td width="33.33%" align="center"><img src="./assets/identity-local-ai-wide.svg" width="100%" alt="Local AI"/></td>
-<td width="33.33%" align="center"><img src="./assets/identity-linux-wide.svg" width="100%" alt="Linux and ARM64"/></td>
-</tr>
-</table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr>
+<td width="33.33%" align="center"><img src="./assets/identity-android-wide.svg" width="100%" alt="Android systems"/><br/><strong>ANDROID SYSTEMS</strong></td>
+<td width="33.33%" align="center"><img src="./assets/identity-local-ai-wide.svg" width="100%" alt="Local AI intelligence"/><br/><strong>LOCAL INTELLIGENCE</strong></td>
+<td width="33.33%" align="center"><img src="./assets/identity-linux-wide.svg" width="100%" alt="Linux and ARM64 computing"/><br/><strong>LINUX COMPUTING</strong></td>
+</tr></table>
 
 </div>
 
@@ -34,7 +32,7 @@ I focus on software that works under real-world constraints: **privacy-first arc
 My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
 
 <details>
-<summary><strong>▸ DROIDNUX — Native Android Computing &amp; Local AI</strong></summary>
+<summary><strong><font color="#55f5c8">▸ DROIDNUX</font> — Native Android Computing &amp; Local AI</strong></summary>
 
 > **MISSION / 01** · Offline-first Android computing with local inference, inside the standard Android application sandbox.
 
@@ -55,7 +53,7 @@ My current project order reflects active engineering priorities. Each project de
 </details>
 
 <details>
-<summary><strong>▸ SONGJOG — Bengali-First Business Operations</strong></summary>
+<summary><strong><font color="#f5c46b">▸ SONGJOG</font> — Bengali-First Business Operations</strong></summary>
 
 > **MISSION / 02** · Bengali-first business operations for shops, service providers and institutions, starting with an Owner Edition.
 
@@ -73,7 +71,7 @@ My current project order reflects active engineering priorities. Each project de
 </details>
 
 <details>
-<summary><strong>▸ TERNUX — ARM64 Linux Workspace &amp; AI</strong></summary>
+<summary><strong><font color="#67caff">▸ TERNUX</font> — ARM64 Linux Workspace &amp; AI</strong></summary>
 
 > **MISSION / 03** · A no-root Linux desktop and development workspace built on native Termux, with optional managed PRoot userlands.
 
@@ -90,7 +88,7 @@ PRoot is a user-space environment, not a security boundary. Graphics and acceler
 </details>
 
 <details>
-<summary><strong>▸ LAI — Local AI &amp; Automation Runtime</strong></summary>
+<summary><strong><font color="#c18cff">▸ LAI</font> — Local AI &amp; Automation Runtime</strong></summary>
 
 > **MISSION / 04** · A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
@@ -107,7 +105,7 @@ CPU is the supported inference backend. GPU/NPU acceleration is not claimed; new
 </details>
 
 <details>
-<summary><strong>▸ ADT — Android Developer Toolchain</strong></summary>
+<summary><strong><font color="#ff8b9e">▸ ADT</font> — Android Developer Toolchain</strong></summary>
 
 > **MISSION / 05** · Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
@@ -131,7 +129,7 @@ Documented validation on Redmi Turbo 4 Pro · Android 16 · API 36.
 
 **LANGUAGES · FRAMEWORKS · PLATFORMS · COMPUTE**
 
-<img src="./assets/icon-kotlin-live.svg" width="44" alt="Kotlin"/> <img src="./assets/icon-dart-live.svg" width="44" alt="Dart"/> <img src="./assets/icon-flutter-live.svg" width="44" alt="Flutter"/> <img src="./assets/icon-cpp-live.svg" width="44" alt="C++"/> <img src="./assets/icon-python-live.svg" width="44" alt="Python"/> <img src="./assets/icon-android-live.svg" width="44" alt="Android"/> <img src="./assets/icon-linux-live.svg" width="44" alt="Linux"/> <img src="./assets/icon-arm64-live.svg" width="44" alt="ARM64"/> <img src="./assets/icon-termux-live.svg" width="44" alt="Termux"/> <img src="./assets/icon-vulkan-live.svg" width="44" alt="Vulkan"/> <img src="./assets/icon-llama-live.svg" width="44" alt="llama.cpp"/> <img src="./assets/icon-gguf-live.svg" width="44" alt="GGUF"/> <img src="./assets/icon-actions-live.svg" width="44" alt="GitHub Actions"/>
+<p><img src="./assets/icon-kotlin-live.svg" width="24" alt="Kotlin"/><img src="./assets/icon-dart-live.svg" width="24" alt="Dart"/><img src="./assets/icon-flutter-live.svg" width="24" alt="Flutter"/><img src="./assets/icon-cpp-live.svg" width="24" alt="C++"/><img src="./assets/icon-python-live.svg" width="24" alt="Python"/><img src="./assets/icon-android-live.svg" width="24" alt="Android"/><img src="./assets/icon-linux-live.svg" width="24" alt="Linux"/><img src="./assets/icon-arm64-live.svg" width="24" alt="ARM64"/><img src="./assets/icon-termux-live.svg" width="24" alt="Termux"/><img src="./assets/icon-vulkan-live.svg" width="24" alt="Vulkan"/><img src="./assets/icon-llama-live.svg" width="24" alt="llama.cpp"/><img src="./assets/icon-gguf-live.svg" width="24" alt="GGUF"/><img src="./assets/icon-actions-live.svg" width="24" alt="GitHub Actions"/>
 
 </div>
 
@@ -151,9 +149,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 **CONTRIBUTION HISTORY**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-
-<img src="./assets/contribution-calendar.svg" width="100%" alt="Live GitHub contribution calendar for soobujmiah — real daily contribution counts with subtle animated cell outlines"/>
+<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution graph for soobujmiah"/>
 
 </div>
 
@@ -164,7 +160,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
 
-<table><tr><td align="center"><a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="30" height="30" alt="GitHub"/></a> &nbsp; <a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn"/></a> &nbsp; <a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="30" height="30" alt="X"/></a> &nbsp; <a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="30" height="30" alt="Instagram"/></a> &nbsp; <a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="30" height="30" alt="Threads"/></a> &nbsp; <a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="30" height="30" alt="Facebook"/></a> &nbsp; <a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="30" height="30" alt="YouTube"/></a> &nbsp; <a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="30" height="30" alt="Telegram"/></a> &nbsp; <a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="30" height="30" alt="WhatsApp"/></a> &nbsp; <a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="30" height="30" alt="DEV"/></a></td></tr><tr><td align="center"><a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="30" height="30" alt="Medium"/></a> &nbsp; <a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="30" height="30" alt="Hashnode"/></a> &nbsp; <a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="30" height="30" alt="Stack Overflow"/></a> &nbsp; <a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="30" height="30" alt="Hugging Face"/></a> &nbsp; <a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="30" height="30" alt="About.me"/></a> &nbsp; <a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="30" height="30" alt="Peerlist"/></a> &nbsp; <a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="30" height="30" alt="WordPress"/></a> &nbsp; <a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="30" height="30" alt="Product Hunt"/></a> &nbsp; <a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="30" height="30" alt="Buy Me a Coffee"/></a> &nbsp; <a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="30" height="30" alt="Patreon"/></a> &nbsp; <a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="30" height="30" alt="Gravatar"/></a></td></tr></table>
+<a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="30" height="30" alt="GitHub"/></a> <a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="30" height="30" alt="LinkedIn"/></a> <a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="30" height="30" alt="X"/></a> <a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="30" height="30" alt="Instagram"/></a> <a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="30" height="30" alt="Threads"/></a> <a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="30" height="30" alt="Facebook"/></a> <a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="30" height="30" alt="YouTube"/></a> <a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="30" height="30" alt="Telegram"/></a> <a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="30" height="30" alt="WhatsApp"/></a> <a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="30" height="30" alt="DEV"/></a> <a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="30" height="30" alt="Medium"/></a> <a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="30" height="30" alt="Hashnode"/></a> <a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="30" height="30" alt="Stack Overflow"/></a> <a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="30" height="30" alt="Hugging Face"/></a> <a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="30" height="30" alt="About.me"/></a> <a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="30" height="30" alt="Peerlist"/></a> <a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="30" height="30" alt="WordPress"/></a> <a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="30" height="30" alt="Product Hunt"/></a> <a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="30" height="30" alt="Buy Me a Coffee"/></a> <a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="30" height="30" alt="Patreon"/></a> <a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="30" height="30" alt="Gravatar"/></a>
 
 **[Portfolio](https://soobujmiah.github.io)** · [Email](mailto:soobujmiah@gmail.com) · [WhatsApp](https://wa.me/8801617040846)
 
