@@ -153,7 +153,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar for soobujmiah"/>
+<img src="./assets/contribution-calendar.svg" width="100%" alt="Live GitHub contribution calendar for soobujmiah — real daily contribution counts with subtle animated cell outlines"/>
 
 </div>
 
