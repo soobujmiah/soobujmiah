@@ -23,7 +23,7 @@ def validate() -> list[str]:
         return ["README.md is missing"]
 
     content = README.read_text(encoding="utf-8")
-    local_refs = re.findall(r"""(?:src|href)=[\"'](\./assets/[^\\"']+)[\"']""", content)
+    local_refs = re.findall(r"""(?:src|href)=[\"'](\\./assets/[^\"']+)[\"']""", content)
     if not local_refs:
         errors.append("No local asset references were found")
 
@@ -44,7 +44,7 @@ def validate() -> list[str]:
         errors.append("Retired projects subtitle is still present")
     if SNAKE_URL not in content:
         errors.append("Contribution snake image reference is missing")
-    if len(re.findall(r'src=["\']\./assets/icon-[^"\']+-live\.svg["\']', content)) != 13:
+    if len(re.findall(r"""src=[\"']\\./assets/icon-[^\"']+-live\\.svg[\"']""", content)) != 13:
         errors.append("Expected exactly 13 live technology icon references")
     for asset in IDENTITY_ASSETS:
         if f"./assets/{asset}" not in content:
