@@ -1,25 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Animated Linux Tux penguin with live terminal and ARM64 activity">
-<defs>
- <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe7ff"/><stop offset="1" stop-color="#557dff"/></linearGradient>
- <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<g fill="none" stroke="#69cfff" opacity=".3"><path d="M22 124H338M36 28H105M255 28H324"/><circle cx="180" cy="76" r="65" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 180 76" to="360 180 76" dur="31s" repeatCount="indefinite"/></circle></g>
-<g filter="url(#glow)">
- <!-- Tux silhouette -->
- <path d="M180 14C146 14 129 42 133 76L118 111Q111 132 132 137L158 124H202L228 137Q249 132 242 111L227 76C231 42 214 14 180 14Z" fill="#111a2a" stroke="url(#lg)" stroke-width="3.5"/>
- <path d="M149 70Q149 45 180 44Q211 45 211 70L217 109Q216 124 198 125H162Q144 124 143 109Z" fill="#f4f8ff" stroke="#c9efff" stroke-width="1.5"/>
- <path d="M151 55Q160 48 168 56M192 56Q200 48 209 55" fill="none" stroke="#f4f8ff" stroke-width="7" stroke-linecap="round"/>
- <circle cx="161" cy="62" r="3.5" fill="#142238"/><circle cx="199" cy="62" r="3.5" fill="#142238"/>
- <path d="M169 76L180 84 191 76Z" fill="#ffbf45" stroke="#ffbf45" stroke-width="2"/>
- <path d="M157 124L147 137M203 124L213 137" stroke="#ffbf45" stroke-width="8" stroke-linecap="round"/>
- <path d="M132 81Q112 78 105 96M228 81Q248 78 255 96" fill="none" stroke="#273b59" stroke-width="10" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 180 80;-6 180 80;0 180 80;6 180 80;0 180 80" dur="4.6s" repeatCount="indefinite"/></path>
- <path d="M143 108Q180 118 217 108" fill="none" stroke="#d4eaff" stroke-width="1.5" opacity=".7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Three-dimensional Tux penguin mascot with live Linux terminal activity">
+<defs><linearGradient id="tBody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56677f"/><stop offset=".42" stop-color="#101827"/><stop offset="1" stop-color="#050a12"/></linearGradient><linearGradient id="tBelly" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".7" stop-color="#d6e3f2"/><stop offset="1" stop-color="#8297ad"/></linearGradient><linearGradient id="tBeak"><stop stop-color="#ffe58a"/><stop offset="1" stop-color="#d88917"/></linearGradient><filter id="tShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<ellipse cx="178" cy="134" rx="70" ry="7" fill="#63caff" opacity=".2" filter="url(#tShadow)"/>
+<g>
+<!-- Tux body in three-quarter perspective -->
+<path d="M180 9Q139 8 129 45Q120 77 105 107Q99 129 124 136L159 125H199L232 136Q258 128 248 105L231 49Q222 10 180 9Z" fill="#050b14" stroke="#6f91b8" stroke-width="2"/>
+<path d="M181 12Q146 12 140 48Q136 73 127 99Q124 119 146 125Q180 138 213 125Q235 117 229 96L218 48Q211 13 181 12Z" fill="url(#tBody)" stroke="#879ab1" stroke-width="1.5"/>
+<path d="M151 61Q153 38 180 37Q207 38 210 62L220 105Q219 125 197 127H162Q139 125 141 105Z" fill="url(#tBelly)" stroke="#fff" stroke-width="1.3"/>
+<path d="M148 55Q155 42 169 49M191 49Q205 42 212 55" fill="none" stroke="#8fa2b8" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="162" cy="57" rx="4.5" ry="6" fill="#fff"/><ellipse cx="198" cy="57" rx="4.5" ry="6" fill="#fff"/>
+<circle cx="164" cy="59" r="2.4" fill="#111827"/><circle cx="200" cy="59" r="2.4" fill="#111827"/>
+<path d="M170 72L181 81L193 72Q191 88 181 89Q171 87 170 72Z" fill="url(#tBeak)" stroke="#f7c75b" stroke-width="1.2"/>
+<path d="M145 117Q129 132 145 139L166 132L164 123M197 123L195 132L217 139Q233 132 216 117" fill="#d99321" stroke="#ffcf62" stroke-width="1.3"/>
+<path d="M129 69Q111 79 111 99M231 69Q249 79 249 99" fill="none" stroke="#1b2a40" stroke-width="12" stroke-linecap="round"/>
+<path d="M111 99Q104 107 111 112M249 99Q256 107 249 112" fill="none" stroke="#8199b7" stroke-width="2"/>
 </g>
-<!-- terminal prompt with independent cursor and output activity -->
-<g font-family="monospace" font-size="11" fill="#a9eaff">
- <text x="20" y="48">~/linux $</text><path d="M20 55H80" stroke="#6bdcff" stroke-width="2" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" dur="3.4s" repeatCount="indefinite"/></path>
- <text x="263" y="108">ARM64</text><text x="263" y="122">READY</text>
-</g>
-<rect x="82" y="39" width="3" height="12" fill="#8fe7ff"><animate attributeName="opacity" values="1;0;1" dur=".72s" repeatCount="indefinite"/></rect>
-<g fill="#8fe7ff"><circle cx="292" cy="43" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="311" cy="58" r="2"><animate attributeName="opacity" values="1;.1;1" dur="2.1s" repeatCount="indefinite"/></circle></g>
-</svg>
+<!-- independent terminal / kernel activity -->
+<g font-family="monospace" font-size="10" fill="#a8e8ff"><text x="22" y="35">~ $ uname</text><text x="22" y="49">Linux</text><path d="M22 56H73" stroke="#68d9ff" stroke-width="1.7" stroke-dasharray="30" stroke-dashoffset="30"><animate attributeName="stroke-dashoffset" values="30;0;0;30" dur="3.8s" repeatCount="indefinite"/></path><text x="274" y="103">KERNEL</text><text x="274" y="117">READY</text></g>
+<rect x="76" y="39" width="3" height="11" fill="#b9f1ff"><animate attributeName="opacity" values="1;0;1" dur=".85s" repeatCount="indefinite"/></rect>
+<g fill="none" stroke="#75dfff" stroke-width="1.3"><path d="M81 78H111L127 88M233 87L254 75H330"/><circle cx="330" cy="75" r="3"><animate attributeName="r" values="2;5;2" dur="2.2s" repeatCount="indefinite"/></circle></g></svg>
