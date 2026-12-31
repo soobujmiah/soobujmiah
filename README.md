@@ -155,36 +155,11 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
 
-<table width="100%">
-  <tr>
-    <td align="center" width="9.0909%"><a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="80%" height="auto" alt="GitHub"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="80%" height="auto" alt="LinkedIn"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="80%" height="auto" alt="X"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="80%" height="auto" alt="Instagram"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="80%" height="auto" alt="Threads"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="80%" height="auto" alt="Facebook"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="80%" height="auto" alt="YouTube"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="80%" height="auto" alt="Telegram"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="80%" height="auto" alt="WhatsApp"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="80%" height="auto" alt="DEV"/></a></td>
-    <td align="center" width="9.0909%"><a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="80%" height="auto" alt="Medium"/></a></td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td align="center" width="10.0000%"><a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="80%" height="auto" alt="Hashnode"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="80%" height="auto" alt="Stack Overflow"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="80%" height="auto" alt="Hugging Face"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="80%" height="auto" alt="About.me"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="80%" height="auto" alt="Peerlist"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="80%" height="auto" alt="WordPress"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="80%" height="auto" alt="Product Hunt"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="80%" height="auto" alt="Buy Me a Coffee"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="80%" height="auto" alt="Patreon"/></a></td>
-    <td align="center" width="10.0000%"><a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="80%" height="auto" alt="Gravatar"/></a></td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/soobujmiah"><img src="https://cdn.simpleicons.org/github/d5fff4" width="8.5%" height="auto" alt="GitHub"/></a> <a href="https://linkedin.com/in/soobujmiah"><img src="./assets/icon-linkedin.svg" width="8.5%" height="auto" alt="LinkedIn"/></a> <a href="https://x.com/soobujmiah"><img src="https://cdn.simpleicons.org/x/d5fff4" width="8.5%" height="auto" alt="X"/></a> <a href="https://instagram.com/soobujmiah"><img src="https://cdn.simpleicons.org/instagram/d5fff4" width="8.5%" height="auto" alt="Instagram"/></a> <a href="https://threads.net/@soobujmiah"><img src="https://cdn.simpleicons.org/threads/d5fff4" width="8.5%" height="auto" alt="Threads"/></a> <a href="https://facebook.com/soobujmiah"><img src="https://cdn.simpleicons.org/facebook/d5fff4" width="8.5%" height="auto" alt="Facebook"/></a> <a href="https://youtube.com/@soobujmiah"><img src="https://cdn.simpleicons.org/youtube/d5fff4" width="8.5%" height="auto" alt="YouTube"/></a> <a href="https://t.me/soobujmiah"><img src="https://cdn.simpleicons.org/telegram/d5fff4" width="8.5%" height="auto" alt="Telegram"/></a> <a href="https://wa.me/8801617040846"><img src="https://cdn.simpleicons.org/whatsapp/d5fff4" width="8.5%" height="auto" alt="WhatsApp"/></a> <a href="https://dev.to/soobujmiah"><img src="https://cdn.simpleicons.org/devdotto/d5fff4" width="8.5%" height="auto" alt="DEV"/></a> <a href="https://medium.com/@soobujmiah"><img src="https://cdn.simpleicons.org/medium/d5fff4" width="8.5%" height="auto" alt="Medium"/></a>
+<br/>
+<a href="https://hashnode.com/@soobujmiah"><img src="https://cdn.simpleicons.org/hashnode/d5fff4" width="9.4%" height="auto" alt="Hashnode"/></a> <a href="https://stackoverflow.com/users/33137111/soobujmiah"><img src="https://cdn.simpleicons.org/stackoverflow/d5fff4" width="9.4%" height="auto" alt="Stack Overflow"/></a> <a href="https://huggingface.co/soobujmiah"><img src="https://cdn.simpleicons.org/huggingface/d5fff4" width="9.4%" height="auto" alt="Hugging Face"/></a> <a href="https://about.me/soobujmiah"><img src="https://cdn.simpleicons.org/aboutdotme/d5fff4" width="9.4%" height="auto" alt="About.me"/></a> <a href="https://peerlist.io/soobujmiah"><img src="https://cdn.simpleicons.org/peerlist/d5fff4" width="9.4%" height="auto" alt="Peerlist"/></a> <a href="https://soobujmiah.wordpress.com/"><img src="https://cdn.simpleicons.org/wordpress/d5fff4" width="9.4%" height="auto" alt="WordPress"/></a> <a href="https://www.producthunt.com/@soobujmiah"><img src="https://cdn.simpleicons.org/producthunt/d5fff4" width="9.4%" height="auto" alt="Product Hunt"/></a> <a href="https://buymeacoffee.com/soobujmiah"><img src="https://cdn.simpleicons.org/buymeacoffee/d5fff4" width="9.4%" height="auto" alt="Buy Me a Coffee"/></a> <a href="https://www.patreon.com/soobujmiah"><img src="https://cdn.simpleicons.org/patreon/d5fff4" width="9.4%" height="auto" alt="Patreon"/></a> <a href="https://gravatar.com/soobujmiah"><img src="https://cdn.simpleicons.org/gravatar/d5fff4" width="9.4%" height="auto" alt="Gravatar"/></a>
+</p>
 
 **[Portfolio](https://soobujmiah.github.io)** · [Email](mailto:soobujmiah@gmail.com) · [WhatsApp](https://wa.me/8801617040846)
 
