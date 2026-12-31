@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — Independent Software and AI Systems Engineer"/>
+<img src="./assets/profile-hero-glitch-aurora.svg" width="100%" alt="Sobuj Miah — animated glitch identity, Independent Software and AI Systems Engineer"/>
 
 </div>
 
