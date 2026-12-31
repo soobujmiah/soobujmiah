@@ -14,9 +14,9 @@ I focus on software that works under real-world constraints: **privacy-first arc
 
 <div align="center">
 
-<img src="./assets/icon-android-live.svg" width="88" alt="Android platform and native application engineering"/>
-<img src="./assets/icon-ai-live.svg" width="88" alt="On-device AI inference and neural compute"/>
-<img src="./assets/icon-linux-live.svg" width="88" alt="Linux user-space and ARM64 computing"/>
+<img src="./assets/icon-android-live.svg" width="64" alt="Android platform and native application engineering"/>
+<img src="./assets/icon-ai-live.svg" width="64" alt="On-device AI inference and neural compute"/>
+<img src="./assets/icon-linux-live.svg" width="64" alt="Linux user-space and ARM64 computing"/>
 
 </div>
 
@@ -112,25 +112,25 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 **LANGUAGES & FRAMEWORKS**
 
-<img src="./assets/icon-kotlin-live.svg" width="76" alt="Kotlin"/>
-<img src="./assets/icon-dart-live.svg" width="76" alt="Dart"/>
-<img src="./assets/icon-flutter-live.svg" width="76" alt="Flutter"/>
-<img src="./assets/icon-cpp-live.svg" width="76" alt="C++"/>
-<img src="./assets/icon-python-live.svg" width="76" alt="Python"/>
+<img src="./assets/icon-kotlin-live.svg" width="56" alt="Kotlin"/>
+<img src="./assets/icon-dart-live.svg" width="56" alt="Dart"/>
+<img src="./assets/icon-flutter-live.svg" width="56" alt="Flutter"/>
+<img src="./assets/icon-cpp-live.svg" width="56" alt="C++"/>
+<img src="./assets/icon-python-live.svg" width="56" alt="Python"/>
 
 **PLATFORMS & SYSTEMS**
 
-<img src="./assets/icon-android-live.svg" width="76" alt="Android"/>
-<img src="./assets/icon-linux-live.svg" width="76" alt="Linux"/>
-<img src="./assets/icon-arm64-live.svg" width="76" alt="ARM64"/>
-<img src="./assets/icon-termux-live.svg" width="76" alt="Termux"/>
+<img src="./assets/icon-android-live.svg" width="56" alt="Android"/>
+<img src="./assets/icon-linux-live.svg" width="56" alt="Linux"/>
+<img src="./assets/icon-arm64-live.svg" width="56" alt="ARM64"/>
+<img src="./assets/icon-termux-live.svg" width="56" alt="Termux"/>
 
 **COMPUTE & AI TOOLING**
 
-<img src="./assets/icon-vulkan-live.svg" width="76" alt="Vulkan"/>
-<img src="./assets/icon-llama-live.svg" width="76" alt="llama.cpp"/>
-<img src="./assets/icon-gguf-live.svg" width="76" alt="GGUF"/>
-<img src="./assets/icon-actions-live.svg" width="76" alt="GitHub Actions"/>
+<img src="./assets/icon-vulkan-live.svg" width="56" alt="Vulkan"/>
+<img src="./assets/icon-llama-live.svg" width="56" alt="llama.cpp"/>
+<img src="./assets/icon-gguf-live.svg" width="56" alt="GGUF"/>
+<img src="./assets/icon-actions-live.svg" width="56" alt="GitHub Actions"/>
 
 </div>
 
@@ -152,7 +152,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-<img src="./assets/contribution-pulse-neon.svg" width="100%" alt="Animated contribution activity signal visualization"/>
+<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar for soobujmiah"/>
 
 </div>
 
