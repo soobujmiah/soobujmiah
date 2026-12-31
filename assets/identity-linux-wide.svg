@@ -1,13 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Animated Linux penguin mascot with terminal activity">
-<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe7ff"/><stop offset="1" stop-color="#557dff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g fill="none" stroke="#69cfff" opacity=".3"><path d="M22 124H338M36 28H112M248 28H324"/><circle cx="180" cy="76" r="65" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 180 76" to="360 180 76" dur="28s" repeatCount="indefinite"/></circle></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Animated Linux Tux penguin with live terminal and ARM64 activity">
+<defs>
+ <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe7ff"/><stop offset="1" stop-color="#557dff"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke="#69cfff" opacity=".3"><path d="M22 124H338M36 28H105M255 28H324"/><circle cx="180" cy="76" r="65" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0 180 76" to="360 180 76" dur="31s" repeatCount="indefinite"/></circle></g>
 <g filter="url(#glow)">
-<path d="M180 12C139 12 119 44 128 86L104 119Q99 137 123 137L151 119H209L237 137Q261 137 256 119L232 86C241 44 221 12 180 12Z" fill="#17263a" stroke="url(#lg)" stroke-width="4"/>
-<path d="M151 53Q161 44 171 53M189 53Q199 44 209 53" stroke="#f2fbff" stroke-width="8" stroke-linecap="round"><animate attributeName="opacity" values="1;1;.05;1;1" keyTimes="0;.42;.47;.52;1" dur="4s" repeatCount="indefinite"/></path>
-<path d="M161 78L180 91 199 78Z" fill="#ffc45a" stroke="#ffc45a" stroke-width="3"/>
-<path d="M151 119L141 135M209 119L219 135" stroke="#ffc45a" stroke-width="8" stroke-linecap="round"/>
-<path d="M128 82Q105 76 99 94M232 82Q255 76 261 94" fill="none" stroke="#8bdcff" stroke-width="8" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 180 80;8 180 80;0 180 80" dur="2.5s" repeatCount="indefinite"/></path>
+ <!-- Tux silhouette -->
+ <path d="M180 14C146 14 129 42 133 76L118 111Q111 132 132 137L158 124H202L228 137Q249 132 242 111L227 76C231 42 214 14 180 14Z" fill="#111a2a" stroke="url(#lg)" stroke-width="3.5"/>
+ <path d="M149 70Q149 45 180 44Q211 45 211 70L217 109Q216 124 198 125H162Q144 124 143 109Z" fill="#f4f8ff" stroke="#c9efff" stroke-width="1.5"/>
+ <path d="M151 55Q160 48 168 56M192 56Q200 48 209 55" fill="none" stroke="#f4f8ff" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="161" cy="62" r="3.5" fill="#142238"/><circle cx="199" cy="62" r="3.5" fill="#142238"/>
+ <path d="M169 76L180 84 191 76Z" fill="#ffbf45" stroke="#ffbf45" stroke-width="2"/>
+ <path d="M157 124L147 137M203 124L213 137" stroke="#ffbf45" stroke-width="8" stroke-linecap="round"/>
+ <path d="M132 81Q112 78 105 96M228 81Q248 78 255 96" fill="none" stroke="#273b59" stroke-width="10" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 180 80;-6 180 80;0 180 80;6 180 80;0 180 80" dur="4.6s" repeatCount="indefinite"/></path>
+ <path d="M143 108Q180 118 217 108" fill="none" stroke="#d4eaff" stroke-width="1.5" opacity=".7"/>
 </g>
-<g font-family="monospace" font-size="12" fill="#a9eaff"><text x="22" y="57">~/linux $</text><text x="266" y="108">ARM64</text><path d="M24 64H75" stroke="#6bdcff" stroke-width="2"><animate attributeName="stroke-dasharray" values="0 55;55 0" dur="2s" repeatCount="indefinite"/></path></g>
-<rect x="22" y="83" width="4" height="13" fill="#8fe7ff"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+<!-- terminal prompt with independent cursor and output activity -->
+<g font-family="monospace" font-size="11" fill="#a9eaff">
+ <text x="20" y="48">~/linux $</text><path d="M20 55H80" stroke="#6bdcff" stroke-width="2" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" dur="3.4s" repeatCount="indefinite"/></path>
+ <text x="263" y="108">ARM64</text><text x="263" y="122">READY</text>
+</g>
+<rect x="82" y="39" width="3" height="12" fill="#8fe7ff"><animate attributeName="opacity" values="1;0;1" dur=".72s" repeatCount="indefinite"/></rect>
+<g fill="#8fe7ff"><circle cx="292" cy="43" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="311" cy="58" r="2"><animate attributeName="opacity" values="1;.1;1" dur="2.1s" repeatCount="indefinite"/></circle></g>
 </svg>
