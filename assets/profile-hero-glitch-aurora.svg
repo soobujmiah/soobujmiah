@@ -13,7 +13,7 @@
 </defs>
 <rect width="1200" height="520" rx="22" fill="url(#bg)"/><rect width="1200" height="520" rx="22" fill="url(#grid)"/>
 <ellipse cx="380" cy="170" rx="520" ry="240" fill="url(#halo)"/>
-<g fill="none" stroke="url(#neon)" stroke-width="1.2" opacity=".28">
+<g fill="none" stroke="url(#neon)" stroke-width="1.2" stroke-dasharray="8 15" opacity=".28"><animate attributeName="stroke-dashoffset" values="0;-138" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".16;.38;.16" dur="7s" repeatCount="indefinite"/>
  <path d="M0 340L95 280 170 318 258 240 342 278 435 205 520 250 610 180 710 225 780 160"/>
  <path d="M0 405L110 360 190 392 275 330 360 370 455 300 545 340 635 270 720 310"/>
  <path d="M30 110L130 145 205 90 290 132 380 76 470 120 555 64 640 105 720 50"/>
