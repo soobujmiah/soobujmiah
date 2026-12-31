@@ -14,9 +14,9 @@ I focus on software that works under real-world constraints: **privacy-first arc
 
 <div align="center">
 
-<img src="./assets/icon-android-live.svg" width="112" alt="Android systems"/>
-<img src="./assets/icon-ai-live.svg" width="112" alt="Local AI and neural computing"/>
-<img src="./assets/icon-linux-live.svg" width="112" alt="Linux and ARM64 systems"/>
+<img src="./assets/icon-android-live.svg" width="112" alt="Android platform and native application engineering"/>
+<img src="./assets/icon-ai-live.svg" width="112" alt="On-device AI inference and neural compute"/>
+<img src="./assets/icon-linux-live.svg" width="112" alt="Linux user-space and ARM64 computing"/>
 
 </div>
 
@@ -146,7 +146,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 ---
 
 <div align="center">
-<img src="./assets/section-activity-neon.svg" width="100%" alt="Public development activity and contributions"/>
+<img src="./assets/section-activity-neon.svg" width="100%" alt="Public development activity, contribution history and community work"/>
 
 **CONTRIBUTION HISTORY**
 
@@ -161,7 +161,7 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 ---
 
 <div align="center">
-<img src="./assets/section-contact-neon.svg" width="100%" alt="Contact and collaboration"/>
+<img src="./assets/section-contact-neon.svg" width="100%" alt="Professional contact channels and collaboration network"/>
 
 For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
 
