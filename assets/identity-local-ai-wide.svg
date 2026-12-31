@@ -1,24 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Animated local AI llama intelligence core with offline neural processing">
-<defs>
- <linearGradient id="ll" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c0ff"/><stop offset=".55" stop-color="#b18aff"/><stop offset="1" stop-color="#6c74ff"/></linearGradient>
- <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<g fill="none" stroke="#c39aff" opacity=".28"><circle cx="180" cy="74" r="65" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="360 180 74" to="0 180 74" dur="27s" repeatCount="indefinite"/></circle><path d="M25 75H83L105 75M255 75H277L335 75"/></g>
-<g filter="url(#glow)" stroke-linejoin="round">
- <!-- original llama-inspired mascot silhouette -->
- <path d="M129 116Q113 105 118 87L108 69Q104 58 116 55L127 61L130 42Q132 25 147 23Q159 22 164 39L174 31Q185 25 195 35L207 26Q223 21 229 38L234 57Q251 57 254 71Q257 84 245 93L239 111Q230 128 209 128H151Q137 128 129 116Z" fill="#211a3c" stroke="url(#ll)" stroke-width="3"/>
- <path d="M130 42Q137 50 146 53L158 43M207 39L219 54" fill="none" stroke="#e7d7ff" stroke-width="2"/>
- <path d="M145 69Q155 62 165 69M207 69Q217 62 227 69" fill="none" stroke="#f7eaff" stroke-width="4" stroke-linecap="round"/>
- <path d="M164 88Q184 102 207 88Q199 109 183 109Q169 107 164 88Z" fill="#c99cff" stroke="#f1ddff" stroke-width="1.5"/>
- <circle cx="154" cy="79" r="3" fill="#fff"/><circle cx="218" cy="79" r="3" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Three-dimensional llama mascot representing local AI inference">
+<defs><linearGradient id="lFront" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4df"/><stop offset=".5" stop-color="#d9c4a9"/><stop offset="1" stop-color="#9b7b63"/></linearGradient><linearGradient id="lSide"><stop stop-color="#765642"/><stop offset="1" stop-color="#30263a"/></linearGradient><linearGradient id="lEar"><stop stop-color="#f8e4cc"/><stop offset="1" stop-color="#a98b76"/></linearGradient><filter id="lShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<ellipse cx="172" cy="132" rx="78" ry="8" fill="#ba91ff" opacity=".22" filter="url(#lShadow)"/>
+<!-- 3D llama body, facing right -->
+<g transform="translate(0 1)">
+<path d="M110 93Q100 67 119 54L133 47L133 20Q134 7 146 8Q159 10 160 25L160 42Q179 33 196 43L210 52Q227 53 237 67Q249 85 231 99L221 111Q198 125 151 122L122 114Z" fill="url(#lSide)" stroke="#d4b7ff" stroke-width="1.5"/>
+<path d="M106 91Q95 75 109 60Q116 52 130 51L130 21Q132 8 143 9Q155 11 156 25L157 48Q177 35 195 45Q214 53 222 70Q235 89 216 105Q199 121 154 119Q121 117 106 91Z" fill="url(#lFront)" stroke="#fff0dc" stroke-width="1.4"/>
+<path d="M130 49L130 19Q132 8 143 9Q154 11 156 25L157 48Q145 43 130 49Z" fill="url(#lEar)" stroke="#fff0df" stroke-width="1.2"/>
+<path d="M179 43L190 20Q197 9 207 16Q216 24 207 38L198 54Z" fill="url(#lEar)" stroke="#fff0df" stroke-width="1.2"/>
+<path d="M139 21Q143 14 148 24L149 38" fill="none" stroke="#9a7467" stroke-width="2"/>
+<path d="M194 24Q200 19 205 26L199 39" fill="none" stroke="#9a7467" stroke-width="2"/>
+<path d="M210 67Q233 69 237 83Q237 98 219 101L198 96Q190 87 196 75Z" fill="#f0dfcd" stroke="#fff0dc" stroke-width="1.3"/>
+<ellipse cx="186" cy="67" rx="3.5" ry="4.5" fill="#342739"><animate attributeName="ry" values="4.5;0.6;4.5" keyTimes="0;.08;.16" dur="4.8s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="231" cy="83" rx="4" ry="3" fill="#4b3040"/>
+<path d="M215 91Q226 98 233 90" fill="none" stroke="#684c4a" stroke-width="2" stroke-linecap="round"/>
+<path d="M123 101Q112 114 120 128L136 130L146 115M174 116L179 132L194 131L201 112" fill="url(#lSide)" stroke="#d4b7ff" stroke-width="1.2"/>
+<path d="M111 84Q104 96 117 105" fill="none" stroke="#fff3e2" stroke-width="3" opacity=".7"/>
 </g>
-<!-- Local/offline inference chip and active neural routes -->
-<g fill="none" stroke="#d7b5ff" stroke-width="2" stroke-linecap="round">
- <path d="M80 43H111L128 57M232 57L249 43H280M80 108H112L130 98M230 98L248 108H280"/>
- <rect x="274" y="58" width="42" height="34" rx="6" stroke="#b78aff" fill="#201a3b" fill-opacity=".7"/>
- <path d="M283 69H307M283 78H302" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.3s" repeatCount="indefinite"/></path>
- <circle cx="295" cy="84" r="3" fill="#d7b5ff"><animate attributeName="opacity" values=".2;1;.2" dur="1.1s" repeatCount="indefinite"/></circle>
-</g>
-<g fill="#f0d6ff"><circle cx="80" cy="43" r="3"><animate attributeName="r" values="2;5;2" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="80" cy="108" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="280" cy="43" r="3"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle></g>
-<g font-family="monospace" font-size="9" fill="#e9d4ff"><text x="24" y="132">OFFLINE</text><text x="275" y="132">INFERENCE</text></g>
-</svg>
+<!-- local inference core and asynchronous neural signals -->
+<g fill="none" stroke="#c6a4ff" stroke-width="1.6" stroke-linecap="round"><path d="M35 44H79L105 63M243 60L270 43H326M40 111H83L113 99"/><path d="M278 78H322" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.4s" repeatCount="indefinite"/></path><circle cx="79" cy="44" r="4" fill="#b98cff"><animate attributeName="r" values="2;5;2" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="326" cy="43" r="3" fill="#e8d8ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(273 87)"><path d="M0 0H47V25H0Z" rx="4" fill="#201832" stroke="#b98cff" stroke-width="1.3"/><path d="M7 8H36M7 14H29" stroke="#d9c1ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.2s" repeatCount="indefinite"/></path><circle cx="39" cy="19" r="2" fill="#d6b5ff"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></circle></g>
+<g font-family="monospace" font-size="9" fill="#e0caff"><text x="23" y="133">ON-DEVICE</text><text x="275" y="126">INFERENCE</text></g></svg>
