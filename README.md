@@ -30,7 +30,7 @@ I focus on software that works under real-world constraints: **privacy-first arc
 My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
 
 <details>
-<summary>⟿ <strong>DROIDNUX</strong> — Native Android computing and local AI</summary>
+<summary>⟿ <strong><font color="#55f5c8">DROIDNUX</font></strong> — Native Android Computing &amp; Local AI</summary>
 
 An offline-first Android environment for personal computing and local inference, operating within the standard Android application sandbox.
 
@@ -47,7 +47,7 @@ Project status and verification evidence are maintained in the repository; imple
 </details>
 
 <details>
-<summary>⟿ <strong>SONGJOG</strong> — Bengali-first business operations</summary>
+<summary>⟿ <strong><font color="#ffbd72">SONGJOG</font></strong> — Bengali-First Business Operations</summary>
 
 An Android product for shops, service providers and institutions, beginning with an Owner Edition.
 
@@ -62,7 +62,7 @@ An Android product for shops, service providers and institutions, beginning with
 </details>
 
 <details>
-<summary>⟿ <strong>TERNUX</strong> — ARM64 Linux workspace on Android</summary>
+<summary>⟿ <strong><font color="#75baff">TERNUX</font></strong> — ARM64 Linux Workspace &amp; AI</summary>
 
 A no-root Linux desktop and development workspace combining native Termux with optional managed PRoot environments.
 
@@ -77,7 +77,7 @@ A no-root Linux desktop and development workspace combining native Termux with o
 </details>
 
 <details>
-<summary>⟿ <strong>LAI</strong> — Local AI and automation runtime</summary>
+<summary>⟿ <strong><font color="#c59aff">LAI</font></strong> — Local AI &amp; Automation Runtime</summary>
 
 A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
@@ -92,7 +92,7 @@ A privacy-focused, Bangla-first Android runtime for offline models and user-cont
 </details>
 
 <details>
-<summary>⟿ <strong>ADT</strong> — Android Developer Toolchain</summary>
+<summary>⟿ <strong><font color="#ff83c8">ADT</font></strong> — Android Developer Toolchain</summary>
 
 Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
@@ -112,20 +112,7 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 **LANGUAGES · FRAMEWORKS · PLATFORMS · COMPUTE**
 
-<img src="./assets/icon-kotlin-live.svg" width="42" alt="Kotlin"/>
-<img src="./assets/icon-dart-live.svg" width="42" alt="Dart"/>
-<img src="./assets/icon-flutter-live.svg" width="42" alt="Flutter"/>
-<img src="./assets/icon-cpp-live.svg" width="42" alt="C++"/>
-<img src="./assets/icon-python-live.svg" width="42" alt="Python"/>
-<img src="./assets/icon-android-live.svg" width="42" alt="Android"/>
-<img src="./assets/icon-linux-live.svg" width="42" alt="Linux"/>
-
-<img src="./assets/icon-arm64-live.svg" width="42" alt="ARM64"/>
-<img src="./assets/icon-termux-live.svg" width="42" alt="Termux"/>
-<img src="./assets/icon-vulkan-live.svg" width="42" alt="Vulkan"/>
-<img src="./assets/icon-llama-live.svg" width="42" alt="llama.cpp"/>
-<img src="./assets/icon-gguf-live.svg" width="42" alt="GGUF"/>
-<img src="./assets/icon-actions-live.svg" width="42" alt="GitHub Actions"/>
+<img src="./assets/icon-kotlin-live.svg" width="32" alt="Kotlin"/> <img src="./assets/icon-dart-live.svg" width="32" alt="Dart"/> <img src="./assets/icon-flutter-live.svg" width="32" alt="Flutter"/> <img src="./assets/icon-cpp-live.svg" width="32" alt="C++"/> <img src="./assets/icon-python-live.svg" width="32" alt="Python"/> <img src="./assets/icon-android-live.svg" width="32" alt="Android"/> <img src="./assets/icon-linux-live.svg" width="32" alt="Linux"/> <img src="./assets/icon-arm64-live.svg" width="32" alt="ARM64"/> <img src="./assets/icon-termux-live.svg" width="32" alt="Termux"/> <img src="./assets/icon-vulkan-live.svg" width="32" alt="Vulkan"/> <img src="./assets/icon-llama-live.svg" width="32" alt="llama.cpp"/> <img src="./assets/icon-gguf-live.svg" width="32" alt="GGUF"/> <img src="./assets/icon-actions-live.svg" width="32" alt="GitHub Actions"/>
 
 </div>
 
@@ -148,8 +135,6 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar for soobujmiah"/>
-
-<img src="./assets/contribution-pulse-neon.svg" width="100%" alt="Animated decorative contribution signal; not a live contribution data source"/>
 
 </div>
 
