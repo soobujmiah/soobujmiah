@@ -32,7 +32,7 @@ I focus on software that works under real-world constraints: **privacy-first arc
 My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
 
 <details>
-<summary><strong>▸ DROIDNUX — Native Android Computing &amp; Local AI</strong></summary>
+<summary><strong><font color="#55f5c8">▸ DROIDNUX</font> — Native Android Computing &amp; Local AI</strong></summary>
 
 > **MISSION / 01** · Offline-first Android computing with local inference, inside the standard Android application sandbox.
 
@@ -53,7 +53,7 @@ My current project order reflects active engineering priorities. Each project de
 </details>
 
 <details>
-<summary><strong>▸ SONGJOG — Bengali-First Business Operations</strong></summary>
+<summary><strong><font color="#f5c46b">▸ SONGJOG</font> — Bengali-First Business Operations</strong></summary>
 
 > **MISSION / 02** · Bengali-first business operations for shops, service providers and institutions, starting with an Owner Edition.
 
@@ -71,7 +71,7 @@ My current project order reflects active engineering priorities. Each project de
 </details>
 
 <details>
-<summary><strong>▸ TERNUX — ARM64 Linux Workspace &amp; AI</strong></summary>
+<summary><strong><font color="#67caff">▸ TERNUX</font> — ARM64 Linux Workspace &amp; AI</strong></summary>
 
 > **MISSION / 03** · A no-root Linux desktop and development workspace built on native Termux, with optional managed PRoot userlands.
 
@@ -88,7 +88,7 @@ PRoot is a user-space environment, not a security boundary. Graphics and acceler
 </details>
 
 <details>
-<summary><strong>▸ LAI — Local AI &amp; Automation Runtime</strong></summary>
+<summary><strong><font color="#c18cff">▸ LAI</font> — Local AI &amp; Automation Runtime</strong></summary>
 
 > **MISSION / 04** · A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
@@ -105,7 +105,7 @@ CPU is the supported inference backend. GPU/NPU acceleration is not claimed; new
 </details>
 
 <details>
-<summary><strong>▸ ADT — Android Developer Toolchain</strong></summary>
+<summary><strong><font color="#ff8b9e">▸ ADT</font> — Android Developer Toolchain</strong></summary>
 
 > **MISSION / 05** · Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
@@ -129,7 +129,7 @@ Documented validation on Redmi Turbo 4 Pro · Android 16 · API 36.
 
 **LANGUAGES · FRAMEWORKS · PLATFORMS · COMPUTE**
 
-<p><img src="./assets/icon-kotlin-live.svg" width="34" alt="Kotlin"/> <img src="./assets/icon-dart-live.svg" width="34" alt="Dart"/> <img src="./assets/icon-flutter-live.svg" width="34" alt="Flutter"/> <img src="./assets/icon-cpp-live.svg" width="34" alt="C++"/> <img src="./assets/icon-python-live.svg" width="34" alt="Python"/> <img src="./assets/icon-android-live.svg" width="34" alt="Android"/> <img src="./assets/icon-linux-live.svg" width="34" alt="Linux"/> <img src="./assets/icon-arm64-live.svg" width="34" alt="ARM64"/> <img src="./assets/icon-termux-live.svg" width="34" alt="Termux"/> <img src="./assets/icon-vulkan-live.svg" width="34" alt="Vulkan"/> <img src="./assets/icon-llama-live.svg" width="34" alt="llama.cpp"/> <img src="./assets/icon-gguf-live.svg" width="34" alt="GGUF"/> <img src="./assets/icon-actions-live.svg" width="34" alt="GitHub Actions"/></p>
+<p><img src="./assets/icon-kotlin-live.svg" width="24" alt="Kotlin"/><img src="./assets/icon-dart-live.svg" width="24" alt="Dart"/><img src="./assets/icon-flutter-live.svg" width="24" alt="Flutter"/><img src="./assets/icon-cpp-live.svg" width="24" alt="C++"/><img src="./assets/icon-python-live.svg" width="24" alt="Python"/><img src="./assets/icon-android-live.svg" width="24" alt="Android"/><img src="./assets/icon-linux-live.svg" width="24" alt="Linux"/><img src="./assets/icon-arm64-live.svg" width="24" alt="ARM64"/><img src="./assets/icon-termux-live.svg" width="24" alt="Termux"/><img src="./assets/icon-vulkan-live.svg" width="24" alt="Vulkan"/><img src="./assets/icon-llama-live.svg" width="24" alt="llama.cpp"/><img src="./assets/icon-gguf-live.svg" width="24" alt="GGUF"/><img src="./assets/icon-actions-live.svg" width="24" alt="GitHub Actions"/>
 
 </div>
 
