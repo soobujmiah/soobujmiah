@@ -23,7 +23,7 @@ I focus on software that works under real-world constraints: **privacy-first arc
 
 <div align="center">
 <img src="./assets/section-projects-neon.svg" width="100%" alt="Selected engineering projects"/>
-<sub>SELECTED WORK · PROJECT SCOPE · IMPLEMENTATION EVIDENCE</sub>
+
 </div>
 
 My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
