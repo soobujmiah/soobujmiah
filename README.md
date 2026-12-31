@@ -110,27 +110,22 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 <div align="center">
 
-**LANGUAGES & FRAMEWORKS**
+**LANGUAGES · FRAMEWORKS · PLATFORMS · COMPUTE**
 
-<img src="./assets/icon-kotlin-live.svg" width="56" alt="Kotlin"/>
-<img src="./assets/icon-dart-live.svg" width="56" alt="Dart"/>
-<img src="./assets/icon-flutter-live.svg" width="56" alt="Flutter"/>
-<img src="./assets/icon-cpp-live.svg" width="56" alt="C++"/>
-<img src="./assets/icon-python-live.svg" width="56" alt="Python"/>
+<img src="./assets/icon-kotlin-live.svg" width="42" alt="Kotlin"/>
+<img src="./assets/icon-dart-live.svg" width="42" alt="Dart"/>
+<img src="./assets/icon-flutter-live.svg" width="42" alt="Flutter"/>
+<img src="./assets/icon-cpp-live.svg" width="42" alt="C++"/>
+<img src="./assets/icon-python-live.svg" width="42" alt="Python"/>
+<img src="./assets/icon-android-live.svg" width="42" alt="Android"/>
+<img src="./assets/icon-linux-live.svg" width="42" alt="Linux"/>
 
-**PLATFORMS & SYSTEMS**
-
-<img src="./assets/icon-android-live.svg" width="56" alt="Android"/>
-<img src="./assets/icon-linux-live.svg" width="56" alt="Linux"/>
-<img src="./assets/icon-arm64-live.svg" width="56" alt="ARM64"/>
-<img src="./assets/icon-termux-live.svg" width="56" alt="Termux"/>
-
-**COMPUTE & AI TOOLING**
-
-<img src="./assets/icon-vulkan-live.svg" width="56" alt="Vulkan"/>
-<img src="./assets/icon-llama-live.svg" width="56" alt="llama.cpp"/>
-<img src="./assets/icon-gguf-live.svg" width="56" alt="GGUF"/>
-<img src="./assets/icon-actions-live.svg" width="56" alt="GitHub Actions"/>
+<img src="./assets/icon-arm64-live.svg" width="42" alt="ARM64"/>
+<img src="./assets/icon-termux-live.svg" width="42" alt="Termux"/>
+<img src="./assets/icon-vulkan-live.svg" width="42" alt="Vulkan"/>
+<img src="./assets/icon-llama-live.svg" width="42" alt="llama.cpp"/>
+<img src="./assets/icon-gguf-live.svg" width="42" alt="GGUF"/>
+<img src="./assets/icon-actions-live.svg" width="42" alt="GitHub Actions"/>
 
 </div>
 
@@ -153,6 +148,8 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 <img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution calendar for soobujmiah"/>
+
+<img src="./assets/contribution-pulse-neon.svg" width="100%" alt="Animated decorative contribution signal; not a live contribution data source"/>
 
 </div>
 
