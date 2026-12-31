@@ -1,63 +1,46 @@
 <div align="center">
 
-<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — glitch identity and Android, local AI, ARM64 systems pipeline"/>
+<img src="./assets/profile-hero-neon-reactor.svg" width="100%" alt="Sobuj Miah — Independent Software and AI Systems Engineer"/>
 
 </div>
 
-<a id="engineering-identity"></a>
 <div align="center">
 <img src="./assets/section-identity-neon.svg" width="100%" alt="Engineering identity — Android systems, local AI and ARM64 computing"/>
 </div>
 
-I’m an **Independent Software & AI Systems Engineer** building practical systems across **Android, local AI and ARM64 computing**.
+I’m an **Independent Software & AI Systems Engineer** building practical systems across **Android, on-device AI and ARM64 computing**.
 
-My engineering focus is to make software useful under real constraints: **privacy-first design, offline capability, least-privilege access and evidence-backed reliability**.
+I focus on software that works under real-world constraints: **privacy-first architecture, offline capability, least-privilege access and evidence-backed reliability**.
 
 <div align="center">
 
-<img src="./assets/icon-android-live.svg" width="112" alt="Animated Android activity"/>
-<img src="./assets/icon-ai-live.svg" width="112" alt="Animated local AI activity"/>
-<img src="./assets/icon-linux-live.svg" width="112" alt="Animated Linux activity"/>
+<img src="./assets/icon-android-live.svg" width="112" alt="Android systems"/>
+<img src="./assets/icon-ai-live.svg" width="112" alt="Local AI and neural computing"/>
+<img src="./assets/icon-linux-live.svg" width="112" alt="Linux and ARM64 systems"/>
 
 </div>
-
 
 ---
 
-<a id="projects-in-development"></a>
 <div align="center">
-<img src="./assets/section-projects-neon.svg" width="100%" alt="Projects in development — focused products and clear engineering scope"/>
-
-<sub>A SMALL SET OF CONNECTED ENGINEERING INITIATIVES</sub>
+<img src="./assets/section-projects-neon.svg" width="100%" alt="Selected engineering projects"/>
+<sub>SELECTED WORK · PROJECT SCOPE · IMPLEMENTATION EVIDENCE</sub>
 </div>
 
-<details>
-<summary>⟿ <strong>TERNUX</strong> — ARM64 Linux workspace on Android</summary>
-
-A no-root Linux desktop and development workspace combining native Termux with managed PRoot environments.
-
-- Debian and other Linux userlands; Xfce via Termux:X11.
-- CLI, GTK/TUI utilities and local browser control.
-- Turnip/Zink, VirGL and software-rendering paths vary by device.
-
-**Boundary:** PRoot is a user-space environment, not a security boundary. Graphics support is device/configuration dependent.
-
-[Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
-
-</details>
+My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
 
 <details>
 <summary>⟿ <strong>DROIDNUX</strong> — Native Android computing and local AI</summary>
 
-An offline-first Android environment for personal computing and local inference, within the standard Android app sandbox.
+An offline-first Android environment for personal computing and local inference, operating within the standard Android application sandbox.
 
 - Kotlin / Jetpack Compose, native terminal and app-private workspace.
 - Scoped storage and permission-aware file access.
-- CPU local-LLM inference; Vulkan compute is experimental.
+- CPU local-LLM inference; Vulkan compute remains experimental.
 
-**Feature catalog:** 39 verified · 4 in progress · 18 implemented but unverified · 150 not started (211 total).
+**Current engineering gates:** Xeno design-system source has merged with CI passing. Emulator and physical-device visual acceptance, X7 owner acceptance, and M1 security/reliability validation remain open.
 
-Xeno design-system source has merged with CI passing. Emulator/physical-device visual acceptance, X7 owner acceptance and M1 security/reliability validation remain open.
+Project status and verification evidence are maintained in the repository; implementation, test, CI and device-verified states are not treated as interchangeable.
 
 [Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md) · [Issues](https://github.com/soobujmiah/droidnux/issues)
 
@@ -66,15 +49,30 @@ Xeno design-system source has merged with CI passing. Emulator/physical-device v
 <details>
 <summary>⟿ <strong>SONGJOG</strong> — Bengali-first business operations</summary>
 
-An Android product for shops, services and institutions, beginning with an Owner Edition.
+An Android product for shops, service providers and institutions, beginning with an Owner Edition.
 
 - Everyday business records and customer/transaction information.
 - Practical owner controls and auditable corrections.
-- Workflows designed for local business operations.
+- Workflows designed around local business operations.
 
-**Status boundary:** Foundation and Phase 1 are in progress. Multi-role, education, commerce and connected backend capabilities are planned.
+**Status boundary:** Foundation and Phase 1 are in progress. Multi-role, education, commerce and connected-backend capabilities are planned.
 
 [Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md) · [Issues](https://github.com/soobujmiah/songjog/issues)
+
+</details>
+
+<details>
+<summary>⟿ <strong>TERNUX</strong> — ARM64 Linux workspace on Android</summary>
+
+A no-root Linux desktop and development workspace combining native Termux with optional managed PRoot environments.
+
+- Debian and other Linux userlands; Xfce through Termux:X11.
+- CLI, GTK/TUI utilities and local browser-control workflows.
+- Turnip/Zink, VirGL and software-rendering paths vary by device and configuration.
+
+**Boundary:** PRoot is a user-space environment, not a security boundary. Graphics and acceleration support are device/configuration dependent.
+
+[Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
 
 </details>
 
@@ -106,80 +104,64 @@ The documented APK build, signing, ADB installation and runtime path has been va
 
 ---
 
-<a id="toolchain-compute"></a>
 <div align="center">
-<img src="./assets/section-toolchain-neon.svg" width="100%" alt="Toolchain and compute — languages, platforms and runtime technologies"/>
+<img src="./assets/section-toolchain-neon.svg" width="100%" alt="Languages, frameworks, platforms and compute tooling"/>
 </div>
 
 <div align="center">
 
 **LANGUAGES & FRAMEWORKS**
 
-<img src="./assets/icon-kotlin-live.svg" width="96" alt="Animated kotlin activity"/>
-<img src="./assets/icon-dart-live.svg" width="96" alt="Animated dart activity"/>
-<img src="./assets/icon-flutter-live.svg" width="96" alt="Animated flutter activity"/>
-<img src="./assets/icon-cpp-live.svg" width="96" alt="Animated cpp activity"/>
-<img src="./assets/icon-python-live.svg" width="96" alt="Animated python activity"/>
+<img src="./assets/icon-kotlin-live.svg" width="96" alt="Kotlin"/>
+<img src="./assets/icon-dart-live.svg" width="96" alt="Dart"/>
+<img src="./assets/icon-flutter-live.svg" width="96" alt="Flutter"/>
+<img src="./assets/icon-cpp-live.svg" width="96" alt="C++"/>
+<img src="./assets/icon-python-live.svg" width="96" alt="Python"/>
 
 **PLATFORMS & SYSTEMS**
 
-<img src="./assets/icon-android-live.svg" width="96" alt="Animated android activity"/>
-<img src="./assets/icon-linux-live.svg" width="96" alt="Animated linux activity"/>
-<img src="./assets/icon-arm64-live.svg" width="96" alt="Animated ARM64 activity"/>
-<img src="./assets/icon-termux-live.svg" width="96" alt="Animated termux activity"/>
+<img src="./assets/icon-android-live.svg" width="96" alt="Android"/>
+<img src="./assets/icon-linux-live.svg" width="96" alt="Linux"/>
+<img src="./assets/icon-arm64-live.svg" width="96" alt="ARM64"/>
+<img src="./assets/icon-termux-live.svg" width="96" alt="Termux"/>
 
 **COMPUTE & AI TOOLING**
 
-<img src="./assets/icon-vulkan-live.svg" width="96" alt="Animated vulkan activity"/>
-<img src="./assets/icon-llama-live.svg" width="96" alt="Animated llama activity"/>
-<img src="./assets/icon-gguf-live.svg" width="96" alt="Animated gguf activity"/>
-<img src="./assets/icon-actions-live.svg" width="96" alt="Animated actions activity"/>
+<img src="./assets/icon-vulkan-live.svg" width="96" alt="Vulkan"/>
+<img src="./assets/icon-llama-live.svg" width="96" alt="llama.cpp"/>
+<img src="./assets/icon-gguf-live.svg" width="96" alt="GGUF"/>
+<img src="./assets/icon-actions-live.svg" width="96" alt="GitHub Actions"/>
 
 </div>
 
 ---
 
-<a id="engineering-method"></a>
 <div align="center">
 <img src="./assets/section-method-neon.svg" width="100%" alt="Engineering method — discover, design, build and verify"/>
-</div>
-
-<div align="center">
-
-<img src="./assets/engineering-method-horizontal.svg" width="100%" alt="Horizontal four-stage engineering method"/>
-
+<img src="./assets/engineering-method-horizontal.svg" width="100%" alt="Four-stage engineering method"/>
 </div>
 
 I distinguish **implemented**, **tested**, **CI-passed** and **device-verified** states. Experimental capabilities are labelled honestly; security-sensitive actions remain explicit and permission-scoped.
 
 ---
 
-<a id="activity-contributions"></a>
 <div align="center">
-<img src="./assets/section-activity-neon.svg" width="100%" alt="Activity and contributions — public development history"/>
-</div>
-
-<div align="center">
+<img src="./assets/section-activity-neon.svg" width="100%" alt="Public development activity and contributions"/>
 
 **CONTRIBUTION HISTORY**
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=soobujmiah&bg_color=081219&color=9bcfc0&line=42dfba&point=eafff8&area=true&area_color=123b36&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
-
 **CONTRIBUTION SNAKE**
 
-<img src="https://raw.githubusercontent.com/soobujmiah/soobujmiah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-
+<img src="https://raw.githubusercontent.com/soobujmiah/soobujmiah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
-
-
 ---
 
-<a id="contact-collaboration"></a>
 <div align="center">
-<img src="./assets/section-contact-neon.svg" width="100%" alt="Contact and collaboration — professional network and direct channels"/>
+<img src="./assets/section-contact-neon.svg" width="100%" alt="Contact and collaboration"/>
 
 For collaboration around **Android systems, local AI, ARM64 tooling and practical software**:
 
@@ -207,10 +189,5 @@ For collaboration around **Android systems, local AI, ARM64 tooling and practica
 
 **[Portfolio](https://soobujmiah.github.io)** · [Email](mailto:soobujmiah@gmail.com) · [WhatsApp](https://wa.me/8801617040846)
 
-</div>
-
-<div align="center">
-
 <sub>SOFTWARE SYSTEMS · DEVICE ENGINEERING · LOCAL INTELLIGENCE</sub>
-
 </div>
