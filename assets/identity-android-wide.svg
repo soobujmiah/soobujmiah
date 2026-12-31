@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Android robot in three-dimensional perspective with live system activity">
-<defs><linearGradient id="aFace" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5ff9d"/><stop offset=".48" stop-color="#82d957"/><stop offset="1" stop-color="#238b50"/></linearGradient><linearGradient id="aSide"><stop stop-color="#176a45"/><stop offset="1" stop-color="#0c3d35"/></linearGradient><filter id="aShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
-<ellipse cx="180" cy="132" rx="82" ry="8" fill="#39c879" opacity=".2" filter="url(#aShadow)"/>
-<g transform="translate(0 1)">
-<path d="M126 52L144 37Q180 18 216 37L234 52V105Q180 132 126 105Z" fill="url(#aSide)" opacity=".95"/>
-<path d="M126 52Q180 22 234 52V105Q180 133 126 105Z" fill="url(#aFace)" stroke="#baff91" stroke-width="1.5"/>
-<path d="M234 52L251 42V96L234 105Z" fill="#176b4c"/>
-<path d="M126 52L109 42V96L126 105Z" fill="#2c9a5e"/>
-<path d="M126 52Q180 19 234 52Q180 84 126 52Z" fill="#b2f27b" stroke="#d5ffad" stroke-width="1.2"/>
-<path d="M145 40L132 18M215 40L228 18" stroke="#4ebd68" stroke-width="6" stroke-linecap="round"/>
-<path d="M145 40L132 18M215 40L228 18" stroke="#c5ff92" stroke-width="1.4" stroke-linecap="round"/>
-<ellipse cx="159" cy="51" rx="4.5" ry="6" fill="#153d31"/><ellipse cx="201" cy="51" rx="4.5" ry="6" fill="#153d31"/>
-<path d="M146 78Q180 93 214 78" fill="none" stroke="#e1ffbd" stroke-width="2" opacity=".7"/>
-<path d="M132 79L113 88V112Q122 119 136 114L145 92Z" fill="#38a961" stroke="#a7f17a" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" values="0 133 88;-13 133 88;0 133 88" dur="3.7s" repeatCount="indefinite"/></path>
-<path d="M228 79L247 88V112Q238 119 224 114L215 92Z" fill="#176d4c" stroke="#9be978" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" values="0 227 88;13 227 88;0 227 88" dur="4.2s" repeatCount="indefinite"/></path>
-<path d="M150 108L146 132Q158 139 166 130L169 111ZM190 111L194 130Q202 139 214 132L210 108Z" fill="#278c55" stroke="#9be978" stroke-width="1.3"/>
-<path d="M141 65L219 65" stroke="#e6ffcc" stroke-width="2" stroke-dasharray="3 8" opacity=".7"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.8s" repeatCount="indefinite"/></path>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Android robot mascot">
+<defs><linearGradient id="aBody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7ffad"/><stop offset=".52" stop-color="#65d68a"/><stop offset="1" stop-color="#16845d"/></linearGradient><linearGradient id="aSide" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#237c58"/><stop offset="1" stop-color="#10463d"/></linearGradient><filter id="aGlow"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<ellipse cx="180" cy="134" rx="73" ry="7" fill="#55df8b" opacity=".25" filter="url(#aGlow)"/>
+<g stroke-linejoin="round">
+<path d="M145 38L132 17M215 38L228 17" stroke="#9cf3a7" stroke-width="5" stroke-linecap="round"/><path d="M142 43Q180 15 218 43V75H142Z" fill="url(#aSide)" stroke="#baffbd" stroke-width="1.5"/>
+<path d="M142 43Q180 19 218 43V76Q180 91 142 76Z" fill="url(#aBody)" stroke="#c9ffb4" stroke-width="1.5"/>
+<path d="M218 43L232 35V70L218 76Z" fill="#176b50"/><path d="M142 43L128 35V70L142 76Z" fill="#319b69"/>
+<ellipse cx="164" cy="54" rx="4" ry="5" fill="#103c31"/><ellipse cx="196" cy="54" rx="4" ry="5" fill="#103c31"/>
+<path d="M153 84Q180 94 207 84V113Q180 127 153 113Z" fill="url(#aBody)" stroke="#baffbd" stroke-width="1.5"/><path d="M153 91L136 101V119Q144 124 154 117L163 99Z" fill="#45bd78" stroke="#a8f5a5" stroke-width="1.5"/><path d="M207 91L224 101V119Q216 124 206 117L197 99Z" fill="#237e59" stroke="#a8f5a5" stroke-width="1.5"/>
+<path d="M163 112L160 132Q169 138 177 132L179 114ZM181 114L183 132Q191 138 200 132L197 112Z" fill="#258b5c" stroke="#9bf0a0" stroke-width="1.5"/>
+<path d="M148 43Q180 24 212 43" fill="none" stroke="#e4ffd0" stroke-width="2" opacity=".65"/>
 </g>
-<g fill="none" stroke="#9bff8d" stroke-width="1.5"><path d="M42 54H93L112 65M248 65L267 54H318"/><circle cx="42" cy="54" r="3"><animate attributeName="r" values="2;5;2" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="318" cy="54" r="3"><animate attributeName="r" values="4;2;4" dur="1.7s" repeatCount="indefinite"/></circle></g>
-<g font-family="monospace" font-size="9" fill="#b8ffa1"><text x="23" y="132">SYSTEM</text><text x="288" y="132">ANDROID</text></g></svg>
+<g fill="none" stroke="#9bff9b" stroke-width="1.4"><path d="M42 55H105L128 66M232 66L255 55H318"/><circle cx="42" cy="55" r="3"/><circle cx="318" cy="55" r="3"/></g><g font-family="monospace" font-size="9" fill="#baffb7"><text x="22" y="132">SYSTEM</text><text x="288" y="132">ANDROID</text></g>
+</svg>

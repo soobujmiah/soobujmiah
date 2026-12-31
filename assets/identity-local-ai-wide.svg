@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Three-dimensional llama mascot representing local AI inference">
-<defs><linearGradient id="lFront" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4df"/><stop offset=".5" stop-color="#d9c4a9"/><stop offset="1" stop-color="#9b7b63"/></linearGradient><linearGradient id="lSide"><stop stop-color="#765642"/><stop offset="1" stop-color="#30263a"/></linearGradient><linearGradient id="lEar"><stop stop-color="#f8e4cc"/><stop offset="1" stop-color="#a98b76"/></linearGradient><filter id="lShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter></defs>
-<ellipse cx="172" cy="132" rx="78" ry="8" fill="#ba91ff" opacity=".22" filter="url(#lShadow)"/>
-<!-- 3D llama body, facing right -->
-<g transform="translate(0 1)">
-<path d="M110 93Q100 67 119 54L133 47L133 20Q134 7 146 8Q159 10 160 25L160 42Q179 33 196 43L210 52Q227 53 237 67Q249 85 231 99L221 111Q198 125 151 122L122 114Z" fill="url(#lSide)" stroke="#d4b7ff" stroke-width="1.5"/>
-<path d="M106 91Q95 75 109 60Q116 52 130 51L130 21Q132 8 143 9Q155 11 156 25L157 48Q177 35 195 45Q214 53 222 70Q235 89 216 105Q199 121 154 119Q121 117 106 91Z" fill="url(#lFront)" stroke="#fff0dc" stroke-width="1.4"/>
-<path d="M130 49L130 19Q132 8 143 9Q154 11 156 25L157 48Q145 43 130 49Z" fill="url(#lEar)" stroke="#fff0df" stroke-width="1.2"/>
-<path d="M179 43L190 20Q197 9 207 16Q216 24 207 38L198 54Z" fill="url(#lEar)" stroke="#fff0df" stroke-width="1.2"/>
-<path d="M139 21Q143 14 148 24L149 38" fill="none" stroke="#9a7467" stroke-width="2"/>
-<path d="M194 24Q200 19 205 26L199 39" fill="none" stroke="#9a7467" stroke-width="2"/>
-<path d="M210 67Q233 69 237 83Q237 98 219 101L198 96Q190 87 196 75Z" fill="#f0dfcd" stroke="#fff0dc" stroke-width="1.3"/>
-<ellipse cx="186" cy="67" rx="3.5" ry="4.5" fill="#342739"><animate attributeName="ry" values="4.5;0.6;4.5" keyTimes="0;.08;.16" dur="4.8s" repeatCount="indefinite"/></ellipse>
-<ellipse cx="231" cy="83" rx="4" ry="3" fill="#4b3040"/>
-<path d="M215 91Q226 98 233 90" fill="none" stroke="#684c4a" stroke-width="2" stroke-linecap="round"/>
-<path d="M123 101Q112 114 120 128L136 130L146 115M174 116L179 132L194 131L201 112" fill="url(#lSide)" stroke="#d4b7ff" stroke-width="1.2"/>
-<path d="M111 84Q104 96 117 105" fill="none" stroke="#fff3e2" stroke-width="3" opacity=".7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-label="Llama mascot representing local AI inference">
+<defs><linearGradient id="lCoat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d7"/><stop offset=".55" stop-color="#cba987"/><stop offset="1" stop-color="#8b6758"/></linearGradient><linearGradient id="lShade"><stop stop-color="#87634f"/><stop offset="1" stop-color="#493548"/></linearGradient><linearGradient id="lEar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e5ce"/><stop offset="1" stop-color="#a67d6a"/></linearGradient><filter id="lGlow"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<ellipse cx="174" cy="134" rx="76" ry="7" fill="#bd94ff" opacity=".24" filter="url(#lGlow)"/>
+<g stroke-linejoin="round">
+<!-- compact body and four-legged llama silhouette -->
+<path d="M112 83Q107 62 127 57L149 53Q169 46 194 58Q217 63 225 83L220 111Q195 125 145 119L119 110Z" fill="url(#lShade)" stroke="#d6baff" stroke-width="1.4"/>
+<path d="M110 82Q106 64 126 58L151 55Q176 48 196 61Q214 70 216 91L207 111Q181 121 143 115L119 108Z" fill="url(#lCoat)" stroke="#fff0dc" stroke-width="1.4"/>
+<!-- long neck rising into a narrow llama head -->
+<path d="M157 78Q151 62 157 46L166 27Q170 18 180 22Q188 26 184 38L177 59L188 75Z" fill="url(#lCoat)" stroke="#fff0dc" stroke-width="1.4"/>
+<!-- unmistakable long upright ears -->
+<path d="M165 31L157 8Q155 2 162 3Q169 4 173 27Z" fill="url(#lEar)" stroke="#fff0dc" stroke-width="1.2"/>
+<path d="M177 27L184 5Q187 -1 192 5Q195 11 186 32Z" fill="url(#lEar)" stroke="#fff0dc" stroke-width="1.2"/>
+<path d="M162 11L166 25M187 11L184 25" stroke="#a77970" stroke-width="2" stroke-linecap="round"/>
+<!-- elongated muzzle, not a round snout -->
+<path d="M176 40Q190 35 203 43Q215 49 211 59Q207 67 190 64L177 57Z" fill="#ead2b8" stroke="#fff0dc" stroke-width="1.3"/>
+<ellipse cx="190" cy="42" rx="2.8" ry="3.6" fill="#382b36"/>
+<path d="M203 48Q211 47 215 53Q212 60 202 59L194 55Z" fill="#806054"/>
+<path d="M206 59Q211 63 216 59" fill="none" stroke="#60454a" stroke-width="1.6" stroke-linecap="round"/>
+<!-- legs -->
+<path d="M132 105L128 129Q136 134 145 129L149 111ZM184 111L188 130Q197 134 204 128L199 105Z" fill="url(#lShade)" stroke="#d7baff" stroke-width="1.2"/>
+<path d="M126 128L145 128M187 129L205 129" stroke="#f1d9bd" stroke-width="3" stroke-linecap="round"/>
+<path d="M122 78Q132 88 143 81" fill="none" stroke="#fff3e5" stroke-width="2" opacity=".7"/>
 </g>
-<!-- local inference core and asynchronous neural signals -->
-<g fill="none" stroke="#c6a4ff" stroke-width="1.6" stroke-linecap="round"><path d="M35 44H79L105 63M243 60L270 43H326M40 111H83L113 99"/><path d="M278 78H322" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.4s" repeatCount="indefinite"/></path><circle cx="79" cy="44" r="4" fill="#b98cff"><animate attributeName="r" values="2;5;2" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="326" cy="43" r="3" fill="#e8d8ff"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle></g>
-<g transform="translate(273 87)"><path d="M0 0H47V25H0Z" rx="4" fill="#201832" stroke="#b98cff" stroke-width="1.3"/><path d="M7 8H36M7 14H29" stroke="#d9c1ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.2s" repeatCount="indefinite"/></path><circle cx="39" cy="19" r="2" fill="#d6b5ff"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></circle></g>
+<g fill="none" stroke="#c6a4ff" stroke-width="1.5"><path d="M35 44H82L111 63M222 69L265 44H326"/><circle cx="82" cy="44" r="3.5" fill="#b98cff"/><circle cx="326" cy="44" r="3" fill="#e8d8ff"/></g>
+<g transform="translate(274 87)"><rect width="48" height="25" rx="4" fill="#201832" stroke="#b98cff" stroke-width="1.3"/><path d="M7 8H38M7 15H30" stroke="#d9c1ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" values="0;-16" dur="1.2s" repeatCount="indefinite"/></path><circle cx="40" cy="19" r="2" fill="#d6b5ff"/></g>
 <g font-family="monospace" font-size="9" fill="#e0caff"><text x="23" y="133">ON-DEVICE</text><text x="275" y="126">INFERENCE</text></g></svg>
