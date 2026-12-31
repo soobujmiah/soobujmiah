@@ -15,9 +15,9 @@ I focus on software that works under real-world constraints: **privacy-first arc
 <div align="center">
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0"><tr>
-<td width="33.33%" align="center"><img src="./assets/identity-android-wide.svg" width="100%" alt="Android systems"/><br/><strong>ANDROID SYSTEMS</strong></td>
-<td width="33.33%" align="center"><img src="./assets/identity-local-ai-wide.svg" width="100%" alt="Local AI intelligence"/><br/><strong>LOCAL INTELLIGENCE</strong></td>
-<td width="33.33%" align="center"><img src="./assets/identity-linux-wide.svg" width="100%" alt="Linux and ARM64 computing"/><br/><strong>LINUX COMPUTING</strong></td>
+<td width="33.33%" align="center"><img src="./assets/identity-android-wide.svg" width="100%" alt="Animated Android systems identity"/><br/><strong>ANDROID SYSTEMS</strong></td>
+<td width="33.33%" align="center"><img src="./assets/identity-local-ai-wide.svg" width="100%" alt="Animated local intelligence identity"/><br/><strong>LOCAL INTELLIGENCE</strong></td>
+<td width="33.33%" align="center"><img src="./assets/identity-linux-wide.svg" width="100%" alt="Animated Linux computing identity"/><br/><strong>LINUX COMPUTING</strong></td>
 </tr></table>
 
 </div>
@@ -122,14 +122,14 @@ Documented validation on Redmi Turbo 4 Pro · Android 16 · API 36.
 ---
 
 <div align="center">
-<img src="./assets/neural-section-stack.svg" width="100%" alt="Languages, frameworks, platforms and compute tooling"/>
+<img src="./assets/neural-section-stack.svg" width="100%" alt="Languages, frameworks, platforms, compute and tooling section"/>
 </div>
 
 <div align="center">
 
 **LANGUAGES · FRAMEWORKS · PLATFORMS · COMPUTE**
 
-<p><img src="./assets/icon-kotlin-live.svg" width="24" alt="Kotlin"/><img src="./assets/icon-dart-live.svg" width="24" alt="Dart"/><img src="./assets/icon-flutter-live.svg" width="24" alt="Flutter"/><img src="./assets/icon-cpp-live.svg" width="24" alt="C++"/><img src="./assets/icon-python-live.svg" width="24" alt="Python"/><img src="./assets/icon-android-live.svg" width="24" alt="Android"/><img src="./assets/icon-linux-live.svg" width="24" alt="Linux"/><img src="./assets/icon-arm64-live.svg" width="24" alt="ARM64"/><img src="./assets/icon-termux-live.svg" width="24" alt="Termux"/><img src="./assets/icon-vulkan-live.svg" width="24" alt="Vulkan"/><img src="./assets/icon-llama-live.svg" width="24" alt="llama.cpp"/><img src="./assets/icon-gguf-live.svg" width="24" alt="GGUF"/><img src="./assets/icon-actions-live.svg" width="24" alt="GitHub Actions"/>
+<p><img src="./assets/icon-kotlin-live.svg" width="72" alt="Kotlin"/><img src="./assets/icon-dart-live.svg" width="72" alt="Dart"/><img src="./assets/icon-flutter-live.svg" width="72" alt="Flutter"/><img src="./assets/icon-cpp-live.svg" width="72" alt="C++"/><img src="./assets/icon-python-live.svg" width="72" alt="Python"/><img src="./assets/icon-android-live.svg" width="72" alt="Android"/><img src="./assets/icon-linux-live.svg" width="72" alt="Linux"/><img src="./assets/icon-arm64-live.svg" width="72" alt="ARM64"/><img src="./assets/icon-termux-live.svg" width="72" alt="Termux"/><img src="./assets/icon-vulkan-live.svg" width="72" alt="Vulkan"/><img src="./assets/icon-llama-live.svg" width="72" alt="llama.cpp"/><img src="./assets/icon-gguf-live.svg" width="72" alt="GGUF"/><img src="./assets/icon-actions-live.svg" width="72" alt="GitHub Actions"/></p>
 
 </div>
 
@@ -149,7 +149,9 @@ I distinguish **implemented**, **tested**, **CI-passed** and **device-verified**
 
 **CONTRIBUTION HISTORY**
 
-<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="GitHub contribution graph for soobujmiah"/>
+<img src="https://ghchart.rshah.org/42dfba/soobujmiah" width="100%" alt="Original GitHub contribution history graph for soobujmiah"/>
+
+<img src="https://raw.githubusercontent.com/soobujmiah/soobujmiah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated snake traversing the GitHub contribution cells"/>
 
 </div>
 
