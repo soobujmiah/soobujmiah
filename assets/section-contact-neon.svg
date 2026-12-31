@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="86" viewBox="0 0 1100 86" role="img" aria-label="PROFESSIONAL CONTACT AND COLLABORATION NETWORK"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48f5d0"/><stop offset=".52" stop-color="#718cff"/><stop offset="1" stop-color="#f05bdc"/></linearGradient></defs><rect width="1100" height="86" rx="12" fill="#050b16"/><path d="M0 18L72 54 138 20 206 62 278 23 350 60 424 18 498 55 570 20 642 60 715 18 790 56 862 22 936 59 1010 18 1100 50" fill="none" stroke="url(#g)" stroke-width="1.2" stroke-dasharray="7 13" opacity=".4"><animate attributeName="stroke-dashoffset" values="0;-120" dur="7s" repeatCount="indefinite"/></path><path d="M0 84H1100" stroke="url(#g)" stroke-width="2"/><path d="M28 13V72" stroke="#48f5d0" stroke-width="3"/><g font-family="monospace"><text x="50" y="40" font-size="22" font-weight="700" letter-spacing="1.4" fill="#eaffff">CONTACT &amp; COLLABORATION</text><text x="52" y="62" font-size="10.5" letter-spacing="1.15" fill="#91a8ca">PROFESSIONAL NETWORK · DIRECT CHANNELS</text></g><g transform="translate(1000 43)" fill="none" stroke="url(#g)" stroke-width="2.2"><rect x="-24" y="-16" width="48" height="32" rx="5"/><path d="M-24 -15L0 4 24 -15M-34 0H-25M25 0H34"/><circle cx="-36" cy="0" r="3" fill="#cffff5"/><circle cx="36" cy="0" r="3" fill="#cffff5"/><circle r="31" stroke-dasharray="3 8" opacity=".5"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/></circle></g><rect x=".5" y=".5" width="1099" height="85" rx="11.5" fill="none" stroke="#6beed6" stroke-opacity=".35"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="86" viewBox="0 0 1100 86" role="img" aria-label="Professional contact and collaboration network">
+  <rect x="1" y="1" width="1098" height="84" rx="12" fill="#050b16" stroke="#315c68" stroke-width="1.5"/>
+  <path d="M0 18 L72 54 L138 20 L206 62 L278 23 L350 60 L424 18 L498 55 L570 20 L642 60 L715 18 L790 56 L862 22 L936 59 L1010 18 L1100 50" fill="none" stroke="#246b70" stroke-width="1.2" stroke-dasharray="5 11" opacity=".65"/>
+  <path d="M0 83 H1100" stroke="#48f5d0" stroke-width="2"/>
+  <path d="M28 13 V72" stroke="#48f5d0" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="40" font-size="22" font-weight="700" letter-spacing="1.2" fill="#eaffff">CONTACT &amp; COLLABORATION</text>
+    <text x="52" y="62" font-size="10.5" letter-spacing="1.15" fill="#91a8ca">PROFESSIONAL NETWORK · DIRECT CHANNELS</text>
+  </g>
+  <g transform="translate(1000 43)" fill="none" stroke="#48f5d0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-24" y="-16" width="48" height="32" rx="5"/>
+    <path d="M-23 -14 L0 4 L23 -14"/>
+    <path d="M-34 0 H-27 M27 0 H34"/>
+    <circle cx="-37" cy="0" r="2.5" fill="#cffff5" stroke="none"/>
+    <circle cx="37" cy="0" r="2.5" fill="#cffff5" stroke="none"/>
+  </g>
+</svg>
