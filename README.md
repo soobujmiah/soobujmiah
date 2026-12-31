@@ -14,9 +14,13 @@ I focus on software that works under real-world constraints: **privacy-first arc
 
 <div align="center">
 
-<img src="./assets/icon-android-live.svg" width="64" alt="Android platform and native application engineering"/>
-<img src="./assets/icon-ai-live.svg" width="64" alt="On-device AI inference and neural compute"/>
-<img src="./assets/icon-linux-live.svg" width="64" alt="Linux user-space and ARM64 computing"/>
+<table width="100%">
+<tr>
+<td width="33.33%" align="center"><img src="./assets/identity-android-wide.svg" width="100%" alt="Android systems"/></td>
+<td width="33.33%" align="center"><img src="./assets/identity-local-ai-wide.svg" width="100%" alt="Local AI"/></td>
+<td width="33.33%" align="center"><img src="./assets/identity-linux-wide.svg" width="100%" alt="Linux and ARM64"/></td>
+</tr>
+</table>
 
 </div>
 
@@ -30,73 +34,88 @@ I focus on software that works under real-world constraints: **privacy-first arc
 My current project order reflects active engineering priorities. Each project description separates implemented capabilities from experimental and planned work.
 
 <details>
-<summary>⟿ <strong><font color="#55f5c8">DROIDNUX</font></strong> — Native Android Computing &amp; Local AI</summary>
+<summary><img src="./assets/project-droidnux-label.svg" height="27" alt="DROIDNUX"/> <strong>— Native Android Computing &amp; Local AI</strong></summary>
 
-An offline-first Android environment for personal computing and local inference, operating within the standard Android application sandbox.
+> **MISSION / 01** · Offline-first Android computing with local inference, inside the standard Android application sandbox.
 
-- Kotlin / Jetpack Compose, native terminal and app-private workspace.
-- Scoped storage and permission-aware file access.
-- CPU local-LLM inference; Vulkan compute remains experimental.
+**CORE SYSTEMS**
+- `Kotlin / Jetpack Compose` — native interface, terminal and app-private workspace.
+- `Scoped Storage` — permission-aware file access.
+- `Local LLM` — CPU inference; Vulkan compute remains experimental.
 
-**Current engineering gates:** Xeno design-system source has merged with CI passing. Emulator and physical-device visual acceptance, X7 owner acceptance, and M1 security/reliability validation remain open.
+**ENGINEERING GATES**
+- <badge>CI passed</badge> Xeno design-system source has merged with CI passing.
+- <badge>OPEN</badge> Emulator and physical-device visual acceptance.
+- <badge>OPEN</badge> X7 owner acceptance and M1 security/reliability validation.
 
-Project status and verification evidence are maintained in the repository; implementation, test, CI and device-verified states are not treated as interchangeable.
+*Evidence discipline:* implementation, test, CI and device-verified states are tracked separately.
 
 [Repository](https://github.com/soobujmiah/droidnux) · [Roadmap](https://github.com/soobujmiah/droidnux/blob/main/docs/ROADMAP.md) · [Device evidence](https://github.com/soobujmiah/droidnux/blob/main/docs/testing/DEVICE_EVIDENCE_AND_TEST_REPORTS.md) · [Issues](https://github.com/soobujmiah/droidnux/issues)
 
 </details>
 
 <details>
-<summary>⟿ <strong><font color="#ffbd72">SONGJOG</font></strong> — Bengali-First Business Operations</summary>
+<summary><img src="./assets/project-songjog-label.svg" height="27" alt="SONGJOG"/> <strong>— Bengali-First Business Operations</strong></summary>
 
-An Android product for shops, service providers and institutions, beginning with an Owner Edition.
+> **MISSION / 02** · Bengali-first business operations for shops, service providers and institutions, starting with an Owner Edition.
 
-- Everyday business records and customer/transaction information.
-- Practical owner controls and auditable corrections.
-- Workflows designed around local business operations.
+**PRODUCT FOUNDATION**
+- Everyday business records, customer profiles and transactions.
+- Owner controls with auditable corrections.
+- Workflows grounded in local business operations.
 
-**Status boundary:** Foundation and Phase 1 are in progress. Multi-role, education, commerce and connected-backend capabilities are planned.
+**DELIVERY STATUS**
+- <badge>IN PROGRESS</badge> Foundation and Phase 1.
+- <badge>PLANNED</badge> Multi-role, education, commerce and connected-backend capabilities.
 
 [Repository](https://github.com/soobujmiah/songjog) · [Implementation plan](https://github.com/soobujmiah/songjog/blob/main/docs/implementation/MASTER_IMPLEMENTATION_PLAN.md) · [Issues](https://github.com/soobujmiah/songjog/issues)
 
 </details>
 
 <details>
-<summary>⟿ <strong><font color="#75baff">TERNUX</font></strong> — ARM64 Linux Workspace &amp; AI</summary>
+<summary><img src="./assets/project-ternux-label.svg" height="27" alt="TERNUX"/> <strong>— ARM64 Linux Workspace &amp; AI</strong></summary>
 
-A no-root Linux desktop and development workspace combining native Termux with optional managed PRoot environments.
+> **MISSION / 03** · A no-root Linux desktop and development workspace built on native Termux, with optional managed PRoot userlands.
 
+**WORKSPACE CAPABILITIES**
 - Debian and other Linux userlands; Xfce through Termux:X11.
 - CLI, GTK/TUI utilities and local browser-control workflows.
-- Turnip/Zink, VirGL and software-rendering paths vary by device and configuration.
+- Turnip/Zink, VirGL and software rendering, subject to device configuration.
 
-**Boundary:** PRoot is a user-space environment, not a security boundary. Graphics and acceleration support are device/configuration dependent.
+**RUNTIME BOUNDARY**
+PRoot is a user-space environment, not a security boundary. Graphics and acceleration support remain device/configuration dependent.
 
 [Repository](https://github.com/soobujmiah/ternux) · [Implementation status](https://github.com/soobujmiah/ternux/blob/main/docs/project/IMPLEMENTATION-STATUS.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/main/docs/BENCHMARKS.md)
 
 </details>
 
 <details>
-<summary>⟿ <strong><font color="#c59aff">LAI</font></strong> — Local AI &amp; Automation Runtime</summary>
+<summary><img src="./assets/project-lai-label.svg" height="27" alt="LAI"/> <strong>— Local AI &amp; Automation Runtime</strong></summary>
 
-A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
+> **MISSION / 04** · A privacy-focused, Bangla-first Android runtime for offline models and user-controlled automation.
 
-- GGUF model workflows and ARM64 llama.cpp CPU inference.
-- Typed tool policies and explicit action confirmation.
+**RUNTIME COMPONENTS**
+- GGUF model workflows and ARM64 `llama.cpp` CPU inference.
+- Typed tool policies with explicit action confirmation.
 - Accessibility and Shizuku-backed Android operations.
 
-**Runtime boundary:** CPU is the supported inference backend. GPU/NPU acceleration is not claimed; newer-device behavior requires owner validation.
+**BACKEND STATUS**
+CPU is the supported inference backend. GPU/NPU acceleration is not claimed; newer-device behavior requires owner validation.
 
 [Repository](https://github.com/soobujmiah/lai) · [Project state](https://github.com/soobujmiah/lai/blob/main/PROJECT_STATE.md) · [Issues](https://github.com/soobujmiah/lai/issues)
 
 </details>
 
 <details>
-<summary>⟿ <strong><font color="#ff83c8">ADT</font></strong> — Android Developer Toolchain</summary>
+<summary><img src="./assets/project-adt-label.svg" height="27" alt="ADT"/> <strong>— Android Developer Toolchain</strong></summary>
 
-Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
+> **MISSION / 05** · Native ARM64 Android SDK build-tools and platform-tools for Linux ARM64, including Termux and PRoot Debian.
 
-The documented APK build, signing, ADB installation and runtime path has been validated on Redmi Turbo 4 Pro / Android 16 / API 36.
+**TOOLCHAIN**
+APK build, signing, ADB installation and runtime workflow.
+
+**DEVICE EVIDENCE**
+Documented validation on Redmi Turbo 4 Pro · Android 16 · API 36.
 
 [Repository](https://github.com/soobujmiah/adt) · [Real-device build validation](https://github.com/soobujmiah/adt/blob/main/docs/REAL_DEVICE_BUILD_VALIDATION.md)
 
