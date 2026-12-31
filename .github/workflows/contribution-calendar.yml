@@ -33,7 +33,7 @@ jobs:
 
       - name: Generate real contribution calendar
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_contribution_calendar.py assets/contribution-calendar.svg
 
       - name: Validate renderer
